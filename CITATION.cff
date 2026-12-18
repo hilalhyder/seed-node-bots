@@ -4,6 +4,14 @@ title: "How Robust Is Seed-Node Detection to Social Bots? Code, plans and result
 type: software
 license: MIT
 repository-code: "https://github.com/hilalhyder/seed-node-bots"
+doi: "10.5281/zenodo.25392949"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25392949"
+    description: "All versions"
+  - type: doi
+    value: "10.5281/zenodo.25392950"
+    description: "v1.0, the version used in the paper"
 authors:
   - family-names: "Khanday"
     given-names: "Hilal Ahmad"

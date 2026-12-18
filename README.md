@@ -1,5 +1,9 @@
 # How robust is seed-node detection to social bots?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25392950.svg)](https://doi.org/10.5281/zenodo.25392950)
+
+Archived on Zenodo: version used in the paper (v1.0) [10.5281/zenodo.25392950](https://doi.org/10.5281/zenodo.25392950); all versions [10.5281/zenodo.25392949](https://doi.org/10.5281/zenodo.25392949).
+
 Code, pre-specified test plans, results and figure scripts for the paper
 *How Robust Is Seed-Node Detection to Social Bots? A Benchmark with Adaptive Attacks and Real Bot Labels*.
 
