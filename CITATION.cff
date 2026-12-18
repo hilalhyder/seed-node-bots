@@ -3,12 +3,14 @@ message: "If you use this code or these results, please cite the paper."
 title: "How Robust Is Seed-Node Detection to Social Bots? Code, plans and results"
 type: software
 license: MIT
-# Author details are placeholders: replace before the first release.
+repository-code: "https://github.com/hilalhyder/seed-node-bots"
 authors:
-  - family-names: "Author"
-    given-names: "First"
-  - family-names: "Author"
-    given-names: "Second"
+  - family-names: "Khanday"
+    given-names: "Hilal Ahmad"
+    affiliation: "Department of Computer Sciences, South Campus, University of Kashmir, Jammu and Kashmir, India"
+  - family-names: "Mohd"
+    given-names: "Mudasir"
+    affiliation: "Department of Computer Sciences, South Campus, University of Kashmir, Jammu and Kashmir, India"
 keywords:
   - seed node detection
   - influence maximization
