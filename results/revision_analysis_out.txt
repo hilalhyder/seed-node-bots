@@ -1,0 +1,35 @@
+
+DISPERSED
+  WC    informative methods  3, tau_b  0.05, methods <= -2%: 3, betweenness rank 11  DOES NOT MATCH
+     Follower count 0.0, SDC -3.5, BR-SDC -2.8, Trusted followers 0.0, k-shell 0.0, PageRank -0.3, Trust-weighted PageRank -0.3, LeaderRank -0.3, TrustRank -0.6, VoteRank -0.0, Degree Discount 0.0, Betweenness -2.3, Greedy (RR sets) 0.0
+  0.01  informative methods  0, tau_b -0.23, methods <= -2%: 0, betweenness rank 13  (IC reported only)
+     Follower count 0.0, SDC -0.1, BR-SDC -0.3, Trusted followers -0.2, k-shell 0.0, PageRank -0.7, Trust-weighted PageRank -0.6, LeaderRank -0.3, TrustRank -0.6, VoteRank -0.3, Degree Discount 0.0, Betweenness -1.6, Greedy (RR sets) -0.1
+
+CALIBRATED
+  WC    informative methods 13, tau_b  0.10, methods <= -2%: 1, betweenness rank 6  DOES NOT MATCH
+     Follower count 3.8, SDC 11.5, BR-SDC 18.0, Trusted followers 4.5, k-shell -3.8, PageRank 3.6, Trust-weighted PageRank 3.1, LeaderRank 3.1, TrustRank 3.5, VoteRank 5.0, Degree Discount 5.1, Betweenness 5.0, Greedy (RR sets) 5.4
+  0.01  informative methods 12, tau_b  0.08, methods <= -2%: 0, betweenness rank 4  (IC reported only)
+     Follower count 3.9, SDC 8.2, BR-SDC 11.9, Trusted followers 4.2, k-shell -0.3, PageRank 2.7, Trust-weighted PageRank 2.3, LeaderRank 2.7, TrustRank 2.4, VoteRank 4.3, Degree Discount 4.9, Betweenness 5.6, Greedy (RR sets) 7.3
+Reproduction at k = 50: 57 cells compared, largest difference 0.00 points; PASS
+Labels equal at k = 10 and 200 to k = 50 for 6 of 13 methods -> K-DEPENDENT; changed: Trusted followers severe/broken/broken, PageRank severe/severe/broken, Trust-weighted PageRank severe/severe/broken, LeaderRank severe/severe/broken, TrustRank severe/broken/broken, Betweenness severe/broken/broken, Greedy (RR sets) severe/severe/broken
+
+method                                    k=10                  k=50                 k=200
+Follower count             63.3 severe     ring   15.5 severe     farm   16.7 severe few-active
+SDC                        97.2 severe     ring   79.7 severe few-active   18.6 severe few-active
+BR-SDC                     58.5 severe few-active   24.8 severe   vouch6   18.2 severe few-active
+Trusted followers          35.3 severe few-active   12.6 broken few-active    2.7 broken   vouch6
+k-shell                    99.9 severe     core   99.9 severe     core  100.0 severe     core
+PageRank                   52.3 severe few-active   26.0 severe few-active   10.9 broken few-active
+Trust-weighted PageRank    37.1 severe   vouch6   17.8 severe   vouch6    5.1 broken   vouch6
+LeaderRank                 43.5 severe few-active   21.5 severe few-active    5.0 broken few-active
+TrustRank                  39.5 severe few-active   11.9 broken few-active    4.0 broken few-active
+VoteRank                   63.6 severe     ring   18.6 severe     ring   18.7 severe     core
+Degree Discount            63.3 severe     ring   15.4 severe     ring   16.2 severe     core
+Betweenness                27.8 severe   vouch6    3.9 broken few-active    3.1 broken   vouch6
+Greedy (RR sets)           39.3 severe     core   19.8 severe     core   14.1 broken     core
+k = 10: share of seed slots taken by bots where HRL >= 2%: mean 1%; without core 0%
+k = 50: share of seed slots taken by bots where HRL >= 2%: mean 2%; without core 0%
+k = 200: share of seed slots taken by bots where HRL >= 2%: mean 5%; without core 0%
+threshold rule at k = 10: 36/36 correct (100%) -> HOLDS
+threshold rule at k = 50: 32/36 correct (89%) -> HOLDS
+threshold rule at k = 200: 18/36 correct (50%) -> FAILS

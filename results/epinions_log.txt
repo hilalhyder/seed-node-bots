@@ -1,0 +1,34 @@
+clean: 75879 nodes, 508837 edges, reciprocity 0.405, 1176 communities, 15538 without out-edges, 72% of voters have degree <= 5
+AUC                                  degree (control)            raw r       smoothed R              1-d             farm          T (R,d)     T (R,d,farm)        exp(-|z|)        T (R,d,z)
+farm 1%                                          0.58             0.76             0.83             0.32             0.97             0.82             0.97              nan              nan  max sd 0.008 | T bots/genuine 0.04/0.60
+ring 1%                                          0.09             0.20             0.17             1.00             0.22             0.92             0.74              nan              nan  max sd 0.003 | T bots/genuine 0.36/0.60
+spammer 1%                                       0.08             0.56             0.98             0.68             0.22             0.97             0.87              nan              nan  max sd 0.003 | T bots/genuine 0.24/0.61
+mimic 1%                                         0.51             0.50             0.50             0.56             0.56             0.51             0.56              nan              nan  max sd 0.020 | T bots/genuine 0.54/0.60
+mixed 1%                                         0.31             0.51             0.62             0.65             0.49             0.81             0.79              nan              nan  max sd 0.006 | T bots/genuine 0.29/0.60
+farm 10%                                         0.58             0.76             0.84             0.32             0.97             0.83             0.97             0.36             0.47  max sd 0.001 | T bots/genuine 0.04/0.60
+ring 10%                                         0.09             0.20             0.16             1.00             0.22             0.92             0.75             0.38             0.51  max sd 0.001 | T bots/genuine 0.36/0.59
+spammer 10%                                      0.09             0.58             0.96             0.69             0.25             0.95             0.89             0.69             0.82  max sd 0.001 | T bots/genuine 0.27/0.67
+mimic 10%                                        0.54             0.51             0.51             0.54             0.56             0.52             0.56             0.51             0.52  max sd 0.004 | T bots/genuine 0.55/0.62
+mixed 10%                                        0.34             0.51             0.63             0.63             0.50             0.81             0.80             0.53             0.63  max sd 0.002 | T bots/genuine 0.30/0.62
+farm 20%                                         0.59             0.76             0.84             0.32             0.97             0.83             0.97              nan              nan  max sd 0.001 | T bots/genuine 0.04/0.61
+ring 20%                                         0.10             0.20             0.13             1.00             0.23             0.91             0.75              nan              nan  max sd 0.000 | T bots/genuine 0.36/0.58
+spammer 20%                                      0.11             0.59             0.94             0.69             0.27             0.94             0.89              nan              nan  max sd 0.001 | T bots/genuine 0.30/0.71
+mimic 20%                                        0.58             0.53             0.53             0.52             0.57             0.53             0.57              nan              nan  max sd 0.005 | T bots/genuine 0.55/0.64
+mixed 20%                                        0.36             0.52             0.63             0.63             0.51             0.81             0.82              nan              nan  max sd 0.002 | T bots/genuine 0.30/0.64
+farm 10% {'camo': 5}                             0.25             0.76             0.99             0.41             0.23             0.99             0.91              nan              nan  max sd 0.002 | T bots/genuine 0.21/0.62
+farm 10% {'camo': 10}                            0.18             0.76             1.00             0.55             0.23             1.00             0.95              nan              nan  max sd 0.001 | T bots/genuine 0.17/0.63
+ring 10% {'dens': 0.3}                           0.15             0.50             0.68             0.98             0.22             0.80             0.67              nan              nan  max sd 0.003 | T bots/genuine 0.43/0.61
+ring 10% {'camo': 20}                            0.07             0.35             0.25             0.96             0.24             0.38             0.36              nan              nan  max sd 0.002 | T bots/genuine 0.82/0.63
+ring 10% {'dens': 0.3, 'camo': 20}               0.08             0.54             0.93             0.81             0.24             0.93             0.83              nan              nan  max sd 0.002 | T bots/genuine 0.31/0.65
+spammer 10% {'back': 0.3}                        0.09             0.54             0.57             0.71             0.26             0.56             0.52              nan              nan  max sd 0.001 | T bots/genuine 0.73/0.71
+spammer 10% {'back': 0.6}                        0.09             0.41             0.30             0.72             0.27             0.34             0.32              nan              nan  max sd 0.001 | T bots/genuine 0.97/0.73
+
+clean graph, mean trust by out-degree
+out-degree    nodes            raw r       smoothed R              1-d             farm          T (R,d)     T (R,d,farm)        exp(-|z|)        T (R,d,z)
+1-2           37929             0.29             0.68             0.99             0.77             0.67             0.55             0.68             0.45
+3-5            9206             0.36             0.72             0.95             0.87             0.68             0.61             0.09             0.06
+6-10           4803             0.38             0.75             0.95             1.00             0.71             0.71             0.15             0.11
+11-30          4633             0.39             0.79             0.96             1.00             0.75             0.75             0.24             0.18
+31-100         2949             0.43             0.84             0.95             1.00             0.79             0.79             0.14             0.11
+101+            821             0.46             0.83             0.95             1.00             0.78             0.78             0.01             0.01
+total 187s

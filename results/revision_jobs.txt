@@ -1,0 +1,12 @@
+reference data/soc-Epinions1/soc-Epinions1.txt results/reference_epinions.csv 5 200
+reference data/soc-Slashdot0902/soc-Slashdot0902.txt results/reference_slashdot.csv 5 200
+reference data/ego-Twitter/twitter_combined.txt results/reference_twitter.csv 5 200
+kbudget data/soc-Epinions1/soc-Epinions1.txt results/kbudget_epinions_k50.csv 50 5 200
+kbudget data/soc-Epinions1/soc-Epinions1.txt results/kbudget_epinions_k10.csv 10 5 200
+kbudget data/soc-Epinions1/soc-Epinions1.txt results/kbudget_epinions_k200.csv 200 5 200
+kbudget data/soc-Slashdot0902/soc-Slashdot0902.txt results/kbudget_slashdot_k50.csv 50 5 200
+kbudget data/soc-Slashdot0902/soc-Slashdot0902.txt results/kbudget_slashdot_k10.csv 10 5 200
+kbudget data/soc-Slashdot0902/soc-Slashdot0902.txt results/kbudget_slashdot_k200.csv 200 5 200
+kbudget data/ego-Twitter/twitter_combined.txt results/kbudget_twitter_k50.csv 50 5 200
+kbudget data/ego-Twitter/twitter_combined.txt results/kbudget_twitter_k10.csv 10 5 200
+kbudget data/ego-Twitter/twitter_combined.txt results/kbudget_twitter_k200.csv 200 5 200

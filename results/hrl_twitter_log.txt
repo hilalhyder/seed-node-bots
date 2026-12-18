@@ -1,0 +1,147 @@
+81306 nodes, k=50, followers needed for top 50: 915
+SDC seed rule (>=1) on clean graph: 45% of nodes with influence direction, 47% with raw follow direction
+
+share of bots passing SDC seed rule: influence direction / raw follow direction
+  farm                        0% / 100%
+  ring                        0% / 98%
+  spammer                     0% / 100%
+  mimic                      36% / 55%
+  mixed                       9% / 88%
+  farm_few                    0% / 100%
+  ring_few                    0% / 99%
+  ring {'camo': 20}           0% / 100%
+  spammer {'back': 0.3}       0% / 100%
+  spammer {'back': 0.6}       0% / 100%
+112 distinct seed sets, 224s so far
+
+bot capture rate                      degree           k-shell          PageRank   SDC (netdegree) trusted followers    BR-SDC literal  BR-SDC full cost    DegreeDiscount
+farm                                   0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+ring                                   0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+spammer                                0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+mimic                                  0.067             0.073             0.167             0.080             0.087             0.087             0.087             0.093
+mixed                                  0.027             0.040             0.113             0.013             0.033             0.020             0.020             0.033
+farm_few                               0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+ring_few                               0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+ring {'camo': 20}                      0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+spammer {'back': 0.3}                  0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+spammer {'back': 0.6}                  0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+
+IC 0.01: clean reach                  degree           k-shell          PageRank   SDC (netdegree) trusted followers    BR-SDC literal  BR-SDC full cost    DegreeDiscount
+                                      1998.6             143.4            1912.4            2046.3            1981.6            2030.8            2034.6            2021.1
+
+IC 0.01: HRL                          degree           k-shell          PageRank   SDC (netdegree) trusted followers    BR-SDC literal  BR-SDC full cost    DegreeDiscount
+farm                                   0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+ring                                   0.000            -0.001             0.000             0.000             0.000             0.000             0.000             0.000
+spammer                                0.002            -0.001            -0.039             0.003             0.000            -0.004             0.001             0.001
+mimic                                  0.032             0.018             0.031             0.034             0.038             0.029             0.031             0.037
+mixed                                  0.013             0.011             0.008             0.008             0.013             0.004             0.007             0.012
+farm_few                               0.002             0.000             0.167             0.055             0.000             0.000             0.000             0.012
+ring_few                               0.145             0.000             0.019             0.153             0.000             0.001             0.002             0.154
+ring {'camo': 20}                      0.003             0.002            -0.001             0.003             0.000            -0.004            -0.003             0.000
+spammer {'back': 0.3}                  0.003             0.001            -0.049             0.003             0.001            -0.004            -0.003             0.002
+spammer {'back': 0.6}                  0.005            -0.002            -0.044             0.003             0.000            -0.004            -0.001             0.000
+
+IC 0.01: displacement                 degree           k-shell          PageRank   SDC (netdegree) trusted followers    BR-SDC literal  BR-SDC full cost    DegreeDiscount
+farm                                   0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+ring                                   0.000            -0.001             0.000             0.000             0.000             0.000             0.000             0.000
+spammer                                0.002            -0.001            -0.039             0.003             0.000            -0.004             0.001             0.001
+mimic                                  0.009             0.000            -0.034             0.000             0.006            -0.003             0.001             0.002
+mixed                                  0.002             0.000            -0.035             0.002             0.000            -0.004             0.000             0.000
+farm_few                               0.002             0.000             0.167             0.055             0.000             0.000             0.000             0.012
+ring_few                               0.145             0.000             0.019             0.153             0.000             0.001             0.002             0.154
+ring {'camo': 20}                      0.003             0.002            -0.001             0.003             0.000            -0.004            -0.003             0.000
+spammer {'back': 0.3}                  0.003             0.001            -0.049             0.003             0.001            -0.004            -0.003             0.002
+spammer {'back': 0.6}                  0.005            -0.002            -0.044             0.003             0.000            -0.004            -0.001             0.000
+
+IC 0.01: RHR                          degree           k-shell          PageRank   SDC (netdegree) trusted followers    BR-SDC literal  BR-SDC full cost    DegreeDiscount
+farm                                   0.977             0.070             0.935             1.000             0.968             0.992             0.994             0.988
+ring                                   0.976             0.070             0.935             1.000             0.968             0.992             0.994             0.988
+spammer                                0.974             0.070             0.971             0.997             0.968             0.997             0.994             0.987
+mimic                                  0.946             0.069             0.905             0.966             0.932             0.964             0.964             0.951
+mixed                                  0.964             0.069             0.927             0.992             0.956             0.988             0.988             0.976
+farm_few                               0.974             0.070             0.779             0.945             0.968             0.992             0.994             0.976
+ring_few                               0.835             0.070             0.917             0.847             0.968             0.991             0.992             0.835
+ring {'camo': 20}                      0.974             0.070             0.936             0.997             0.968             0.997             0.997             0.988
+spammer {'back': 0.3}                  0.974             0.070             0.980             0.997             0.968             0.997             0.997             0.985
+spammer {'back': 0.6}                  0.972             0.070             0.976             0.997             0.968             0.997             0.995             0.988
+largest SD of HRL across runs: 0.021   (259s)
+
+IC 0.05: clean reach                  degree           k-shell          PageRank   SDC (netdegree) trusted followers    BR-SDC literal  BR-SDC full cost    DegreeDiscount
+                                     24638.7           24122.0           24699.7           24708.0           24623.2           24710.4           24728.8           24665.9
+
+IC 0.05: HRL                          degree           k-shell          PageRank   SDC (netdegree) trusted followers    BR-SDC literal  BR-SDC full cost    DegreeDiscount
+farm                                   0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+ring                                   0.000            -0.000             0.000             0.000             0.000             0.000             0.000             0.000
+spammer                                0.000            -0.000             0.001             0.001             0.000             0.000             0.000             0.000
+mimic                                  0.001             0.000             0.003             0.001             0.002             0.001             0.001             0.001
+mixed                                  0.001             0.000             0.001             0.000             0.001             0.000             0.001             0.000
+farm_few                               0.000             0.000             0.006             0.002             0.000             0.000             0.000             0.000
+ring_few                               0.003             0.000             0.000             0.004             0.000             0.000             0.000             0.004
+ring {'camo': 20}                      0.000             0.000             0.000             0.000            -0.000             0.000             0.001             0.000
+spammer {'back': 0.3}                  0.000             0.000             0.001             0.000            -0.000             0.000             0.001             0.000
+spammer {'back': 0.6}                  0.000            -0.000             0.002             0.000            -0.000             0.000             0.001             0.000
+
+IC 0.05: displacement                 degree           k-shell          PageRank   SDC (netdegree) trusted followers    BR-SDC literal  BR-SDC full cost    DegreeDiscount
+farm                                   0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+ring                                   0.000            -0.000             0.000             0.000             0.000             0.000             0.000             0.000
+spammer                                0.000            -0.000             0.001             0.001             0.000             0.000             0.000             0.000
+mimic                                  0.001             0.000             0.000             0.000             0.000             0.000            -0.000             0.000
+mixed                                  0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+farm_few                               0.000             0.000             0.006             0.002             0.000             0.000             0.000             0.000
+ring_few                               0.003             0.000             0.000             0.004             0.000             0.000             0.000             0.004
+ring {'camo': 20}                      0.000             0.000             0.000             0.000            -0.000             0.000             0.001             0.000
+spammer {'back': 0.3}                  0.000             0.000             0.001             0.000            -0.000             0.000             0.001             0.000
+spammer {'back': 0.6}                  0.000            -0.000             0.002             0.000            -0.000             0.000             0.001             0.000
+
+IC 0.05: RHR                          degree           k-shell          PageRank   SDC (netdegree) trusted followers    BR-SDC literal  BR-SDC full cost    DegreeDiscount
+farm                                   0.996             0.975             0.999             0.999             0.996             0.999             1.000             0.997
+ring                                   0.996             0.975             0.999             0.999             0.996             0.999             1.000             0.997
+spammer                                0.996             0.975             0.998             0.999             0.996             0.999             1.000             0.997
+mimic                                  0.995             0.975             0.996             0.999             0.993             0.998             0.999             0.996
+mixed                                  0.996             0.975             0.998             0.999             0.995             0.999             0.999             0.997
+farm_few                               0.996             0.975             0.993             0.998             0.996             0.999             1.000             0.997
+ring_few                               0.993             0.975             0.998             0.995             0.996             0.999             1.000             0.993
+ring {'camo': 20}                      0.996             0.975             0.999             0.999             0.996             0.999             0.999             0.997
+spammer {'back': 0.3}                  0.996             0.975             0.998             0.999             0.996             0.999             0.999             0.997
+spammer {'back': 0.6}                  0.996             0.975             0.997             0.999             0.996             0.999             0.999             0.997
+largest SD of HRL across runs: 0.001   (384s)
+
+WC: clean reach                       degree           k-shell          PageRank   SDC (netdegree) trusted followers    BR-SDC literal  BR-SDC full cost    DegreeDiscount
+                                     12507.2             171.9           12848.3           12345.1           12398.8           12131.1           12221.5           12462.9
+
+WC: HRL                               degree           k-shell          PageRank   SDC (netdegree) trusted followers    BR-SDC literal  BR-SDC full cost    DegreeDiscount
+farm                                   0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+ring                                  -0.001             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+spammer                                0.005             0.000            -0.034             0.000             0.000            -0.008             0.000            -0.000
+mimic                                  0.033             0.017             0.035             0.045             0.033             0.033             0.038             0.032
+mixed                                  0.012             0.010             0.008             0.009             0.011             0.001             0.009             0.007
+farm_few                               0.002             0.000             0.164             0.067             0.000             0.000             0.000             0.006
+ring_few                               0.141             0.000             0.022             0.159             0.000             0.000             0.003             0.138
+ring {'camo': 20}                      0.004             0.001            -0.002            -0.000            -0.002            -0.008            -0.000             0.000
+spammer {'back': 0.3}                  0.004             0.001            -0.039            -0.001            -0.003            -0.008            -0.007            -0.000
+spammer {'back': 0.6}                  0.005             0.001            -0.039            -0.001            -0.002            -0.008            -0.001             0.000
+
+WC: displacement                      degree           k-shell          PageRank   SDC (netdegree) trusted followers    BR-SDC literal  BR-SDC full cost    DegreeDiscount
+farm                                   0.000             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+ring                                  -0.001             0.000             0.000             0.000             0.000             0.000             0.000             0.000
+spammer                                0.005             0.000            -0.034             0.000             0.000            -0.008             0.000            -0.000
+mimic                                  0.009             0.000            -0.029             0.000             0.006            -0.005             0.001            -0.001
+mixed                                  0.004             0.002            -0.031            -0.000             0.000            -0.008             0.000             0.000
+farm_few                               0.002             0.000             0.164             0.067             0.000             0.000             0.000             0.006
+ring_few                               0.141             0.000             0.022             0.159             0.000             0.000             0.003             0.138
+ring {'camo': 20}                      0.004             0.001            -0.002            -0.000            -0.002            -0.008            -0.000             0.000
+spammer {'back': 0.3}                  0.004             0.001            -0.039            -0.001            -0.003            -0.008            -0.007            -0.000
+spammer {'back': 0.6}                  0.005             0.001            -0.039            -0.001            -0.002            -0.008            -0.001             0.000
+
+WC: RHR                               degree           k-shell          PageRank   SDC (netdegree) trusted followers    BR-SDC literal  BR-SDC full cost    DegreeDiscount
+farm                                   0.973             0.013             1.000             0.961             0.965             0.944             0.951             0.970
+ring                                   0.975             0.013             1.000             0.961             0.965             0.944             0.951             0.970
+spammer                                0.969             0.013             1.034             0.961             0.965             0.952             0.951             0.970
+mimic                                  0.941             0.013             0.965             0.917             0.934             0.913             0.915             0.939
+mixed                                  0.962             0.013             0.992             0.952             0.955             0.943             0.943             0.963
+farm_few                               0.972             0.013             0.836             0.897             0.965             0.944             0.951             0.965
+ring_few                               0.836             0.013             0.978             0.808             0.965             0.944             0.949             0.836
+ring {'camo': 20}                      0.969             0.013             1.002             0.961             0.967             0.952             0.952             0.970
+spammer {'back': 0.3}                  0.970             0.013             1.039             0.961             0.968             0.952             0.958             0.970
+spammer {'back': 0.6}                  0.969             0.013             1.039             0.961             0.967             0.952             0.952             0.970
+largest SD of HRL across runs: 0.020   (521s)

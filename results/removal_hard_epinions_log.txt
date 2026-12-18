@@ -1,0 +1,18 @@
+[13s] 75879 nodes, clean seeds ready
+[85s] seeds done farm 20
+[164s] seeds done few-active 5
+[238s] seeds done few-active 20
+[311s] seeds done churn@3 5
+[383s] seeds done churn@3 20
+[459s] seeds done ring+back@3 5
+[535s] seeds done ring+back@3 20
+[606s] seeds done churn@13 5
+[677s] seeds done churn@13 20
+[762s] seeds done core 5
+[847s] seeds done core 20
+821 distinct seed sets
+[871s] 0.01: 600 sets simulated
+[880s] 0.01: 821 sets simulated
+[1691s] WC: 600 sets simulated
+[2003s] WC: 821 sets simulated
+finished 2003

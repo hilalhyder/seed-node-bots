@@ -1,0 +1,25 @@
+[    2s] labelled users: 1,000,000; bots 139,943 (14.0%); humans 860,057
+[    3s] split test: 100,000 users, bots 29.4%
+[    3s] split train: 700,000 users, bots 7.8%
+[    3s] split val: 200,000 users, bots 28.0%
+[    3s] reading user.json
+[   10s] user.json users not in label.csv: 0; labelled users without a user.json record: 0
+[   10s] verified: humans 95,398, bots 0
+[   10s] streaming edge.csv
+[   81s] relation types (14): post 88,217,457, discuss 66,000,633, mentioned 4,759,388, following 2,626,979, contain 1,998,788, retweeted 1,580,643, followers 1,116,655, replied_to 1,114,980, membership 1,022,587, like 595,794, followed 493,556, pinned 347,131, quoted 289,476, own 21,870
+[   81s] follow edges with an unlabelled end (dropped): {}
+[   83s] 'following' edges 2,626,979 (distinct); 'followers' edges reversed 1,116,655 (distinct); in both 31,731; 'followers' adds 1,084,924
+[   85s] follow graph: 3,711,903 edges after dedup, 0 self-links dropped
+[   85s] users with 'following' edges: 9,936; out-degree <= following_count for 98.6%; equal for 7.7%; median ratio 0.526
+[   85s]   user u[redacted]: 34 'following' edges, following_count 35
+[   85s]   user u[redacted]: 243 'following' edges, following_count 413
+[   85s]   user u[redacted]: 274 'following' edges, following_count 1665
+[   85s]   user u[redacted]: 29 'following' edges, following_count 6
+[   85s]   user u[redacted]: 122 'following' edges, following_count 1408
+[   85s] edges touching a bot: 14.3%; bot->human (bot follows human) 9.4%, human->bot 4.1%, bot->bot 0.7%
+[   85s] users with at least one follow edge: 693,761 (69.4%); bots among them 11.7%
+[   85s] largest weakly connected component: 693,759 users (69.4%), bots 11.7%
+[   85s] clean graph G (humans only): 860,057 nodes, 3,181,851 edges, largest WCC 589,924
+[   85s] TrustRank verified set (verified humans who follow someone): 1,404
+[   85s] test split graph: 100,000 users, 155,689 edges among them, bots 29.4%
+[   90s] written to data\TwiBot-22\converted

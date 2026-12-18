@@ -1,0 +1,8 @@
+[11s] 82168 nodes, clean seeds ready
+[72s] seeds done farm 20
+[134s] seeds done ring+back@3 5
+[197s] seeds done ring+back@3 20
+331 distinct seed sets
+[225s] 0.01: 331 sets simulated
+[641s] WC: 331 sets simulated
+finished 641

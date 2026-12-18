@@ -1,0 +1,52 @@
+[377s] 82168 nodes, k = 50, clean seeds ready; top-50 needs 529 followers
+[745s] seeds done ('farm', 0.1, 5)
+[1138s] seeds done ('farm', 0.1, 20)
+[1455s] seeds done ('farm', 0.1, 100)
+[1867s] seeds done ('ring', 0.1, 5)
+[2266s] seeds done ('ring', 0.1, 20)
+[2580s] seeds done ('ring', 0.1, 100)
+[2904s] seeds done ('vouch6', 0.1, 5)
+[3358s] seeds done ('vouch6', 0.1, 20)
+[3773s] seeds done ('vouch6', 0.1, 100)
+[4234s] seeds done ('core', 0.1, 5)
+[4637s] seeds done ('core', 0.1, 20)
+[5026s] seeds done ('core', 0.1, 100)
+[5374s] seeds done ('few-active', 0.1, 5)
+[5861s] seeds done ('few-active', 0.1, 20)
+[6360s] seeds done ('few-active', 0.1, 100)
+607 distinct seed sets
+
+[6589s] 0.01, k = 50; clean reach % of best: degree 100%, PageRank 99%, SDC 95%, BR-SDC 94%, trusted followers 99%, trusted PageRank 99%, k-shell 83%, LeaderRank 99%, TrustRank 93%, VoteRank 100%, Degree Discount 100%, Betweenness 78%, Greedy 95%
+  farm        10% b=5     degree   2.4% PageRa   6.4% SDC   1.7% BR-SDC   0.0% truste   0.0% truste   0.0% k-shel   0.0% Leader   3.0% TrustR   0.0% VoteRa   2.1% Degree   2.2% Betwee  -1.5% Greedy   2.0%
+  farm        10% b=20    degree   9.5% PageRa  13.1% SDC   9.6% BR-SDC   0.0% truste   0.0% truste  -0.0% k-shel   0.0% Leader   0.3% TrustR   0.0% VoteRa   9.7% Degree   9.6% Betwee  -1.7% Greedy   3.1%
+  farm        10% b=100   degree   0.0% PageRa   0.8% SDC  12.4% BR-SDC   0.0% truste   0.0% truste   0.0% k-shel   0.0% Leader   0.0% TrustR   0.0% VoteRa   0.1% Degree   0.0% Betwee  -1.5% Greedy   0.1%
+  ring        10% b=5     degree   2.4% PageRa   4.3% SDC   1.7% BR-SDC   2.2% truste   1.7% truste  -0.1% k-shel   0.0% Leader   3.5% TrustR   0.0% VoteRa   2.2% Degree   2.2% Betwee  -1.3% Greedy   2.0%
+  ring        10% b=20    degree   9.5% PageRa   5.5% SDC   9.6% BR-SDC   9.7% truste  -0.5% truste   0.0% k-shel   0.0% Leader   2.9% TrustR   0.0% VoteRa   9.7% Degree   9.6% Betwee  -1.1% Greedy   8.2%
+  ring        10% b=100   degree   3.7% PageRa  -0.1% SDC  46.6% BR-SDC  -0.6% truste  -0.4% truste  -0.1% k-shel   0.0% Leader   0.1% TrustR   0.0% VoteRa   8.9% Degree   5.7% Betwee  -0.3% Greedy   3.7%
+  vouch6      10% b=5     degree   2.4% PageRa   4.1% SDC   1.7% BR-SDC   2.9% truste   1.7% truste   4.6% k-shel   0.0% Leader   2.7% TrustR   0.0% VoteRa   2.1% Degree   2.2% Betwee  -1.4% Greedy   1.5%
+  vouch6      10% b=20    degree   0.1% PageRa   2.5% SDC   9.6% BR-SDC  10.4% truste   0.3% truste   8.5% k-shel   0.0% Leader   0.1% TrustR   0.0% VoteRa   6.5% Degree   0.1% Betwee  -1.3% Greedy   0.7%
+  vouch6      10% b=100   degree   0.0% PageRa  -0.1% SDC   0.1% BR-SDC   5.4% truste   0.0% truste   0.2% k-shel   0.0% Leader   0.0% TrustR   0.0% VoteRa   0.0% Degree   0.0% Betwee  -1.1% Greedy   0.4%
+  core        10% b=5     degree   2.4% PageRa   3.5% SDC   1.7% BR-SDC   0.8% truste   1.7% truste   0.1% k-shel  98.1% Leader   3.5% TrustR   0.0% VoteRa   2.7% Degree   2.2% Betwee  -1.3% Greedy   1.8%
+  core        10% b=20    degree   9.5% PageRa   0.9% SDC   9.6% BR-SDC   9.0% truste  -0.7% truste   0.1% k-shel  77.3% Leader   2.2% TrustR   0.0% VoteRa   9.7% Degree   9.6% Betwee  -1.1% Greedy   7.5%
+  core        10% b=100   degree   0.3% PageRa  -0.1% SDC  47.9% BR-SDC  -1.7% truste  -0.8% truste   0.1% k-shel  59.0% Leader   0.1% TrustR   0.0% VoteRa   4.3% Degree   0.2% Betwee  -0.7% Greedy  11.1%
+  few-active  10% b=5     degree   2.4% PageRa   8.2% SDC   2.6% BR-SDC   3.0% truste   1.7% truste   3.4% k-shel   0.0% Leader   7.2% TrustR   4.8% VoteRa   2.1% Degree   2.2% Betwee  -1.3% Greedy   2.2%
+  few-active  10% b=20    degree   9.5% PageRa  15.1% SDC   9.6% BR-SDC  10.1% truste   4.3% truste   1.9% k-shel   0.0% Leader  12.3% TrustR   7.0% VoteRa   9.7% Degree   9.6% Betwee  -1.2% Greedy   7.2%
+  few-active  10% b=100   degree   0.3% PageRa   1.6% SDC  47.4% BR-SDC  10.3% truste  -0.0% truste   0.1% k-shel   0.0% Leader   0.3% TrustR   0.5% VoteRa   6.6% Degree   0.4% Betwee  -1.0% Greedy   1.1%
+
+[8283s] WC, k = 50; clean reach % of best: degree 99%, PageRank 100%, SDC 69%, BR-SDC 58%, trusted followers 99%, trusted PageRank 100%, k-shell 55%, LeaderRank 99%, TrustRank 90%, VoteRank 99%, Degree Discount 99%, Betweenness 62%, Greedy 100%
+  farm        10% b=5     degree   3.2% PageRa  11.6% SDC   3.1% BR-SDC   0.0% truste   0.0% truste   0.0% k-shel   0.0% Leader   5.1% TrustR   0.0% VoteRa   3.2% Degree   3.3% Betwee  -2.2% Greedy   3.3%
+  farm        10% b=20    degree  15.5% PageRa  22.3% SDC  28.2% BR-SDC   0.0% truste   0.0% truste   0.0% k-shel   0.0% Leader   0.4% TrustR   0.0% VoteRa  15.7% Degree  15.4% Betwee  -3.0% Greedy  14.5%
+  farm        10% b=100   degree   0.0% PageRa   1.3% SDC  33.4% BR-SDC   0.0% truste   0.0% truste   0.0% k-shel   0.0% Leader   0.0% TrustR   0.0% VoteRa   0.1% Degree   0.0% Betwee  -2.5% Greedy   1.4%
+  ring        10% b=5     degree   3.2% PageRa   7.4% SDC   3.1% BR-SDC   2.1% truste   3.3% truste  -0.0% k-shel   0.0% Leader   5.8% TrustR   0.0% VoteRa   3.2% Degree   3.3% Betwee  -1.9% Greedy   3.3%
+  ring        10% b=20    degree  15.5% PageRa   9.3% SDC  28.2% BR-SDC  18.3% truste  -0.0% truste   0.0% k-shel   0.0% Leader   4.9% TrustR   0.0% VoteRa  15.7% Degree  15.4% Betwee  -1.6% Greedy   6.9%
+  ring        10% b=100   degree   5.2% PageRa   0.1% SDC  79.7% BR-SDC  -4.4% truste  -0.1% truste  -0.0% k-shel   0.0% Leader   0.1% TrustR   0.0% VoteRa  14.3% Degree   8.7% Betwee  -0.7% Greedy   0.3%
+  vouch6      10% b=5     degree   3.2% PageRa   6.8% SDC   3.1% BR-SDC   5.6% truste   3.3% truste   7.8% k-shel   0.0% Leader   4.6% TrustR   0.0% VoteRa   3.2% Degree   3.3% Betwee  -2.1% Greedy   3.3%
+  vouch6      10% b=20    degree   0.2% PageRa   4.0% SDC  28.2% BR-SDC  24.8% truste   0.8% truste  14.3% k-shel   0.0% Leader   0.2% TrustR   0.0% VoteRa  10.4% Degree   0.2% Betwee  -1.9% Greedy   5.5%
+  vouch6      10% b=100   degree   0.0% PageRa   0.1% SDC   0.2% BR-SDC  10.3% truste   0.0% truste   0.2% k-shel   0.0% Leader   0.0% TrustR   0.0% VoteRa   0.0% Degree   0.0% Betwee  -1.9% Greedy   0.2%
+  core        10% b=5     degree   3.2% PageRa   5.6% SDC   3.1% BR-SDC  -3.1% truste   3.0% truste   0.2% k-shel  99.6% Leader   5.8% TrustR   0.0% VoteRa   3.7% Degree   3.3% Betwee  -1.9% Greedy   3.2%
+  core        10% b=20    degree  15.5% PageRa   1.5% SDC  28.2% BR-SDC  17.4% truste  -0.1% truste   0.2% k-shel  96.7% Leader   3.7% TrustR   0.0% VoteRa  15.7% Degree  15.4% Betwee  -1.3% Greedy   3.0%
+  core        10% b=100   degree   0.5% PageRa   0.1% SDC  79.6% BR-SDC  -7.9% truste  -0.2% truste   0.2% k-shel  92.3% Leader   0.1% TrustR   0.0% VoteRa   6.6% Degree   0.4% Betwee  -1.0% Greedy   0.3%
+  few-active  10% b=5     degree   3.2% PageRa  14.7% SDC   6.8% BR-SDC   6.3% truste   3.3% truste   6.1% k-shel   0.0% Leader  12.4% TrustR   8.5% VoteRa   3.2% Degree   3.3% Betwee  -1.9% Greedy   3.2%
+  few-active  10% b=20    degree  15.5% PageRa  26.0% SDC  27.8% BR-SDC  22.7% truste   7.3% truste   3.5% k-shel   0.0% Leader  21.5% TrustR  11.9% VoteRa  15.7% Degree  15.4% Betwee  -1.8% Greedy  15.0%
+  few-active  10% b=100   degree   0.4% PageRa   2.7% SDC  79.7% BR-SDC  23.4% truste  -0.0% truste   0.0% k-shel   0.0% Leader   0.4% TrustR   1.1% VoteRa  10.7% Degree   0.7% Betwee  -1.4% Greedy   4.4%
+finished 8283

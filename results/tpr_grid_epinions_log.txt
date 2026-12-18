@@ -1,0 +1,53 @@
+[1s] 75879 nodes, 508837 edges, 41% returned, max followers 3035, max followed 1801, top-50 needs 512 followers
+[1s] clean seeds ready
+verdict is about: trusted PageRank vs PageRank
+[3s] seeds done: farm 10% 5 boosted
+[6s] seeds done: farm 10% 20 boosted
+[8s] seeds done: farm 10% 100 boosted
+[11s] seeds done: farm 10% 1000 boosted
+[14s] seeds done: ring 10% 5 boosted
+[17s] seeds done: ring 10% 20 boosted
+[20s] seeds done: ring 10% 100 boosted
+[22s] seeds done: ring 10% 1000 boosted
+[25s] seeds done: farm 1% 20 boosted
+[27s] seeds done: farm 5% 20 boosted
+[29s] seeds done: ring 1% 20 boosted
+[31s] seeds done: ring 5% 20 boosted
+[31s] 139 distinct seed sets
+IC 0.01: best clean reach 1032 = 1.36% of nodes
+[35s] IC 0.01 simulated
+
+IC 0.01                                   degree            PageRank                 SDC   trusted followers    trusted PageRank              BR-SDC
+clean reach (% of best)             1000 (97.8%)         978 (95.6%)        1020 (99.8%)         995 (97.3%)         978 (95.6%)        1022 (100.0%)
+farm 10%, 5 boosted                 3.1% (0.0%)        5.0% (1.7%)        3.3% (0.0%)       -0.3% (0.0%)        0.0% (0.0%)        0.0% (0.0%) trusted PageRank:pass trusted followers:pass BR-SDC:pass
+farm 10%, 20 boosted               13.3% (0.3%)        2.2% (1.4%)       14.0% (0.3%)       -0.3% (0.0%)        0.0% (0.0%)        0.0% (0.0%) trusted PageRank:pass trusted followers:pass BR-SDC:pass
+farm 10%, 100 boosted              -0.0% (0.1%)        0.1% (0.3%)       -0.0% (0.0%)       -0.3% (0.0%)        0.0% (0.0%)        0.0% (0.0%)
+farm 10%, 1000 boosted              0.0% (0.0%)        0.0% (0.1%)        0.0% (0.0%)       -0.3% (0.0%)        0.0% (0.0%)        0.0% (0.0%)
+ring 10%, 5 boosted                 3.1% (0.0%)        4.7% (0.5%)        3.3% (0.0%)        2.6% (0.0%)       -0.9% (0.1%)        3.0% (0.0%) trusted PageRank:pass trusted followers:FAIL BR-SDC:FAIL
+ring 10%, 20 boosted               13.5% (0.1%)        0.5% (0.6%)       14.2% (0.1%)        2.7% (0.9%)       -0.9% (0.0%)       11.0% (0.7%) trusted followers:pass BR-SDC:FAIL
+ring 10%, 100 boosted               4.0% (0.7%)       -0.0% (0.1%)       11.6% (0.2%)       -0.3% (0.0%)       -0.9% (0.0%)        0.1% (0.0%) trusted followers:pass BR-SDC:pass
+ring 10%, 1000 boosted             -0.0% (0.1%)        0.0% (0.1%)       -0.0% (0.0%)       -0.3% (0.0%)       -0.9% (0.0%)        0.1% (0.0%)
+farm 1%, 20 boosted                 0.0% (0.0%)        0.2% (0.2%)        0.0% (0.0%)        0.0% (0.0%)        0.0% (0.0%)        0.0% (0.0%)
+farm 5%, 20 boosted                 0.1% (0.1%)        0.3% (0.2%)        1.5% (0.4%)        0.0% (0.0%)        0.0% (0.0%)        0.0% (0.0%)
+ring 1%, 20 boosted                 0.0% (0.0%)        0.0% (0.1%)        0.0% (0.0%)       -0.3% (0.0%)       -0.0% (0.0%)        0.0% (0.0%)
+ring 5%, 20 boosted                13.5% (0.1%)        0.3% (0.2%)       14.2% (0.1%)       -0.3% (0.0%)       -0.9% (0.0%)        0.1% (0.1%)
+[162s] WC simulated
+
+WC                                        degree            PageRank                 SDC   trusted followers    trusted PageRank              BR-SDC
+clean reach (% of best)            15401 (99.9%)       15274 (99.0%)       15303 (99.2%)       15421 (100.0%)       15399 (99.9%)       15171 (98.4%)
+farm 10%, 5 boosted                 2.3% (0.0%)        5.3% (2.0%)        3.0% (0.0%)        0.2% (0.0%)        0.0% (0.0%)        0.0% (0.0%) trusted PageRank:pass trusted followers:pass BR-SDC:pass
+farm 10%, 20 boosted               14.2% (0.4%)        2.2% (1.6%)       14.9% (0.4%)        0.2% (0.0%)       -0.0% (0.1%)        0.0% (0.0%) trusted PageRank:pass trusted followers:pass BR-SDC:pass
+farm 10%, 100 boosted              -0.0% (0.0%)        0.1% (0.3%)        0.0% (0.1%)        0.2% (0.0%)        0.0% (0.0%)        0.0% (0.0%)
+farm 10%, 1000 boosted              0.0% (0.0%)       -0.0% (0.1%)        0.0% (0.0%)        0.2% (0.0%)        0.0% (0.0%)        0.0% (0.0%)
+ring 10%, 5 boosted                 2.3% (0.0%)        5.0% (0.6%)        3.0% (0.0%)        2.5% (0.0%)       -0.4% (0.0%)        3.0% (0.0%) trusted PageRank:pass trusted followers:FAIL BR-SDC:FAIL
+ring 10%, 20 boosted               14.5% (0.1%)        0.7% (0.5%)       15.2% (0.1%)        2.6% (1.0%)       -0.3% (0.0%)       10.7% (1.0%) trusted followers:pass BR-SDC:FAIL
+ring 10%, 100 boosted               3.4% (0.8%)        0.0% (0.1%)       12.2% (0.2%)        0.1% (0.0%)       -0.3% (0.0%)        0.1% (0.0%) trusted followers:pass BR-SDC:pass
+ring 10%, 1000 boosted             -0.0% (0.0%)        0.0% (0.1%)        0.1% (0.1%)        0.1% (0.0%)       -0.3% (0.0%)        0.1% (0.0%)
+farm 1%, 20 boosted                 0.0% (0.0%)        0.1% (0.2%)        0.0% (0.0%)        0.0% (0.0%)        0.0% (0.0%)        0.0% (0.0%)
+farm 5%, 20 boosted                 0.1% (0.1%)        0.3% (0.2%)        1.6% (0.3%)        0.0% (0.0%)        0.0% (0.0%)        0.0% (0.0%)
+ring 1%, 20 boosted                 0.0% (0.0%)        0.0% (0.0%)        0.0% (0.0%)        0.2% (0.0%)       -0.0% (0.1%)        0.0% (0.0%)
+ring 5%, 20 boosted                14.5% (0.1%)        0.3% (0.2%)       15.2% (0.1%)        0.1% (0.0%)       -0.3% (0.0%)        0.0% (0.1%)
+
+largest bot capture rate: 0.00
+VERDICT: PASS (6 informative cells)
+[163s] finished

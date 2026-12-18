@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/*
+!data/README.md
+!data/get_data.py

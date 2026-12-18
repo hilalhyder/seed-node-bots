@@ -1,0 +1,833 @@
+title,year,id,via
+Decentralized Reward Allocation Mechanism with Sybil Resilience: The Case of Stake Pools,2025,https://doi.org/10.1109/iwqos65803.2025.11143397,"['OpenAlex: ""influence maximization"" AND ""sybil""']"
+Dynamics and Social Networks,2019,https://openalex.org/W3152170759,"['OpenAlex: ""influence maximization"" AND ""sybil""']"
+Scalable Adversarial Attack Algorithms on Influence Maximization,2023,https://doi.org/10.1145/3539597.3570416,"['OpenAlex: ""influence maximization"" AND ""fake accounts""', 'arXiv: ""influence maximization"" AND ""fake accounts""', 'Crossref: influence maximization sybil attack', 'Crossref: influence maximization poisoning attack fake nodes']"
+ocial bot detection based on active learning and relational graph convolutional neural networks,2023,https://openalex.org/W7162704766,"['OpenAlex: ""seed selection"" AND ""social bots""']"
+Trust-based Sybil nodes detection with robust seed selection and graph pruning on SNS,2015,https://doi.org/10.1109/wifs.2015.7368595,"['OpenAlex: ""seed selection"" AND ""sybil""', 'OpenAlex: ""seed selection"" AND ""sybil""']"
+Improving sybil detection in online social networks,2014,https://doi.org/10.32657/10356/61788,"['OpenAlex: ""seed selection"" AND ""sybil""']"
+"BOTS AMONG US: PREVALENCE, INFLUENCE, AND ROLES OF AUTOMATED ACCOUNTS IN THE GERMAN TWITTER FOLLOW NETWORK",2019,https://doi.org/10.5210/spir.v2019i0.11011,"['OpenAlex: ""influential spreaders"" AND ""social bots""', 'OpenAlex: ""centrality"" AND ""social bots""']"
+Analysis of Ethereum Network Properties and Behavior of Influential Nodes,2020,https://doi.org/10.23919/apnoms50412.2020.9236965,"['OpenAlex: ""influential nodes"" AND ""sybil""']"
+Leveraging neighborhood “structural holes” to identifying key spreaders in social networks,2015,https://doi.org/10.7498/aps.64.020101,"['OpenAlex: ""influential nodes"" AND ""sybil""']"
+Effects of Social Characters in Viral Propagation Seeding Strategies in Online Social Networks,2012,https://doi.org/10.1109/trustcom.2012.5,"['OpenAlex: ""influential nodes"" AND ""sybil""']"
+Sky: Opinion Dynamics Based Consensus for P2P Network with Trust Relationships,2015,https://doi.org/10.1007/978-3-319-27137-8_38,"['OpenAlex: ""influential nodes"" AND ""sybil""', 'arXiv: ""influential nodes"" AND ""sybil""']"
+Visualization of Ethereum P2P network topology and peer properties,2021,https://doi.org/10.1002/nem.2175,"['OpenAlex: ""influential nodes"" AND ""sybil""']"
+Detecting Influential Users in Customer-Oriented Online Communities,2018,https://doi.org/10.1007/978-3-319-93713-7_82,"['OpenAlex: ""influential nodes"" AND ""fake accounts""', 'OpenAlex: ""influential users"" AND ""fake accounts""']"
+Adaptive deep Q-learning model for detecting social bots and influential users in online social networks,2019,https://doi.org/10.1007/s10489-019-01488-3,"['OpenAlex: ""influential users"" AND ""social bots""', 'citedby: TrueTop']"
+Exploring the construction and infiltration strategies of social bots in sina microblog,2020,https://doi.org/10.1038/s41598-020-76814-8,"['OpenAlex: ""influential users"" AND ""social bots""']"
+Particle Swarm Optimization on Deep Reinforcement Learning for Detecting Social Spam Bots and Spam-Influential Users in Twitter Network,2020,https://doi.org/10.1109/jsyst.2020.3034416,"['OpenAlex: ""influential users"" AND ""social bots""']"
+Using Connected Accounts to Enhance Information Spread in Social Networks,2019,https://doi.org/10.1007/978-3-030-36687-2_38,"['OpenAlex: ""influential users"" AND ""social bots""', 'OpenAlex: ""centrality"" AND ""social bots""']"
+TrueTop: A Sybil-Resilient System for User Influence Measurement on Twitter,2015,https://doi.org/10.1109/tnet.2015.2494059,"['OpenAlex: ""influential users"" AND ""sybil""', 'arXiv: ""influential users"" AND ""sybil""', 'citedby: LinkFarming']"
+Using Causality to Infer Coordinated Attacks in Social Media,2025,https://doi.org/10.1609/icwsm.v19i1.35867,"['OpenAlex: ""influential users"" AND ""fake accounts""', 'arXiv: ""influential users"" AND ""fake accounts""']"
+Comparative analysis of social bots and humans during the COVID-19 pandemic,2022,https://doi.org/10.1007/s42001-022-00173-9,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Efficient detection of online communities and social bot activity during electoral campaigns,2021,https://doi.org/10.1080/19331681.2021.1879705,"['OpenAlex: ""centrality"" AND ""social bots""']"
+PEGNN: Peripheral-Enhanced graph neural network for social bot detection,2025,https://doi.org/10.1016/j.eswa.2025.127294,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Deep strategic mediatization: Organizational leaders’ knowledge and usage of social bots in an era of disinformation,2019,https://doi.org/10.1016/j.ijinfomgt.2019.102042,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Multiscale group behavior perception for intelligent social bot detection,2025,https://doi.org/10.1016/j.eswa.2025.129315,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Are social bots a real threat? An agent-based model of the spiral of silence to analyse the impact of manipulative actors in social networks,2019,https://doi.org/10.1080/0960085x.2018.1560920,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Bots fired: examining social bot evidence in online mass shooting conversations,2019,https://doi.org/10.1057/s41599-019-0359-x,"['OpenAlex: ""centrality"" AND ""social bots""', 'citedby: BotsInNets']"
+RoleScan: Enhancing Social Bot Detection Using Social Role Vector,2025,https://doi.org/10.1007/978-981-96-2373-0_5,"['OpenAlex: ""centrality"" AND ""social bots""']"
+"Viral Tweets, Fake News and Social Bots in Post-Factual Politics",2018,https://openalex.org/W2943087902,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Analyzing the pro-Kremlin media on the Czech Twitter through social bot probability,2024,https://doi.org/10.1080/14782804.2024.2308112,"['OpenAlex: ""centrality"" AND ""social bots""']"
+An Optimal Impulsive Control Approach to Dynamic Disinformation-Posting Policy for Social Bots,2025,https://doi.org/10.2139/ssrn.5084337,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Evolving to Evade: Exposing and Mitigating LLM-Assisted Persona Camouflage in Social Bot Detection,2027,https://doi.org/10.32604/cmc.2026.089346,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Automation of Political Propaganda in the Digital Sphere: The Role of Political and Social Bots in Shaping Public Opinion and Political Behaviour,2025,https://doi.org/10.56334/sei/9.1.109,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Bot stamina: examining the influence and staying power of bots in online social networks,2019,https://doi.org/10.1007/s41109-019-0164-x,"['OpenAlex: ""centrality"" AND ""social bots""', 'citedby: BotsInNets']"
+The role of bot squads in the political propaganda on Twitter,2020,https://doi.org/10.1038/s42005-020-0340-4,"['OpenAlex: ""centrality"" AND ""social bots""', 'arXiv: ""centrality"" AND ""social bots""']"
+Disagree? You Must be a Bot! How Beliefs Shape Twitter Profile Perceptions,2021,https://doi.org/10.1145/3411764.3445109,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Artificial Humanity: Counteracting the Threat of Bot Networks on Social Media,2018,https://doi.org/10.2139/ssrn.3275128,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Agent-based models and networks,2025,https://doi.org/10.4337/9781802207309.00027,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Bots in Nets: Empirical Comparative Analysis of Bot Evidence in Social Networks,2018,https://doi.org/10.1007/978-3-030-05414-4_34,"['OpenAlex: ""centrality"" AND ""social bots""']"
+"Automation, Journalism, and Human–Machine Communication: Rethinking Roles and Relationships of Humans and Machines in News",2019,https://doi.org/10.1080/21670811.2019.1577147,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Anatomy of an online misinformation network,2018,https://doi.org/10.1371/journal.pone.0196087,"['OpenAlex: ""centrality"" AND ""social bots""', 'arXiv: ""centrality"" AND ""social bots""']"
+Political Astroturfing on Twitter: How to Coordinate a Disinformation Campaign,2019,https://doi.org/10.1080/10584609.2019.1661888,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Attribution Across Cyber Attack Types: Network Intrusions and Information Operations,2021,https://doi.org/10.1109/ojcoms.2021.3074591,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Role-Aware Contrastive Graph Neural Network for Social Network Analysis in Twitter Bot Detection,2026,https://doi.org/10.1109/iciics67880.2026.11483601,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Multiple rumor source localization in signed social networks driven by data intelligence,2026,https://doi.org/10.3934/math.2026080,"['OpenAlex: ""centrality"" AND ""social bots""']"
+"Make Tweets Great Again: Who Are Opinion Leaders, and What Did They Tweet About Donald Trump?",2021,https://doi.org/10.1177/08944393211008859,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Decentralized Learning Infrastructures for Community Knowledge Building,2019,https://doi.org/10.1109/tlt.2019.2963384,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Are Professionals Immune to Fake News?An Elm-Based Exploration of Experts News Judgment and Information Cue Processing,2025,https://doi.org/10.2139/ssrn.5294254,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Promoting and countering misinformation during Australia’s 2019–2020 bushfires: a case study of polarisation,2022,https://doi.org/10.1007/s13278-022-00892-x,"['OpenAlex: ""centrality"" AND ""social bots""', 'arXiv: ""centrality"" AND ""social bots""']"
+Deepfakes and bots in digital disinformation driven by malicious artificial intelligence,2026,https://doi.org/10.1016/j.ssaho.2026.103784,"['OpenAlex: ""centrality"" AND ""social bots""']"
+A Trust based Privacy Providing Model for Online Social Networks,2021,https://doi.org/10.1016/j.osnem.2021.100138,"['OpenAlex: ""centrality"" AND ""social bots""']"
+"Research on Bangladesh’s July Uprising 2024: A Systematised Bibliographic Review of Themes, Methods, Findings, and Gaps",2026,https://doi.org/10.65826/ijpir.1.2.2026.31,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Valores globais ou locais? O Caso do Conferp na Defesa de uma Conduta Profissional Ética no Brasil,2019,https://openalex.org/W3114183313,"['OpenAlex: ""centrality"" AND ""social bots""']"
+The weaponisation of algorithmic bots in the music industry - market manipulation and policy recommendations,2026,https://doi.org/10.17034/32805623,"['OpenAlex: ""centrality"" AND ""social bots""']"
+"Explainable Machine Learning and Human-Centered Robotic Systems for Collaborative Manufacturing, Rehabilitation, and Advanced Material Design: An Integrated Research Framework",2026,https://doi.org/10.64917/ircee.v13.i02.a03,"['OpenAlex: ""centrality"" AND ""social bots""']"
+Thinking with Robots,2023,https://doi.org/10.1215/00029831-10575162,"['OpenAlex: ""centrality"" AND ""social bots""', 'OpenAlex: ""centrality"" AND ""fake accounts""']"
+Topics (Disinformation),2021,https://doi.org/10.34778/4d,"['OpenAlex: ""centrality"" AND ""social bots""']"
+A Decade of Social Bot Detection,2020,http://arxiv.org/abs/2007.03604v2,"['arXiv: ""centrality"" AND ""social bots""']"
+FedRio: Personalized Federated Social Bot Detection via Cooperative Reinforced Contrastive Adversarial Distillation,2026,http://arxiv.org/abs/2604.10678v2,"['arXiv: ""centrality"" AND ""social bots""']"
+Sybil Attacks on Centrality Measures,2026,https://doi.org/10.1145/3774904.3792561,"['OpenAlex: ""centrality"" AND ""sybil""', 'Crossref: centrality sybil attack k-shell pagerank']"
+Mitigating Sybils in Federated Learning Poisoning,2018,https://doi.org/10.48550/arxiv.1808.04866,"['OpenAlex: ""centrality"" AND ""sybil""', 'arXiv: ""centrality"" AND ""sybil""']"
+TrustChain: A Sybil-resistant scalable blockchain,2017,https://doi.org/10.1016/j.future.2017.08.048,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Detection of Sybil Attack using Centrality and ACO in Opportunistic Networks,2016,https://openalex.org/W2884234202,"['OpenAlex: ""centrality"" AND ""sybil""']"
+A collaborative strategy for detection and eviction of Sybil attacker and Sybil nodes in VANET,2020,https://doi.org/10.1002/dac.4621,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Sybil: or The Two Nations,2017,https://doi.org/10.1093/owc/9780198759898.001.0001,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Quantitative Analysis of the Sybil Attack and Effective Sybil Resistance in Peer-to-Peer Systems,2010,https://doi.org/10.1109/icc.2010.5501977,"['OpenAlex: ""centrality"" AND ""sybil""', 'Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+Sybil attack,2012,https://doi.org/10.1049/etr.2016.0101,"['OpenAlex: ""centrality"" AND ""sybil""', 'Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+Exploiting Temporal Dynamics in Sybil Defenses,2015,https://doi.org/10.1145/2810103.2813693,"['OpenAlex: ""centrality"" AND ""sybil""', 'citedby: LinkFarming']"
+Sybil defenses in mobile social networks,2013,https://doi.org/10.1109/glocom.2013.6831144,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Detection & Prevention of Sybil attack using Artificial Bee Colony Algorithm in proximity of Closeness Centrality,2017,https://openalex.org/W2781878754,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Survey on sybil attack defense mechanisms in wireless ad hoc networks,2018,https://doi.org/10.1016/j.jnca.2018.07.006,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Detection of Sybil Attacks in Decentralized Marketplaces,2025,https://doi.org/10.1007/978-3-031-86637-1_3,"['OpenAlex: ""centrality"" AND ""sybil""']"
+SybilConf: Computational Puzzles for Confining Sybil Attacks,2010,https://doi.org/10.1109/infcomw.2010.5466685,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Surviving Shunning at Central High School: Lessons From Sybil Jordan Hampton for Social Justice Leaders,2019,https://doi.org/10.1177/1052684619884770,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Towards Sybil Resilience in Decentralized Learning,2023,https://doi.org/10.48550/arxiv.2306.15044,"['OpenAlex: ""centrality"" AND ""sybil""', 'arXiv: ""centrality"" AND ""sybil""']"
+MarketPalace: A Sybil-Resistant and Decentralized Marketplace,2019,https://openalex.org/W2962858553,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Web3 Sybil avoidance using network latency,2023,https://doi.org/10.1016/j.comnet.2023.109701,"['OpenAlex: ""centrality"" AND ""sybil""']"
+A Sybil-Resistant and Decentralized Market Place,2022,https://doi.org/10.48550/arxiv.2201.10407,"['OpenAlex: ""centrality"" AND ""sybil""', 'arXiv: ""centrality"" AND ""sybil""']"
+Sybil Attack Detection in Vehicular Networks,2016,https://doi.org/10.1201/b19516-9,"['OpenAlex: ""centrality"" AND ""sybil""', 'Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+On the Sybil-Proofness of Accounting Mechanisms in P2P Networks,2020,https://openalex.org/W3162569692,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Detecting Sybil Nodes in Static and Dynamic Networks,2010,https://doi.org/10.1007/978-3-642-16949-6_15,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Throughput performance analysis of the wormhole and sybil attack in AODV,2014,https://doi.org/10.1109/dictap.2014.6821661,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Thwarting Sybil Attack using ElGamal Algorithm,2015,https://doi.org/10.5120/21828-5085,"['OpenAlex: ""centrality"" AND ""sybil""']"
+NOVEL SCHEME FOR THE ISOLATION OF SYBIL ATTACK IN WSN,2020,https://openalex.org/W3097039456,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Protecting Wireless Sensor Networks Against Sybil Attacks,2025,https://doi.org/10.19139/soic-2310-5070-3007,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Enhanced Security Mechanism to Detect Sybil Attacks in VANETs,2019,https://doi.org/10.20372/nadre/6273,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Who Watches the Watchmen? A Review of Subjective Approaches for Sybil-Resistance in Proof of Personhood Protocols,2020,https://doi.org/10.3389/fbloc.2020.590171,"['OpenAlex: ""centrality"" AND ""sybil""', 'arXiv: ""centrality"" AND ""sybil""']"
+Evaluation of proposed technique for detection of Sybil attack in VANET,2018,https://doi.org/10.26438/ijsrcse/v6i5.1015,"['OpenAlex: ""centrality"" AND ""sybil""']"
+"Sybil-Free Pseudonyms, Privacy and Trust: Identity Management in the Internet of Services",2011,https://doi.org/10.2197/ipsjjip.19.317,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Non-Interactive Privacy-Preserving Sybil-Free Authentication Scheme in VANETs,2023,https://doi.org/10.14722/vehiclesec.2023.23007,"['OpenAlex: ""centrality"" AND ""sybil""']"
+A Novel Sybil Attack Detection Mechanism for Mobile IoT Networks,2022,https://doi.org/10.1109/globecom48099.2022.10000934,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Routing Protocol Performance with & Without Sybil Attack in MANET,2016,https://openalex.org/W2408244164,"['OpenAlex: ""centrality"" AND ""sybil""']"
+An Analysis of Graph Properties for Detecting Sybil Nodes in Social Networks,2018,https://doi.org/10.5614/itbj.ict.res.appl.2018.12.2.6,"['OpenAlex: ""centrality"" AND ""sybil""']"
+SECURING DSR PROTOCOL DEFENDING AGAINST SYBIL ATTACK IN MANET,2023,https://doi.org/10.56726/irjmets34792,"['OpenAlex: ""centrality"" AND ""sybil""', 'OpenAlex: ""centrality"" AND ""sybil""', 'Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+Sybil Attack on Lowest Id Clustering Algorithm in The Mobile Ad Hoc Network,2012,https://doi.org/10.5121/ijnsa.2012.4511,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Perspectives of Sybil Attack in Routing Protocols of Mobile Ad Hoc Network,2013,https://doi.org/10.1007/978-1-4614-6154-8_1,"['OpenAlex: ""centrality"" AND ""sybil""']"
+SybilShield: An agent-aided social network-based Sybil defense among multiple communities,2013,https://doi.org/10.1109/infcom.2013.6566893,"['OpenAlex: ""centrality"" AND ""sybil""']"
+A Novel Classifier Exploiting Mobility Behaviors for Sybil Detection in Connected Vehicle Systems,2018,https://doi.org/10.1109/jiot.2018.2872456,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Evaluating Sybil Attacks in P2P Infrastructures for Online Social Networks,2015,https://doi.org/10.1109/hpcc-css-icess.2015.252,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Malicious User Limit: A Decentralized Approach against Sybil Attacks,2011,https://openalex.org/W2741062270,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Sybil Attack Detection for Secure IoT-Based Smart Healthcare Environments,2024,https://doi.org/10.1007/s40031-024-01060-9,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Preventing Sybil attacks in P2P file sharing networks based on the evolutionary game model,2018,https://doi.org/10.1016/j.ins.2018.08.054,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Region authority based collaborative scheme to detect Sybil attacks in VANET,2015,https://doi.org/10.1109/iccc.2015.7432979,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Selfied: Sybil defense in permissionless blockchains via in-protocol bandwidth consumption,2024,https://doi.org/10.1016/j.comnet.2024.110890,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Identification of Sybil Communities Generating Context-Aware Spam on Online Social Networks,2013,https://doi.org/10.1007/978-3-642-37401-2_28,"['OpenAlex: ""centrality"" AND ""sybil""']"
+A Graph Based Approach For Detecting Sybil Node In Online Social Networks,2024,https://doi.org/10.1109/icccnt61001.2024.10726124,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Rechained: Sybil-Resistant Distributed Identities for the Internet of Things and Mobile Ad Hoc Networks,2021,https://doi.org/10.3390/s21093257,"['OpenAlex: ""centrality"" AND ""sybil""']"
+Unchained Identities: Putting a Price on Sybil Nodes in Mobile Ad Hoc Networks,2018,https://doi.org/10.1007/978-3-030-01701-9_20,"['OpenAlex: ""centrality"" AND ""sybil""']"
+MeritRank: Sybil Tolerant Reputation for Merit-based Tokenomics,2022,http://arxiv.org/abs/2207.09950v2,"['arXiv: ""centrality"" AND ""sybil""']"
+FairWave : A Fairness-Aware Asynchronous DAG-BFT Consensus,2026,http://arxiv.org/abs/2606.10982v3,"['arXiv: ""centrality"" AND ""sybil""']"
+Web3Recommend: Decentralised recommendations with trust and relevance,2023,http://arxiv.org/abs/2307.01411v1,"['arXiv: ""centrality"" AND ""sybil""']"
+A Random Walk based Trust Ranking in Distributed Systems,2019,http://arxiv.org/abs/1903.05900v1,"['arXiv: ""centrality"" AND ""sybil""']"
+Authcoin: Validation and Authentication in Decentralized Networks,2016,http://arxiv.org/abs/1609.04955v1,"['arXiv: ""centrality"" AND ""sybil""']"
+OpenCLAW-Nexus: A Self-Reinforcing Trust Framework for Byzantine-Resilient Decentralized Federated Learning,2026,http://arxiv.org/abs/2605.04091v1,"['arXiv: ""centrality"" AND ""sybil""']"
+ZAPs: A Reward Attribution Framework for DeFi Ecosystems with Adversarial-Robust Scoring via Parallel Anomaly Ensemble Detection,2026,http://arxiv.org/abs/2607.27859v1,"['arXiv: ""centrality"" AND ""sybil""']"
+Towards Decentralized Searcher Competition in MEV Markets,2026,http://arxiv.org/abs/2608.05011v2,"['arXiv: ""centrality"" AND ""sybil""']"
+Reward Sharing Schemes for Stake Pools,2018,http://arxiv.org/abs/1807.11218v4,"['arXiv: ""centrality"" AND ""sybil""']"
+Impossibility of Full Decentralization in Permissionless Blockchains,2019,http://arxiv.org/abs/1905.05158v2,"['arXiv: ""centrality"" AND ""sybil""']"
+Centralization in Proof-of-Stake Blockchains: A Game-Theoretic Analysis of Bootstrapping Protocols,2024,http://arxiv.org/abs/2404.09627v1,"['arXiv: ""centrality"" AND ""sybil""']"
+SoK: The Ghost Trilemma,2023,http://arxiv.org/abs/2308.02202v3,"['arXiv: ""centrality"" AND ""sybil""']"
+Rethinking Collaborative Trust for Verifiably Decentralized Blockchain Systems,2026,http://arxiv.org/abs/2606.29826v1,"['arXiv: ""centrality"" AND ""sybil""']"
+The Sybil Attacks and Defenses: A Survey,2013,http://arxiv.org/abs/1312.6349v1,"['arXiv: ""centrality"" AND ""sybil""']"
+SPARC: Staking Performance And Reward Coopetition,2025,http://arxiv.org/abs/2505.10656v1,"['arXiv: ""centrality"" AND ""sybil""']"
+SocialCloud: Using Social Networks for Building Distributed Computing Services,2011,http://arxiv.org/abs/1112.2254v1,"['arXiv: ""centrality"" AND ""sybil""']"
+Scaling Pseudonymous Authentication for Large Mobile Systems,2019,http://arxiv.org/abs/1905.09088v1,"['arXiv: ""centrality"" AND ""sybil""']"
+A Comprehensive Study of Governance Issues in Decentralized Finance Applications,2023,http://arxiv.org/abs/2311.01433v3,"['arXiv: ""centrality"" AND ""sybil""']"
+TAS-GNN: A Status-Aware Signed Graph Neural Network for Anomaly Detection in Bitcoin Trust Systems,2026,http://arxiv.org/abs/2603.13290v1,"['arXiv: ""centrality"" AND ""sybil""']"
+An Attack Resilient PUF-based Authentication Mechanism for Distributed Systems,2022,http://arxiv.org/abs/2206.07019v1,"['arXiv: ""centrality"" AND ""sybil""']"
+"Hybrid-DAOs: Enhancing Governance, Scalability, and Compliance in Decentralized Systems",2024,http://arxiv.org/abs/2410.21593v1,"['arXiv: ""centrality"" AND ""sybil""']"
+SmartphoneDemocracy: Privacy-Preserving E-Voting on Decentralized Infrastructure using Novel European Identity,2025,http://arxiv.org/abs/2507.09453v1,"['arXiv: ""centrality"" AND ""sybil""']"
+Prrr: Personal Random Rewards for Blockchain Reporting,2025,http://arxiv.org/abs/2511.12626v3,"['arXiv: ""centrality"" AND ""sybil""']"
+BCMIX: A Dynamic Self-organizing Blockchain-based Mix Anonymous System,2020,http://arxiv.org/abs/2009.11546v1,"['arXiv: ""centrality"" AND ""sybil""']"
+RediSwap: MEV Redistribution Mechanism for CFMMs,2024,http://arxiv.org/abs/2410.18434v1,"['arXiv: ""centrality"" AND ""sybil""']"
+The Energy Footprint of Blockchain Consensus Mechanisms Beyond Proof-of-Work,2021,http://arxiv.org/abs/2109.03667v6,"['arXiv: ""centrality"" AND ""sybil""']"
+NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems,2026,http://arxiv.org/abs/2609.22944v1,"['arXiv: ""centrality"" AND ""sybil""']"
+"Trustworthy Distributed Machine Learning in Cloud-Edge-IoT Systems: A Heterogeneity-Aware Survey of Security, Privacy, and Robustness",2026,http://arxiv.org/abs/2610.38793v1,"['arXiv: ""centrality"" AND ""sybil""']"
+Impact of Rushing attack on Multicast in Mobile Ad Hoc Network,2009,http://arxiv.org/abs/0909.1402v1,"['arXiv: ""centrality"" AND ""sybil""']"
+Localized Algorithm of Community Detection on Large-Scale Decentralized Social Networks,2012,http://arxiv.org/abs/1212.6323v1,"['arXiv: ""centrality"" AND ""sybil""']"
+Can Cross-Layer Design Bridge Security and Efficiency? A Robust Authentication Framework for Healthcare Information Exchange Systems,2026,http://arxiv.org/abs/2604.26339v1,"['arXiv: ""centrality"" AND ""sybil""']"
+"Edge Learning for 6G-enabled Internet of Things: A Comprehensive Survey of Vulnerabilities, Datasets, and Defenses",2023,http://arxiv.org/abs/2306.10309v2,"['arXiv: ""centrality"" AND ""sybil""']"
+zk-X509: Privacy-Preserving On-Chain Identity from Legacy PKI via Zero-Knowledge Proofs,2026,http://arxiv.org/abs/2603.25190v2,"['arXiv: ""centrality"" AND ""sybil""']"
+Fortytwo: Swarm Inference with Peer-Ranked Consensus,2025,http://arxiv.org/abs/2510.24801v1,"['arXiv: ""centrality"" AND ""sybil""']"
+Exploiting Trust for Resilient Hypothesis Testing with Malicious Robots,2022,http://arxiv.org/abs/2209.12285v1,"['arXiv: ""centrality"" AND ""sybil""']"
+HaPPY-Mine: Designing a Mining Reward Function,2021,http://arxiv.org/abs/2103.12229v1,"['arXiv: ""centrality"" AND ""sybil""']"
+On Using Node Indices and Their Correlations for Fake Account Detection,2022,https://doi.org/10.1109/bigdata55660.2022.10020627,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Fake Account Detection by Reducing Online Trolling Through Deep Learning,2026,https://doi.org/10.1109/iccisd69924.2026.11731965,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Structural and Behavioral Profiling of Fake Accounts in Online Social Networks: A Graph-Based Social Network Analysis Approach,2026,https://doi.org/10.55248/gengpi.07.0526.c1133,"['OpenAlex: ""centrality"" AND ""fake accounts""', 'Crossref: seed selection fake accounts social network']"
+Detection of fake Twitter followers using graph centrality measures,2016,https://doi.org/10.1109/ic3i.2016.7918016,"['OpenAlex: ""centrality"" AND ""fake accounts""', 'OpenAlex: ""centrality"" AND ""fake followers""']"
+PERLINDUNGAN HUKUM PELAKU USAHA E-COMMERCE TERHADAP PELAKU PEMALSUAN AKUN KONSUMEN DALAM PERSPEKTIF UNDANG-UNDANG NOMOR 11 TAHUN 2008 TENTANG INFORMASI DAN TRANSAKSI ELEKTRONIK,2022,https://doi.org/10.33751/palar.v8i1.5032,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Peran Algoritma Media Sosial dalam Penyebaran Propaganda Politik Digital Menjelang Pemilu,2024,https://doi.org/10.7454/jkskn.v7i1.10090,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Social Media Analytics - Digital Footprints,2013,https://doi.org/10.13016/m2966s,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Click farm as platform labor: Human bots in parasite platforms,2026,https://doi.org/10.1177/1329878x261425312,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Fake Profile Detection Using Machine Learning,2025,https://doi.org/10.21275/sr251009132008,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Machine Learning applications in Social Networking: Bibliometric analysis and future avenues for research,2024,https://openalex.org/W7217812052,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Revolutionizing Social Media Security: Integrating Graphic Passwords and Blockchain for Enhanced User Authentication,2024,https://openalex.org/W7216826547,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+"Public Policy Discourse Debate: Discourse Network Analysis The ""One Person, One Social Media Account"" Issue in Indonesian Online Media",2026,https://doi.org/10.59188/eduvest.v6i2.52891,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Criminal Liability for The Perpetrators of TikTok Account Forgery in Indonesia,2026,https://doi.org/10.66111/6jgxg842,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Decentralised Identifier-anchored Verifiable Credentials with on-chain Revocation for Social Media Identity Management,2026,https://doi.org/10.2139/ssrn.6778138,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Tiered Access and Deposit Governance for Large Language Model Development: A Transparent Alternative,2026,https://doi.org/10.5281/zenodo.24654008,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+THE CONCEPT FAKE AS A COMPONENT OF THE LINGUISTICS OF DECEPTION: A CORPUS-BASED STUDY IN THE MEDIA DISCOURSE,2025,https://doi.org/10.52058/2786-6165-2025-11(41)-153-167,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Towards a Robust and Secure Decentralized Online Social Network,2015,https://doi.org/10.53846/goediss-4866,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+"Post-Breakup Cyberstalking: The Roles of Anxious Attachment, Rumination, and Breakup Initiator Status in Perpetration and Victimization",2026,https://doi.org/10.17605/osf.io/63hcd,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Trolling diplomacy: the evolution of digital statecraft from tweets to deepfakes,2026,https://doi.org/10.3389/fpos.2026.1900207,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+"6TH National Conference On Recent Innovations In Emerging Technology And Science (Volume-IV - Applied Sciences, Agriculture & Management)",2026,https://doi.org/10.5281/zenodo.21999010,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+"Digital Authoritarianism in the Middle East: Deception, Disinformation and Social Media",2022,https://doi.org/10.5325/bustan.13.2.0190,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Can Human Rights Survive Technology?,2022,https://doi.org/10.1093/dh/dhac079,"['OpenAlex: ""centrality"" AND ""fake accounts""']"
+Excerpt from Reliance on Metrics is a Fundamental Challenge for AI *,2022,https://doi.org/10.1201/9781003278290-50,"['OpenAlex: ""centrality"" AND ""fake followers""']"
+Alternative Facts & Fake News,2018,https://doi.org/10.1525/abt.2018.80.8.631,"['OpenAlex: ""centrality"" AND ""fake followers""']"
+Location transparency reduces activity by accounts misrepresenting their location on X,2026,https://doi.org/10.48550/arxiv.2609.25933,"['OpenAlex: ""centrality"" AND ""inauthentic accounts""', 'arXiv: ""centrality"" AND ""inauthentic accounts""']"
+Large Engagement Networks for Classifying Coordinated Campaigns and Organic Twitter Trends,2025,https://doi.org/10.1609/icwsm.v19i1.35839,"['OpenAlex: ""centrality"" AND ""inauthentic accounts""', 'arXiv: ""centrality"" AND ""inauthentic accounts""']"
+Information Operations Exploit APIs to Manipulate Social Media,2026,http://arxiv.org/abs/2610.02591v1,"['arXiv: ""centrality"" AND ""inauthentic accounts""']"
+Dynamic Contrast-enhanced MR Lymphangiography: Feasibility Study in Swine,2014,https://doi.org/10.1148/radiol.14132616,"['OpenAlex: ""centrality"" AND ""node injection""']"
+ULTRASOUND‐GUIDED MESENTERIC LYMPH NODE IOHEXOL INJECTION FOR THORACIC DUCT COMPUTED TOMOGRAPHIC LYMPHOGRAPHY IN CATS,2011,https://doi.org/10.1111/j.1740-8261.2010.01794.x,"['OpenAlex: ""centrality"" AND ""node injection""']"
+The utility of dynamic contrast-enhanced intranodal magnetic resonance lymphangiography (MRL) in the investigation of primary lymphatic anomalies,2024,https://doi.org/10.1016/j.crad.2024.06.009,"['OpenAlex: ""centrality"" AND ""node injection""']"
+BANEI: Black-Box Budget-Adaptive Node Evolution Injection Attack Method Against GNN-Based Malware Detection,2026,https://doi.org/10.1109/tifs.2026.3757593,"['OpenAlex: ""centrality"" AND ""node injection""']"
+Nano‐particle vaccination combined with TLR‐7 and ‐9 ligands triggers memory and effector CD8+T‐cell responses in melanoma patients,2012,https://doi.org/10.1002/eji.201142361,"['OpenAlex: ""centrality"" AND ""node injection""']"
+Linear Network Secondary Voltage Control Partition and Pilot Bus Identification Based on Cloud Model,2014,https://openalex.org/W2363883071,"['OpenAlex: ""centrality"" AND ""node injection""']"
+Research on Line Loss Calculation Method of Distribution Network Based on Gaussian Mixture Modeling,2025,https://doi.org/10.1109/access.2025.3601651,"['OpenAlex: ""centrality"" AND ""node injection""']"
+Intranodal dynamic contrast-enhanced CT lymphangiography and dynamic contrast-enhanced MR lymphangiography in microminipig,2023,https://doi.org/10.1007/s00330-023-09463-w,"['OpenAlex: ""centrality"" AND ""node injection""']"
+Dynamic Contrast-Enhanced Magnetic Resonance Lymphangiography and Lymphatic Interventions for Pediatric Patients with Various Lymphatic Diseases,2023,https://doi.org/10.1089/lrb.2021.0106,"['OpenAlex: ""centrality"" AND ""node injection""']"
+Successful Percutaneous Lymphatic Intervention for Chylothorax after Pediatric Heart Transplantation,2019,https://doi.org/10.1016/j.healun.2019.01.1215,"['OpenAlex: ""centrality"" AND ""node injection""']"
+"An Intelligent Edge-Enabled Blockchain Framework for Enhancing Security, Data Integrity, and Transaction Validation",2026,https://doi.org/10.5281/zenodo.25033630,"['OpenAlex: ""centrality"" AND ""node injection""']"
+Nanoparticle use for the study of exosome transport to the brain through the lymphatic pathway,2022,https://doi.org/10.7764/tesisuc/med/66760,"['OpenAlex: ""centrality"" AND ""node injection""']"
+Unknown Case: Enlarging Intramammary Lymph Node,2024,https://doi.org/10.1093/jbi/wbad067,"['OpenAlex: ""centrality"" AND ""node injection""']"
+Secret key-distribution over networks with node-based adversarial errors,2026,http://arxiv.org/abs/2606.19305v3,"['arXiv: ""centrality"" AND ""node injection""']"
+A survey on information diffusion and competitive influence maximization in social networks,2025,https://www.semanticscholar.org/paper/bb8931c0ae8d4c9d0dee5d496000d095ba8de4f6,['S2: influence maximization social bots']
+Enhanced Group Influence Maximization in Social Networks Using Deep Reinforcement Learning,2025,https://www.semanticscholar.org/paper/ae0948daa5d197d52fec14fc792d5b8ffb7cd1ac,['S2: influence maximization social bots']
+A Greedy Descent Method for Budget Constrained Continuous Influence Maximization in Online Social Network,2025,https://www.semanticscholar.org/paper/984c416e1d9fc813845e1a60e3bde184bdefc64b,['S2: influence maximization social bots']
+A Pressure-Based Diffusion Model for Influence Maximization on Social Networks,2025,https://www.semanticscholar.org/paper/a5ae51a633d4bbce3c5ab18c69e3af10eeb575a8,['S2: influence maximization social bots']
+Diversified Budgeted Influence Maximization in Dynamic Social Networks,2025,https://www.semanticscholar.org/paper/77852f1895a3ecee47ff7d2550141d472178fbd3,['S2: influence maximization social bots']
+Exploring Influence Maximization in Criminal Social Networks to Identify Key Individuals and Patterns,2025,https://www.semanticscholar.org/paper/f614bfd94daf74d854d85a11d583b3013481ac92,['S2: influence maximization social bots']
+Learning automata-enabled ant colony optimization for group influence maximization in social networks: a two-stage approach,2025,https://www.semanticscholar.org/paper/3f9536d4e90e60776fc570c7627509892833d4ad,['S2: influence maximization social bots']
+Influence Maximization in Temporal Social Networks with a Cold-Start Problem: A Supervised Approach,2025,https://www.semanticscholar.org/paper/d3c01c2c709de000862509a94e0e60fbc535948f,['S2: influence maximization social bots']
+Location Promoting Influence Maximization in Social Networks,2025,https://www.semanticscholar.org/paper/738118c43f01c8bdfd870a7e2e14ebe1886eaf09,['S2: influence maximization social bots']
+A Graph Sampling-Based Model for Influence Maximization in Large-Scale Social Networks,2024,https://www.semanticscholar.org/paper/ba65df3980c0e4e36f2fa6e46b141388d7c53dfa,['S2: influence maximization social bots']
+Influence Maximization via Hyperbolic Deep Graph Learning in Cyber-Physical-Social Systems,2025,https://www.semanticscholar.org/paper/a075866e3ac312f42da042c75469f25bffba5af5,['S2: influence maximization social bots']
+Supplementary Influence Maximization Problem in Social Networks,2024,https://www.semanticscholar.org/paper/f6923fb86a6a4d650cb65a01e428fe208ce2250f,['S2: influence maximization social bots']
+Artificial Intelligence in Democracy: Unraveling the Influence of Social Bots in Brexit through Cybernetics,2024,https://www.semanticscholar.org/paper/1de7aa6ca1566ba62a268665bd0abae006e25324,"['S2: influence maximization social bots', 'Crossref: influence maximization social bots']"
+Balanced influence maximization in social networks based on deep reinforcement learning,2023,https://www.semanticscholar.org/paper/fa5052bd9185fd966520af935c77fd3bdfb96ce3,['S2: influence maximization social bots']
+A Search Space Reduction-Based Progressive Evolutionary Algorithm for Influence Maximization in Social Networks,2023,https://www.semanticscholar.org/paper/937a87ff1e8a640edeedf8b63b02a572dc7dd2e2,['S2: influence maximization social bots']
+On the Group-Fairness-Aware Influence Maximization in Social Networks,2023,https://www.semanticscholar.org/paper/6c0a208f90be31b72f4c145a7e3a6fa41a8f2bad,['S2: influence maximization social bots']
+Influence of social bots in information warfare: A case study on @UAWeapons Twitter account in the context of Russia–Ukraine conflict,2023,https://www.semanticscholar.org/paper/0721ed38a647bf42b512c7d7c62054d8f2a45987,['S2: influence maximization social bots']
+Fairness-Aware Competitive Bidding Influence Maximization in Social Networks,2023,https://www.semanticscholar.org/paper/aaf568fd8645d41951b63ffe82663fb19532dd58,['S2: influence maximization social bots']
+Influence maximization in social networks using discrete BAT-modified (DBATM) optimization algorithm: a computationally intelligent viral marketing approach,2023,https://www.semanticscholar.org/paper/e2c3fe4bf915f7336ce64a9fa6926c28e6a65642,['S2: influence maximization social bots']
+Fairness-Aware Influence Blocking Maximization in Social Networks,2025,https://www.semanticscholar.org/paper/d41e4e9231f01446a0cbfb437d84669acb160c5d,['S2: influence maximization social bots']
+Identifying influential nodes for influence maximization problem in social networks using an improved discrete particle swarm optimization,2023,https://www.semanticscholar.org/paper/560502a6783839928d8033e9167ee3e9b2e83215,"['S2: influence maximization social bots', 'Crossref: influence maximization poisoning attack fake nodes']"
+Learning from Machines? Social Bots Influence on COVID-19 Vaccination-Related Discussions: 2021 in Review,2023,https://www.semanticscholar.org/paper/bade5683e391ad3cbcdbe6c82fcac072f6b9e86c,['S2: influence maximization social bots']
+Crisis Assessment Oriented Influence Maximization in Social Networks,2023,https://www.semanticscholar.org/paper/97e7073ce33155761eea716f1cdf0bab08c926b4,['S2: influence maximization social bots']
+Dynamic Influence Maximization with WoM Sensitivity in Blockchain Online Social Network,2023,https://www.semanticscholar.org/paper/838e043e21f8f5b009255a49d544256be73ee474,['S2: influence maximization social bots']
+Target-Aware Holistic Influence Maximization in Spatial Social Networks,2022,https://www.semanticscholar.org/paper/480869c4a92a4e2a575435a66733ee480e23a088,['S2: influence maximization social bots']
+How Social Bots Can Influence Public Opinion More Effectively: Right Connection Strategy,2023,https://www.semanticscholar.org/paper/bc212f5bd71953eb95756e35dd252a5d5705e1f5,"['S2: influence maximization social bots', 'Crossref: influence maximization social bots', 'citedby: BotStamina']"
+Automated Influence: How Social Bots Reshape Discursive Opportunities in Online Activism,2026,https://www.semanticscholar.org/paper/159c9b0d2a852466137447c3ab96f72c060100f9,"['S2: influence maximization social bots', 'Crossref: influence maximization social bots', 'citedby: BotStamina']"
+CSR: A community based spreaders ranking algorithm for influence maximization in social networks,2022,https://www.semanticscholar.org/paper/1fcdf0d240c92a143fccfd0e07f274485674d372,['S2: influence maximization social bots']
+Influence Maximization in Sentiment Propagation With Multisearch Particle Swarm Optimization Algorithm,2025,https://www.semanticscholar.org/paper/f5428123a96fc262905b3bef08f5a80534376bb0,['S2: influence maximization social bots']
+Scholar Influence Maximization via Opinion Leader and Graph Embedding Regression in Social Networks,2023,https://www.semanticscholar.org/paper/bf18a234c5229b80f05d6df76b6bbf7106a6be5c,['S2: influence maximization social bots']
+"Influence maximization frameworks, performance, challenges and directions on social network: A theoretical study",2021,https://www.semanticscholar.org/paper/29e6ab634dbf0a8de25988bccde03fc4e58638fa,['S2: influence maximization social bots']
+Influence Maximization in Real-World Closed Social Networks,2022,https://www.semanticscholar.org/paper/d51aa70617509755c08b6ce59d5654c7ea92185f,['S2: influence maximization social bots']
+Influence maximization in social networks using graph embedding and graph neural network,2022,https://www.semanticscholar.org/paper/00005743caef19b5b05b4f306d35cf7e4ed78347,['S2: influence maximization social bots']
+A Community-Aware Framework for Social Influence Maximization,2022,https://www.semanticscholar.org/paper/1d12f86629d129331cc18e00024be322e1d3289f,['S2: influence maximization social bots']
+An MCDM integrated adaptive simulated annealing approach for influence maximization in social networks,2021,https://www.semanticscholar.org/paper/592cddc77332b761dd136b7c401cfe751f07ed0b,['S2: influence maximization social bots']
+Efficient influence maximization in social networks,2009,https://www.semanticscholar.org/paper/847362ce2a49966bf759763d4d094055a94dd576,['S2: influence maximization social bots']
+Social bots shape public issue networks in China’s dual-carbon agenda: a network analysis using MRQAP,2025,https://www.semanticscholar.org/paper/e589b8a756a497feaa74fc8726abc270e886fe39,['S2: influence maximization social bots']
+Efficient Similarity-Aware Influence Maximization in Geo-Social Network,2022,https://www.semanticscholar.org/paper/85bea47e87482cda285225d6a6908300f5c0389f,['S2: influence maximization social bots']
+Skewed perspectives: examining the influence of engagement maximization on content diversity in social media feeds,2024,https://www.semanticscholar.org/paper/e75606b5afa11171cd21f45dd0f2251b9cc691da,['S2: influence maximization social bots']
+IM-ELPR: Influence maximization in social networks using label propagation based community structure,2021,https://www.semanticscholar.org/paper/8033448fe9dc4ac574c7921a304d9f0dd3374ee8,['S2: influence maximization social bots']
+A survey on meta-heuristic algorithms for the influence maximization problem in the social networks,2021,https://www.semanticscholar.org/paper/83a8b1e14fd5e22309ed9fe5ceb4be9db2366915,['S2: influence maximization social bots']
+A dynamic algorithm based on cohesive entropy for influence maximization in social networks,2021,https://www.semanticscholar.org/paper/52108b800d3623bbc39ee17f85bd54502bd93f23,['S2: influence maximization social bots']
+The Face of Deception: The Impact of AI-Generated Photos on Malicious Social Bots,2025,https://www.semanticscholar.org/paper/2dee3f8fa54a0845194f526759fc1c715bcb2f94,['S2: influence maximization social bots']
+DQ4FairIM: Fairness-Aware Influence Maximization Using Deep Reinforcement Learning,2025,https://www.semanticscholar.org/paper/2a02df0687fb96f6752f735507fdb2947a0801cd,['S2: influence maximization social bots']
+Compatible Influence Maximization in Online Social Networks,2022,https://www.semanticscholar.org/paper/55be5d7d6f8a6a65a6f55c5de9038ba2b34866d4,['S2: influence maximization social bots']
+Rise of the Machines? Examining the Influence of Social Bots on a Political Discussion Network,2020,https://www.semanticscholar.org/paper/c7210749c8c756c83b42f0a1562961f05480651b,['S2: influence maximization social bots']
+A discrete shuffled frog-leaping algorithm to identify influential nodes for influence maximization in social networks,2020,https://www.semanticscholar.org/paper/ba11b843ddb6d35e5df973d92c198d52448243c6,"['S2: influence maximization social bots', 'Crossref: influence maximization poisoning attack fake nodes']"
+An Asynchronous Distributed Cooperative Coevolutionary Algorithm for Multilayer Influence Maximization,2025,https://www.semanticscholar.org/paper/892b35a87e3e7849a5745ae08b177f8588a55a80,['S2: influence maximization social bots']
+Influence Maximization Problem With Echo Chamber Effect in Social Network,2021,https://www.semanticscholar.org/paper/b313e1804167ad979335433f0314b8ad08ff6edd,['S2: influence maximization social bots']
+Influence maximization in social networks: a survey of behaviour-aware methods,2021,https://www.semanticscholar.org/paper/b49ec65cac33437e3367e386fa06b744dca64fd8,"['S2: influence maximization social bots', 'Crossref: influence maximization social bots']"
+Community-diversified influence maximization in social networks,2020,https://www.semanticscholar.org/paper/82c4a41e2dff3f1f7e1dca8e07d2ceb81bb9fbd8,['S2: influence maximization social bots']
+Efficient algorithms for budgeted influence maximization on massive social networks,2020,https://www.semanticscholar.org/paper/e01b0bc5f3c52286e47b7eca2a5e8c30ad962522,['S2: influence maximization social bots']
+Influence Maximization on Social Graphs: A Survey,2018,https://www.semanticscholar.org/paper/de5e4c789209dfed61d427675e20ccf7362b9375,['S2: influence maximization social bots']
+Social network node influence maximization method combined with degree discount and local node optimization,2021,https://www.semanticscholar.org/paper/7c9e7a54da4452b1931143daa2c40bbca68530bf,['S2: influence maximization social bots']
+A robust optimization model for influence maximization in social networks with heterogeneous nodes,2021,https://www.semanticscholar.org/paper/430548f5cebbd7299913ae1de3ccaf81f18f95f1,"['S2: influence maximization social bots', 'Crossref: influence maximization poisoning attack fake nodes']"
+Influence maximization in social media networks concerning dynamic user behaviors via reinforcement learning,2021,https://www.semanticscholar.org/paper/681f6e4d305e7dd16972565782b34ce7e2ed0658,['S2: influence maximization social bots']
+Social Bots As an Instrument of Influence in Social Networks: Typologization Problems,2021,https://www.semanticscholar.org/paper/ebb49ee3e0a36ff184d6e2c79aafd97eab19ac1c,"['S2: influence maximization social bots', 'Crossref: influence maximization social bots']"
+Competitive and complementary influence maximization in social network: A follower's perspective,2020,https://www.semanticscholar.org/paper/910488275e24c202e3f3b66d77541325d58f05b5,['S2: influence maximization social bots']
+An efficient path-based approach for influence maximization in social networks,2020,https://www.semanticscholar.org/paper/2b3169ea3610bc3535f230fe7570908ea2297be4,['S2: influence maximization social bots']
+LAPSO-IM: A learning-based influence maximization approach for social networks,2019,https://www.semanticscholar.org/paper/4051a19b64c1b1d629a332a0a8fdcf2670b2d494,['S2: influence maximization social bots']
+Social Bots as Information Amplifier: Influence of Social Bots on Information Dissemination Regarding Bucha Event,2024,10.2139/ssrn.4961149,['Crossref: influence maximization social bots']
+The Influence of Social Media Bots on Financial Markets,2025,10.2139/ssrn.5209702,['Crossref: influence maximization social bots']
+Influence Maximization in Social Network with Negative Influence,2019,10.18178/ijmlc.2019.9.2.791,['Crossref: influence maximization social bots']
+Beyond Influence Maximization: Volume Maximization in Social Networks,2022,10.1007/978-3-031-07869-9_7,['Crossref: influence maximization social bots']
+Influence Maximization,2018,10.1007/978-1-4939-7131-2_100494,['Crossref: influence maximization social bots']
+The social influence of bots and trolls in social media,2021,10.4324/9781003024583-20,['Crossref: influence maximization social bots']
+A New Hybrid Algorithm for Influence Maximization in Social Networks,2011,10.3724/sp.j.1016.2011.01956,['Crossref: influence maximization social bots']
+Influence Maximization with Unknown Network Structure,2018,10.1017/9781108669016.006,['Crossref: influence maximization social bots']
+On Fast and Effective Influence Spread Maximization in Social Networks,2022,10.36227/techrxiv.13153139,"['Crossref: influence maximization social bots', 'Crossref: influence maximization social bots']"
+Influence Maximization in Social Networks Using Discrete Cooperative Coevolutionary Whale Optimization Algorithm,2026,10.2139/ssrn.7483731,['Crossref: influence maximization social bots']
+Social media ‘bots’ tried to influence the U.S. election. Germany may be next,2017,10.1126/science.aap9514,['Crossref: influence maximization social bots']
+Social influence maximization under empirical influence models,2018,10.1038/s41562-018-0346-z,['Crossref: influence maximization social bots']
+Community-Based Efficient Algorithms for User-Driven Competitive Influence Maximization in Social Networks,2025,10.21203/rs.3.rs-7396368/v1,['Crossref: influence maximization social bots']
+IMEGAR: An Enhanced Hybrid Genetic Algorithm for Dynamic Influence Maximization in Social Networks,2024,10.21203/rs.3.rs-4836100/v1,['Crossref: influence maximization social bots']
+Social Bots,2024,10.1628/978-3-16-163386-7,['Crossref: influence maximization social bots']
+A novel approach for fast and effective influence spread maximization in social networks,2020,10.36227/techrxiv.13153139.v1,['Crossref: influence maximization social bots']
+Socializing Social Bots on Social Media,2023,10.2139/ssrn.4343550,['Crossref: influence maximization social bots']
+Discovering Fast and Effective Heuristics for Social Influence Maximization through Genetic Programming,2025,10.2139/ssrn.5588215,['Crossref: influence maximization social bots']
+Robustness of Influence Maximization Against Non-adversarial Perturbations,2018,10.1007/978-3-030-02592-2_10,['Crossref: influence maximization social bots']
+"Publisher Correction: Social influence maximization under
+empirical influence models",2018,10.1038/s41562-018-0416-2,['Crossref: influence maximization social bots']
+Social Influence Maximization in Hypergraphs,2021,10.3390/e23070796,['Crossref: influence maximization social bots']
+Efficient influence spread estimation for influence maximization under the linear threshold model,2014,10.1186/s40649-014-0002-3,['Crossref: influence maximization social bots']
+Maximization influence in dynamic social networks and graphs,2022,10.1016/j.array.2022.100226,['Crossref: influence maximization social bots']
+Efficient influence spread estimation for influence maximization,2020,10.1007/s13278-020-00694-z,['Crossref: influence maximization social bots']
+Dynamic node influence tracking based influence maximization on dynamic social networks,2022,10.1016/j.micpro.2022.104689,['Crossref: influence maximization social bots']
+Cost-Effective Seed Selection for Multi-Constraint Influence Maximization in Social Networks,2024,10.2139/ssrn.4694242,['Crossref: influence maximization social bots']
+Influence maximization in noncooperative social networks,2012,10.1109/glocom.2012.6503546,['Crossref: influence maximization social bots']
+Influence Maximization Model,2018,10.1007/978-1-4939-7131-2_110197,"['Crossref: influence maximization social bots', 'Crossref: influence maximization social bots']"
+Novel Influence Maximization Algorithm for Social Network Behavior Management,2021,10.36548/jismac.2021.1.006,['Crossref: influence maximization social bots']
+On the Influence Blocking Maximization for Minimizing the Spreading of Fake Information in Social Media,2020,10.22360/springsim.2020.cse.005,"['Crossref: influence maximization social bots', 'Crossref: influence maximization poisoning attack fake nodes']"
+Influence Maximization in Social Signed Multi-Networks,2026,10.3390/math14101702,['Crossref: influence maximization social bots']
+Influence Maximization Based on Backward Reasoning in Online Social Networks,2021,10.3390/math9243189,['Crossref: influence maximization social bots']
+Evaluating the Influence of Twitter Bots via Agent-Based Social Simulation,2022,10.1109/access.2022.3228258,['Crossref: influence maximization social bots']
+Friend Recommendation in Online Social Networks: Perspective of Social Influence Maximization,2017,10.1109/icccn.2017.8038441,['Crossref: influence maximization social bots']
+The unified model of social influence and its application in influence maximization,2015,10.1007/s13278-015-0305-x,['Crossref: influence maximization social bots']
+Recent Advances in Information Diffusion and Influence Maximization of Complex Social Networks,2014,10.1201/b17231-3,['Crossref: influence maximization social bots']
+Big social network influence maximization via recursively estimating influence spread,2016,10.1016/j.knosys.2016.09.020,['Crossref: influence maximization social bots']
+Social Influence Maximization for Public Health Campaigns,2019,10.1109/access.2019.2946391,['Crossref: influence maximization social bots']
+Influence Maximization Based on Snapshot Prediction in Dynamic Online Social Networks,2022,10.3390/math10081341,['Crossref: influence maximization social bots']
+Fairness in Social Influence Maximization,2019,10.1145/3308560.3317588,['Crossref: influence maximization social bots']
+A Holistic Approach to Influence Maximization,2017,10.1007/978-3-319-65139-2_6,['Crossref: influence maximization social bots']
+Link prediction-based influence maximization in online social networks,2021,10.1016/j.neucom.2021.04.084,['Crossref: influence maximization social bots']
+"Influence maximization in social networks: Theories, methods and challenges",2022,10.1016/j.array.2022.100264,['Crossref: influence maximization social bots']
+RLIM: Representation Learning Method for Influence Maximization in social networks,2021,10.21203/rs.3.rs-381918/v1,['Crossref: influence maximization social bots']
+Social Media as an Agent of Influence: Twitter Bots in Russia - Ukraine War,2024,10.17752/guvenlikstrtj.1396705,['Crossref: influence maximization social bots']
+Hypergraph-Based Influence Maximization in Online Social Networks,2024,10.3390/math12172769,['Crossref: influence maximization social bots']
+DeepWalk Based Influence Maximization (DWIM): Influence Maximization Using Deep Learning,2023,10.32604/iasc.2023.026134,"['Crossref: influence maximization social bots', 'Crossref: influence maximization poisoning attack fake nodes']"
+A Multi-Objective Crow Search Algorithm for Influence Maximization in Social Networks,2023,10.3390/electronics12081790,['Crossref: influence maximization social bots']
+Efficient Targeted Influence Maximization Based on Multidimensional Selection in Social Networks,2021,10.3389/fphy.2021.768181,['Crossref: influence maximization social bots']
+A Three-Step Approach for Influence Maximization in Social Networks,2023,10.1109/cac59555.2023.10452017,['Crossref: influence maximization social bots']
+Competitive Influence Maximization on Online Social Networks under Cost Constraint,2021,10.3837/tiis.2021.04.005,['Crossref: influence maximization social bots']
+Approximating special social influence maximization problems,2020,10.26599/tst.2019.9010017,['Crossref: influence maximization social bots']
+Influence maximization in multiple online social networks,2013,10.1109/glocom.2013.6831541,['Crossref: influence maximization social bots']
+Influence Level-Based Sybil Attack Resistant Recommender Systems,2014,10.1109/bdcloud.2014.35,['Crossref: influence maximization sybil attack']
+Detecting and Avoiding Sybil Attack in OLSR Protocol,2016,10.21275/v5i5.19051604,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+"Review for ""Trust‐Aware Sybil Attack Detection for Resilient Vehicular Communication""",2024,10.1002/itl2.617/v2/review2,"['Crossref: influence maximization sybil attack', 'Crossref: influence maximization sybil attack', 'Crossref: influence maximization sybil attack', 'Crossref: influence maximization sybil attack', 'Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank', 'Crossref: centrality sybil attack k-shell pagerank', 'Crossref: centrality sybil attack k-shell pagerank', 'Crossref: centrality sybil attack k-shell pagerank', 'Crossref: centrality sybil attack k-shell pagerank']"
+Mitigation of Sybil Attack Using Location Aware Nodes in VANET,2015,10.21275/v4i11.sub159163,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank', 'Crossref: influence maximization poisoning attack fake nodes']"
+Efficient Defense Mechanism against Sybil Attack in Wireless Sensor Network,2017,10.18535/ijecs/v6i5.45,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+Securing AODV for Defending Sybil Attack in MANET,2015,10.70729/ijser15501,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+A technique to safeguard cluster-based Wireless Sensor Networks against Sybil Attack,2017,10.23883/ijrter.2017.3159.jsizq,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+Sybil Nodes as a Mitigation Strategy Against Sybil Attack,2014,10.1016/j.procs.2014.05.544,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+"Detecting Sybil Attack, Black Hole Attack and DoS Attack in VANET Using RSA Algorithm",2021,10.1109/eti4.051663.2021.9619414,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+Sybil in the Haystack: A Comprehensive Review of Blockchain Consensus Mechanisms in Search of Strong Sybil Attack Resistance,2023,10.3390/a16010034,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+Creating A Realistic Sybil Attack Dataset For Inter-vehicle Communication,2024,10.21203/rs.3.rs-5417476/v1,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+"Decision letter for ""Trust‐Aware Sybil Attack Detection for Resilient Vehicular Communication""",2024,10.1002/itl2.617/v1/decision1,"['Crossref: influence maximization sybil attack', 'Crossref: influence maximization sybil attack', 'Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank', 'Crossref: centrality sybil attack k-shell pagerank', 'Crossref: centrality sybil attack k-shell pagerank']"
+"Peer Review #1 of ""A survey of Sybil attack countermeasures in IoT-based wireless sensor networks (v0.1)""",2021,10.7287/peerj-cs.673v0.1/reviews/1,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+"Peer Review #1 of ""A survey of Sybil attack countermeasures in IoT-based wireless sensor networks (v0.2)""",2021,10.7287/peerj-cs.673v0.2/reviews/1,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+PREVENTION MECHANISM OF COLLISION ATTACK AND SYBIL ATTACK IN CLOUD SERVICES,2017,10.21090/ijaerd.11778,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+Survey on Sybil Attack Detection in VANET,2025,10.46253/j.mr.v8i4.a4,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+ML-Based Detection of Sybil Attack on MANETS,2024,10.20944/preprints202401.0508.v1,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+"Author response for ""Trust‐Aware Sybil Attack Detection for Resilient Vehicular Communication""",2024,10.1002/itl2.617/v3/response1,"['Crossref: influence maximization sybil attack', 'Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank', 'Crossref: centrality sybil attack k-shell pagerank']"
+Sybil Attack in VANETs: Detection and Prevention,2016,10.1201/ebk1439819197-19,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+"Peer Review #2 of ""A survey of Sybil attack countermeasures in IoT-based wireless sensor networks (v0.1)""",2021,10.7287/peerj-cs.673v0.1/reviews/2,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+"Peer Review #2 of ""A survey of Sybil attack countermeasures in IoT-based wireless sensor networks (v0.2)""",2021,10.7287/peerj-cs.673v0.2/reviews/2,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+DTMS: A Dual Trust-based Multi-level Sybil Attack Detection Approach in WSNs,2023,10.21203/rs.3.rs-2566539/v1,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+"Techniques to Overcome Network Attacks (Sybil Attack, Jamming Attack, Timing Attack) in VANET",2023,10.53735/cisse.v10i1.174,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+Securing Cloud Infrastructure: Addressing Sybil Attack Vulnerabilities,2024,10.37962/icydd/2024/12,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+Strong Anonymous Batch Authentication Scheme Against Sybil Attack in VANET,2024,10.21203/rs.3.rs-5417485/v1,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+EVALUASI PERBANDINGAN PERFORMA JARINGAN WIRELESS SENSOR NETWORK DALAM SERANGAN SYBIL ATTACK DAN HELLO FLOOD ATTACK,2020,10.22219/repositor.v2i8.56,"['Crossref: influence maximization sybil attack', 'Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank', 'Crossref: centrality sybil attack k-shell pagerank']"
+An improved localization approach based on Sybil attack for WSN,2024,10.1016/j.phycom.2024.102283,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+A Denial-of-Service Attack Based on Selfish Mining and Sybil Attack in Blockchain Systems,2024,10.1109/access.2024.3499350,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+Detection Of Sybil Attack For P2p Security In Manets,2014,10.26634/jmt.1.3.3273,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+SybilEye: Observer-Assisted Privacy-Preserving Sybil Attack Detection on Mobile Crowdsensing,2020,10.3390/info11040198,"['Crossref: influence maximization sybil attack', 'Crossref: centrality sybil attack k-shell pagerank']"
+Distributed Sybil Attack Detection in VANET,2011,10.5120/3704-5192,['Crossref: influence maximization sybil attack']
+Implementation and strategy for Sybil attack and DDoS attack in blockchain-based secure routing protocol,2025,10.1201/9781003606208-52,['Crossref: influence maximization sybil attack']
+Sybil attack prevention through identity symmetric scheme in vehicular ad-hoc networks,2018,10.1109/wd.2018.8361717,['Crossref: influence maximization sybil attack']
+Robust Sybil Attack Detection in Vehicular Networks,2021,10.1109/vtc2021-fall52928.2021.9625060,['Crossref: influence maximization sybil attack']
+Security against sybil attack in social network,2016,10.1109/icices.2016.7518887,['Crossref: influence maximization sybil attack']
+Isolation of Sybil attack in VANET using neighboring information,2015,10.1109/iadcc.2015.7154666,['Crossref: influence maximization sybil attack']
+Detecting Sybil attack using AODV in MANET,2014,10.21090/ijaerd.0105111,['Crossref: influence maximization sybil attack']
+Few-Shot Learning for Adaptive Sybil Attack Detection in the Internet of Vehicles,2026,10.21203/rs.3.rs-11313033/v1,['Crossref: influence maximization sybil attack']
+RobuRec: Robust Sybil attack defense in online recommender systems,2013,10.1109/icc.2013.6654818,['Crossref: influence maximization sybil attack']
+Adversarial Attack on Graph Neural Networks as An Influence Maximization Problem,2022,10.1145/3488560.3498497,"['Crossref: influence maximization sybil attack', 'Crossref: influence maximization poisoning attack fake nodes']"
+A novel sybil attack detection scheme in wireless sensor networks,2010,10.1109/icise.2010.5690830,['Crossref: influence maximization sybil attack']
+Prevention Techniques for Sybil Attack,2012,10.24297/ijct.v11i10.2974,['Crossref: influence maximization sybil attack']
+A Novel Sybil Attack Detection Scheme in MobileIoT Based on Collaborate Edge Computing,2022,10.21203/rs.3.rs-2013024/v1,['Crossref: influence maximization sybil attack']
+RSSI-Based Sybil Attack Detection Under Fading Channel in VANET,2023,10.1109/icc45041.2023.10279536,['Crossref: influence maximization sybil attack']
+A Lightweight Detection Mechanism against Sybil Attack in Wireless Sensor Network,2015,10.3837/tiis.2015.09.025,['Crossref: influence maximization sybil attack']
+Enhanced lightweight sybil attack detection technique,2014,10.1109/confluence.2014.6949365,['Crossref: influence maximization sybil attack']
+Analysis of Non Simultaneous Sybil Attack on DSR,2015,10.5120/19215-0936,['Crossref: influence maximization sybil attack']
+Detecting Fake Accounts on Twitter Social Network Using Multi-Objective Hybrid Feature Selection Approach,2020,10.14704/web/v17i1/a204,['Crossref: seed selection fake accounts social network']
+Detecting fake accounts through Generative adversarial network in online social media,2023,10.21203/rs.3.rs-3710452/v1,['Crossref: seed selection fake accounts social network']
+Capital Market Effects of Fake Social Media Accounts,2025,10.2139/ssrn.5196159,['Crossref: seed selection fake accounts social network']
+Economics of Social Media Fake Accounts,2022,10.2139/ssrn.4206104,"['Crossref: seed selection fake accounts social network', 'Crossref: seed selection fake accounts social network']"
+Tech firms tackle fake accounts and political hackers,2018,10.1016/s1353-4858(18)30083-7,['Crossref: seed selection fake accounts social network']
+Methods for Detecting Fake Accounts on the Social Network VK,2021,10.1109/elconrus51938.2021.9396670,['Crossref: seed selection fake accounts social network']
+"Fake accounts on social media, epistemic uncertainty and the need for an independent auditing of accounts",2023,10.14763/2023.1.1680,['Crossref: seed selection fake accounts social network']
+Quantifying Impersonation on Social Media: Probability Assessment of Fake Accounts,2025,10.5220/0013884100004919,['Crossref: seed selection fake accounts social network']
+“VKontakte” fake accounts and their influence on the users' social network,2018,10.31119/jssa.2018.21.2.8,['Crossref: seed selection fake accounts social network']
+Unmasking Fake Social Network Accounts with Explainable Intelligence,2024,10.14569/ijacsa.2024.01503125,['Crossref: seed selection fake accounts social network']
+"Fake peer reviews, fake identities, fake accounts, fake data: beware!",2017,10.21037/amj.2017.02.10,['Crossref: seed selection fake accounts social network']
+Real or Fake Identity Deception of Social Media Accounts using Recurrent Neural Network,2022,10.1109/icfirtp56122.2022.10059430,['Crossref: seed selection fake accounts social network']
+A Novel Graph Neural Network Approach for Social Network Fake News Identification in Arabic,2026,10.5220/0014343200004052,['Crossref: seed selection fake accounts social network']
+Detecting Fake Accounts on Social Media Portals—The X Portal Case Study,2024,10.3390/electronics13132542,['Crossref: seed selection fake accounts social network']
+How fake accounts constantly manipulate what you see on social media – and what you can do about it,2020,10.64628/aai.54ps4kx9p,['Crossref: seed selection fake accounts social network']
+Early Screening of Fake Social Media Accounts Under Limited Profile Signals and Time Shift,2026,10.20944/preprints202608.0136.v1,['Crossref: seed selection fake accounts social network']
+HATE SPEECH THROUGH FAKE ACCOUNTS ON SOCIAL MEDIA; UNADDRESSED HATE,2016,10.20472/iac.2016.024.097,['Crossref: seed selection fake accounts social network']
+Hybrid CNN-BiLSTM model with HHO feature selection for enhanced fake news detection,2025,10.1007/s13278-025-01455-6,['Crossref: seed selection fake accounts social network']
+Intelligent Identification of Fake Accounts on Social Media,2021,10.23919/fruct53335.2021.9599974,['Crossref: seed selection fake accounts social network']
+Fake Profiles,2018,10.1007/978-1-4939-7131-2_100377,['Crossref: seed selection fake accounts social network']
+Identification of Fake Accounts for Making Trust on Network using Machine Learning,2019,10.35940/ijrte.b1148.82s319,['Crossref: seed selection fake accounts social network']
+AI-Based Identification of Fake Accounts in Social Platforms,2026,10.2139/ssrn.6735938,"['Crossref: seed selection fake accounts social network', 'Crossref: seed selection fake accounts social network', 'Crossref: seed selection fake accounts social network']"
+Using Coloured Acyclic Nets to Detect Fake Accounts on Social Media,2024,10.1109/iccsm63823.2024.00013,['Crossref: seed selection fake accounts social network']
+Content-Agnostic Early Detection of Fake Accounts in Growing Social Networks,2026,10.3390/app162211115,['Crossref: seed selection fake accounts social network']
+Machine learning for detecting fake accounts and genetic algorithm-based feature selection,2024,10.1017/dap.2023.46,['Crossref: seed selection fake accounts social network']
+Detecting Fake Accounts on Social Media,2018,10.1109/bigdata.2018.8621913,['Crossref: seed selection fake accounts social network']
+Wells Fargo Bank: The Fake Accounts Scandal,2019,10.4135/9781526478894,['Crossref: seed selection fake accounts social network']
+Parallel seed selection method for overlapping community detection in social network,2018,10.12694/scpe.v19i4.1429,['Crossref: seed selection fake accounts social network']
+Detection of Fake Social Media Accounts using Machine Learning and Behavioral Analysis,2026,10.1109/icict68280.2026.11511000,['Crossref: seed selection fake accounts social network']
+Identity Construction and Deception: A Cybercultural Analysis of Oyler’s Fake Accounts,2025,10.71317/rjsa.003.05.0382,['Crossref: seed selection fake accounts social network']
+Preventing Fake Accounts on Social Media Using Face Recognition Based on Convolutional Neural Network,2021,10.1007/978-981-15-8677-4_19,"['Crossref: seed selection fake accounts social network', 'Crossref: seed selection fake accounts social network']"
+Blockchain Enabled Social Network for Detecting Fake Accounts,2024,10.32628/cseit24102107,['Crossref: seed selection fake accounts social network']
+Fake Social Media Accounts and Their Detection,2025,10.55041/ijsrem44557,['Crossref: seed selection fake accounts social network']
+AUTOMATIC DETECTION OF FAKE ACCOUNTS AND NEGATIVE SENTIMENTS ON SOCIAL ENGINES USING NLP,2025,10.36106/gjra/3003880,['Crossref: seed selection fake accounts social network']
+DETECTION OF FAKE ACCOUNTS IN SOCIAL MEDIA,2022,10.28925/2663-4023.2022.18.8698,['Crossref: seed selection fake accounts social network']
+Re-Fake: Klasifikasi Akun Palsu di Sosial Media Online menggunakan Algoritma RNN,2021,10.54706/senastindo.v3.2021.139,['Crossref: seed selection fake accounts social network']
+Friend or Faux: Graph-Based Early Detection of Fake Accounts on Social Networks,2020,10.1145/3366423.3380204,"['Crossref: seed selection fake accounts social network', 'citedby: TrueTop', 'citedby: LinkFarming']"
+An Enhanced XGBoost Machine Learning Model to Detect Fake Social Media Accounts,2025,10.52783/jisem.v10i53s.10883,['Crossref: seed selection fake accounts social network']
+Buying fake accounts won’t get you anywhere on Twitter,2015,10.64628/ab.w5atynv3c,['Crossref: seed selection fake accounts social network']
+Limiting fake accounts in large-scale distributed systems through adaptive identity management,2015,10.1109/inm.2015.7140438,['Crossref: seed selection fake accounts social network']
+Countering Social Media Cybercrime Using Deep Learning: Instagram Fake Accounts Detection,2024,10.3390/fi16100367,['Crossref: seed selection fake accounts social network']
+Fake Accounts Detection in Online Social Networks Using Hybrid Machine Learning Models,2023,10.5013/ijssst.a.24.02.02,['Crossref: seed selection fake accounts social network']
+Fake Social Media Accounts Detection using Machine Learning,2025,10.1109/icpcsn65854.2025.11035486,['Crossref: seed selection fake accounts social network']
+A Shallow Perceptron Network Ensembles for Fake News Detection in Social Media,2023,10.2139/ssrn.4494657,['Crossref: seed selection fake accounts social network']
+"Oyler, Lauren: Fake Accounts",2023,10.1007/978-3-476-05728-0_23483-1,['Crossref: seed selection fake accounts social network']
+Fake Accounts and Extended Social Media Use: The Digital Chains of Youth,2024,10.55549/epstem.1566178,['Crossref: seed selection fake accounts social network']
+Fake Accounts on Social Media as a Criminal Act of Electronic Information Manipulation in Indonesia,2022,10.20473/ydk.v37i3.32484,['Crossref: seed selection fake accounts social network']
+Identifying Fake Accounts on Social Media Using Graph Neural Networks,2024,10.1109/ecbios61468.2024.10885521,['Crossref: seed selection fake accounts social network']
+Detecting Clusters of Fake Accounts in Online Social Networks,2015,10.1145/2808769.2808779,['Crossref: seed selection fake accounts social network']
+DETECTING UNKNOWN OR FAKE USER ACCOUNTS ON DIFFERENT MICRO BLOGGING AND SOCIAL MEDIA NETWORKS,2017,10.21090/ijaerd.rtde26,['Crossref: seed selection fake accounts social network']
+Identifying Spam and Fake Accounts in Social Platforms,2025,10.1109/icrteect67512.2025.11448681,['Crossref: seed selection fake accounts social network']
+Rank-refining seed selection methods for budget constrained influence maximisation in multilayer networks under linear threshold model,2025,10.1007/s13278-025-01454-7,['Crossref: seed selection fake accounts social network']
+CLUS-BET: improving influence propagation and classification in networks using a novel seed selection technique,2024,10.1007/s13278-024-01244-7,['Crossref: seed selection fake accounts social network']
+Fake accounts detection system based on bidirectional gated recurrent unit neural network,2022,10.11591/ijece.v12i3.pp3129-3137,['Crossref: seed selection fake accounts social network']
+Efficient Keyword-Related Data Collection in a Social Network with Weighted Seed Selection,2013,10.2991/ijndc.2013.1.3.5,['Crossref: seed selection fake accounts social network']
+"Profiling Bots and Fake News Spreaders at PAN’19 and PAN’20 : Bots and Gender Profiling 2019, Profiling Fake News Spreaders on Twitter 2020",2020,10.1109/dsaa49011.2020.00088,['Crossref: influential spreaders bots robustness']
+Identifying Influential Spreaders Using Local Information,2023,10.3390/math11061302,['Crossref: influential spreaders bots robustness']
+An Enhanced Weighted TOPSIS Approach to Identify Influential Spreaders in Complex Networks,2023,10.2139/ssrn.4349050,['Crossref: influential spreaders bots robustness']
+Robustness of Coherence in Noisy Scale-Free Networks and Applications to Identification of Influential Spreaders,2020,10.1109/tcsii.2019.2929139,['Crossref: influential spreaders bots robustness']
+Influential Risk Spreaders and Systemic Risk in Indian Financial Networks: Evidence from Gravity Centrality Approach,2025,10.2139/ssrn.5151262,['Crossref: influential spreaders bots robustness']
+Influential Spreaders Identification in Complex Networks with Improved Hybrid K-Shell Method,2022,10.2139/ssrn.4150383,['Crossref: influential spreaders bots robustness']
+"Detecting Influential Spreaders in Complex, Dynamic Networks",2013,10.1109/mc.2013.75,['Crossref: influential spreaders bots robustness']
+SpreadRank: A Novel Approach for Identifying Influential Spreaders in Complex Networks,2023,10.3390/e25040637,['Crossref: influential spreaders bots robustness']
+Identification of influential spreaders in complex networks using HybridRank algorithm,2018,10.1038/s41598-018-30310-2,['Crossref: influential spreaders bots robustness']
+Influential Risk Spreaders and Systemic Risk in Chinese Financial Networks,2023,10.2139/ssrn.4503782,['Crossref: influential spreaders bots robustness']
+Identifying influential spreaders by gravity model considering multi-characteristics of nodes,2022,10.1038/s41598-022-14005-3,['Crossref: influential spreaders bots robustness']
+Faculty Opinions recommendation of Absence of influential spreaders in rumor dynamics.,2012,10.3410/f.715697919.791202833,['Crossref: influential spreaders bots robustness']
+Identifying Influential Risk Spreaders in Cryptocurrency Networks Based on the Novel Gravity Strength Centrality Model,2023,10.2139/ssrn.4526943,['Crossref: influential spreaders bots robustness']
+Identify Influential Social Network Spreaders,2014,10.1109/icdmw.2014.31,['Crossref: influential spreaders bots robustness']
+Identifying influential spreaders in cryptocurrency networks: An effective-distance gravity strength centrality method,2026,10.2139/ssrn.7031272,['Crossref: influential spreaders bots robustness']
+Improving Contact Tracing by Prioritizing Influential Spreaders Identified Through Socio-Demographic Characteristics,2025,10.18564/jasss.5761,['Crossref: influential spreaders bots robustness']
+Absence of influential spreaders in rumor dynamics,2012,10.1103/physreve.85.026116,['Crossref: influential spreaders bots robustness']
+Identifying influential spreaders in complex networks by an improved gravity model,2021,10.1038/s41598-021-01218-1,['Crossref: influential spreaders bots robustness']
+A Community-Based Approach to Identifying  Influential Spreaders,2015,10.3390/e17042228,['Crossref: influential spreaders bots robustness']
+Weighted h-index for Identifying Influential Spreaders,2019,10.3390/sym11101263,['Crossref: influential spreaders bots robustness']
+Identifying Influential Spreaders in Complex Networks by an Improved Spectralrank Algorithm,2021,10.23919/ccc52363.2021.9550378,['Crossref: influential spreaders bots robustness']
+Influential spreaders for recurrent epidemics on networks,2020,10.1103/physrevresearch.2.023332,['Crossref: influential spreaders bots robustness']
+Ranking influential spreaders is an ill-defined problem,2017,10.1209/0295-5075/118/68002,['Crossref: influential spreaders bots robustness']
+A Node Embedding-Based Influential Spreaders Identification Approach,2020,10.3390/math8091554,['Crossref: influential spreaders bots robustness']
+Leveraging percolation theory to single out influential spreaders in networks,2016,10.1103/physreve.93.062314,['Crossref: influential spreaders bots robustness']
+Identifying influential spreaders using multi-objective artificial bee colony optimization,2020,10.1016/j.asoc.2020.106436,['Crossref: influential spreaders bots robustness']
+Faculty Opinions recommendation of Identification of influential spreaders in complex networks.,2011,10.3410/f.8218956.8658056,['Crossref: influential spreaders bots robustness']
+Identifying influential spreaders by gravity model,2019,10.1038/s41598-019-44930-9,['Crossref: influential spreaders bots robustness']
+The (Non-)Robustness of Influential Cheap Talk Equilibria,2013,10.2139/ssrn.2343360,['Crossref: influential spreaders bots robustness']
+Logarithmic gravity centrality for identifying influential spreaders in dynamic large-scale social networks,2017,10.1109/icc.2017.7997236,['Crossref: influential spreaders bots robustness']
+Identifying influential spreaders on weighted directed networks based on spreading properties,2025,10.1007/s11227-025-07658-0,['Crossref: influential spreaders bots robustness']
+Identifying Topic-sensitive Influential Spreaders in Social Networks,2015,10.14257/ijhit.2015.8.2.38,['Crossref: influential spreaders bots robustness']
+Identifying influential spreaders in complex networks for disease spread and control,2022,10.1038/s41598-022-09341-3,['Crossref: influential spreaders bots robustness']
+Influential Risk Spreaders and Their Contribution to the Systemic Risk in the Cryptocurrency Network,2023,10.2139/ssrn.4494973,['Crossref: influential spreaders bots robustness']
+Best influential spreaders identification using network global structural properties,2021,10.1038/s41598-021-81614-9,['Crossref: influential spreaders bots robustness']
+Identifying influential spreaders in large-scale networks based on evidence theory,2019,10.1016/j.neucom.2019.06.030,['Crossref: influential spreaders bots robustness']
+K-hop centrality metric for identifying influential spreaders in dynamic large-scale social networks,2014,10.1109/glocom.2014.7037257,['Crossref: influential spreaders bots robustness']
+Identification of influential spreaders in geo-social network,2017,10.1109/geoinformatics.2017.8090941,['Crossref: influential spreaders bots robustness']
+Identifying Influential Spreaders in a Social Network (While Preserving Privacy),2020,10.2478/popets-2020-0040,['Crossref: influential spreaders bots robustness']
+Path diversity improves the identification of influential spreaders,2013,10.1209/0295-5075/104/68006,['Crossref: influential spreaders bots robustness']
+Neighborhood coreness algorithm for identifying a set of influential spreaders in complex networks,2017,10.3837/tiis.2017.06.010,['Crossref: influential spreaders bots robustness']
+Identifying influential spreaders in reversible process,2020,10.1016/j.chaos.2020.110197,['Crossref: influential spreaders bots robustness']
+Identifying Influential Spreaders in Social Networks Via Normalized Local Structure Attributes,2018,10.1109/access.2018.2879116,['Crossref: influential spreaders bots robustness']
+Systematic comparison between methods for the detection of influential spreaders in complex networks,2019,10.1038/s41598-019-51209-6,['Crossref: influential spreaders bots robustness']
+Identifying influential spreaders in interconnected networks,2013,10.1088/0031-8949/89/01/015203,['Crossref: influential spreaders bots robustness']
+Identifying a set of influential spreaders in complex networks,2016,10.1038/srep27823,['Crossref: influential spreaders bots robustness']
+A generalized gravity model for influential spreaders identification in complex networks,2021,10.1016/j.chaos.2020.110456,['Crossref: influential spreaders bots robustness']
+Semi-Global Circular Centrality to find Influential Spreaders,2023,10.1109/comsnets56262.2023.10041382,['Crossref: influential spreaders bots robustness']
+Finding Influential Spreaders from Human Activity beyond Network Location,2015,10.1371/journal.pone.0136831,['Crossref: influential spreaders bots robustness']
+Identifying the Top-<i>k</i> Influential Spreaders in Social Networks: a Survey and Experimental Evaluation,2022,10.1109/access.2022.3213044,['Crossref: influential spreaders bots robustness']
+Identifying influential spreaders and efficiently estimating infection numbers in epidemic models: A walk counting approach,2012,10.1209/0295-5075/99/68007,['Crossref: influential spreaders bots robustness']
+A Survey on the Identification of Influential Spreaders in Complex Networks,2024,10.1109/ic457434.2024.10486364,['Crossref: influential spreaders bots robustness']
+Identifying influential spreaders based on edge ratio and neighborhood diversity measures in complex networks,2018,10.1007/s00607-018-0659-9,['Crossref: influential spreaders bots robustness']
+Identifying Multiple Influential Spreaders in Complex Networks by Considering the Dispersion of Nodes,2022,10.3389/fphy.2021.766615,['Crossref: influential spreaders bots robustness']
+A New Method for Identifying Influential Spreaders in Complex Networks,2023,10.1093/comjnl/bxac180,['Crossref: influential spreaders bots robustness']
+Identifying influential spreaders in complex networks based on local and global structure,2024,10.1016/j.jocs.2024.102395,['Crossref: influential spreaders bots robustness']
+CancelOut GCN Diffusion(CoutGCN): Finding the Influential Spreaders to Diffuse Information,2023,10.1109/comsnets56262.2023.10041335,['Crossref: influential spreaders bots robustness']
+A graph exploration method for identifying influential spreaders in complex networks,2017,10.1007/s41109-017-0047-y,['Crossref: influential spreaders bots robustness']
+Identifying and ranking influential spreaders in complex networks,2014,10.1109/iccwamtip.2014.7073434,['Crossref: influential spreaders bots robustness']
+A Two-Phase Feature Selection Method for Identifying Influential Spreaders of Disease Epidemics in Complex Networks,2023,10.3390/e25071068,['Crossref: influential spreaders bots robustness']
+Определение центральности графа алгоритмом PageRank с учетом весов связей,2024,10.25728/ubs.2024.111.3,['Crossref: centrality sybil attack k-shell pagerank']
+Extending the Adapted PageRank Algorithm Centrality to Multiplex Networks with Data Using the PageRank Two-Layer Approach,2019,10.3390/sym11020284,['Crossref: centrality sybil attack k-shell pagerank']
+"Trade Networks and Centralities: Measuring Market Influence using a Composite Index of PageRank, CheiRank, and Betweenness Centrality",2026,10.2139/ssrn.7564438,['Crossref: centrality sybil attack k-shell pagerank']
+A Before-and-After Study in Changes of the Railway Network Centrality on Dongdaegu Multi-Modal Transit Hub: Focused on PageRank Centrality,2022,10.7470/jkst.2022.40.5.669,['Crossref: centrality sybil attack k-shell pagerank']
+Block-Preconditioned PageRank for Centrality and Intervention Analysis In Commercial Networks,2026,10.3791/70197,['Crossref: centrality sybil attack k-shell pagerank']
+Beyond PageRank in GraphHD: Centrality Metrics and Efficient Hyperdimensional Encodings,2026,10.19153/cleiej.29.4.4,['Crossref: centrality sybil attack k-shell pagerank']
+Network Essence: PageRank Completion and Centrality-Conforming Markov Chains,2017,10.1007/978-3-319-44479-6_31,['Crossref: centrality sybil attack k-shell pagerank']
+Efficient Hybrid Pagerank Centrality Computation for Multilayer Networks,2024,10.2139/ssrn.5035398,['Crossref: centrality sybil attack k-shell pagerank']
+Axiomatization of the PageRank Centrality,2018,10.24963/ijcai.2018/542,['Crossref: centrality sybil attack k-shell pagerank']
+PageRank centrality with non-local random walk-based teleportation,2023,10.1093/comnet/cnad024,['Crossref: centrality sybil attack k-shell pagerank']
+Tracing Information Flow in Clustered Complex Networks: Unraveling Centrality Patterns with m-PageRank,2025,10.1007/s42979-025-03729-4,['Crossref: centrality sybil attack k-shell pagerank']
+A Speedup Method for Iterative Computation of Pagerank Centrality,2023,10.1109/icce-taiwan58799.2023.10226913,['Crossref: centrality sybil attack k-shell pagerank']
+PageRank Centrality Computation Using Gradient Descent Algorithm,2023,10.1109/ecice59523.2023.10383107,['Crossref: centrality sybil attack k-shell pagerank']
+Taipei Metro Network Centrality Analysis Using Pagerank Algorithm,2022,10.1109/tencon55691.2022.9977741,['Crossref: centrality sybil attack k-shell pagerank']
+Soft Short-Text Clustering using PageRank as a Centrality Measure,2017,10.1145/3055635.3056654,['Crossref: centrality sybil attack k-shell pagerank']
+Measuring Centrality in Legal Citation Networks   A Case Study of the HITS and PageRank Algorithms,2017,10.2139/ssrn.2910926,['Crossref: centrality sybil attack k-shell pagerank']
+Unexpected hubness: a proof-of-concept study of the human connectome using pagerank centrality and implications for intracerebral neurosurgery,2022,10.52843/cassyni.b78gn9,['Crossref: centrality sybil attack k-shell pagerank']
+Predicting Heuristic Search Performance with PageRank Centrality in Local Optima Networks,2015,10.1145/2739480.2754691,['Crossref: centrality sybil attack k-shell pagerank']
+Data-Poisoning-Attack Oriented Fake Cybersecurity Threat Intelligence Detection Models  and Algorithms,2025,10.2139/ssrn.5113282,['Crossref: influence maximization poisoning attack fake nodes']
+Degree Centrality-Based Influence Maximization by Community Detection and Finding Bridging Nodes,2025,10.21203/rs.3.rs-6553321/v1,['Crossref: influence maximization poisoning attack fake nodes']
+Optimal selection of seed nodes by reducing the influence of common nodes in the influence maximization problem,2022,10.1109/ikt57960.2022.10039040,['Crossref: influence maximization poisoning attack fake nodes']
+Investigating Impact of Fake-Type Content Poisoning Attack on NDN,2023,10.1145/3600160.3605056,['Crossref: influence maximization poisoning attack fake nodes']
+Clean-label Poisoning Attack against Fake News Detection Models,2023,10.1109/bigdata59044.2023.10386777,['Crossref: influence maximization poisoning attack fake nodes']
+Identifying vital nodes for influence maximization in attributed networks,2022,10.1038/s41598-022-27145-3,['Crossref: influence maximization poisoning attack fake nodes']
+Untargeted poisoning attack based on fake clients and its defense in federated learning,2025,10.1186/s42400-025-00389-y,['Crossref: influence maximization poisoning attack fake nodes']
+A Targeted Universal Attack on Graph Convolutional Network by Using Fake Nodes,2022,10.1007/s11063-022-10764-2,['Crossref: influence maximization poisoning attack fake nodes']
+An Influence Maximization Algorithm Based on the Influence Propagation Range of Nodes,2019,10.32604/jiot.2019.05941,['Crossref: influence maximization poisoning attack fake nodes']
+On Utility Maximization under Multivariate Fake Stationary Affine Volterra Models,2026,10.2139/ssrn.6422558,['Crossref: influence maximization poisoning attack fake nodes']
+Influence maximization through identifying seed nodes from implicit social networks,2010,10.1145/2108616.2108650,['Crossref: influence maximization poisoning attack fake nodes']
+Substitute Seed Nodes Mining Algorithms for Influence Maximization in Multi-Social Networks,2019,10.3390/fi11050112,['Crossref: influence maximization poisoning attack fake nodes']
+Competitive influence maximization considering inactive nodes and community homophily,2021,10.1016/j.knosys.2021.107497,['Crossref: influence maximization poisoning attack fake nodes']
+Classify nodes based on their degree distribution: A more scalable method for influence maximization,2022,10.1111/exsy.13156,['Crossref: influence maximization poisoning attack fake nodes']
+Identification of influential nodes with Shapley Influence Maximization Extremal Optimization algorithm,2023,10.1016/j.asoc.2023.110653,['Crossref: influence maximization poisoning attack fake nodes']
+An Influence Maximization Algorithm Based On The Mixed Importance Of Nodes,2019,10.32604/cmc.2019.05278,['Crossref: influence maximization poisoning attack fake nodes']
+Influence maximization in the presence of vulnerable nodes: A ratio perspective,2021,10.1016/j.tcs.2020.11.020,['Crossref: influence maximization poisoning attack fake nodes']
+The Defence of 2d Poisoning Attack,2022,10.2139/ssrn.4171523,['Crossref: influence maximization poisoning attack fake nodes']
+Nodes Grouping Genetic Algorithm for Influence Maximization in Multiplex Social Networks,2023,10.1109/cscwd57460.2023.10152626,['Crossref: influence maximization poisoning attack fake nodes']
+Attacking Distance-aware Attack: A Semi-targeted Poisoning Attack on Federated Learning,2023,10.36227/techrxiv.20339091.v2,['Crossref: influence maximization poisoning attack fake nodes']
+Extracting Influential Nodes for Maximization Influence in Social Networks,2021,10.1088/1742-6596/1818/1/012177,['Crossref: influence maximization poisoning attack fake nodes']
+A Multi-seed Nodes Selection Strategy for Influence Maximization Based on Reinforcement Learning Algorithms,2021,10.1088/1742-6596/1746/1/012045,['Crossref: influence maximization poisoning attack fake nodes']
+DCDIMB: Dynamic Community-based Diversified Influence Maximization using Bridge Nodes,2024,10.1145/3664618,['Crossref: influence maximization poisoning attack fake nodes']
+Identifying effective nodes in term of the influence maximization on the social IoT networks using deep learning-based node embedding,2024,10.1007/s00607-024-01376-w,['Crossref: influence maximization poisoning attack fake nodes']
+"New heuristic algorithm for maximization total demands of nodes and number of covered nodes, simultaneously",2016,10.1109/induseng.2016.7519355,['Crossref: influence maximization poisoning attack fake nodes']
+Network Dynamic GCN Influence Maximization Algorithm With Leader Fake Labeling Mechanism,2023,10.1109/tcss.2022.3193583,['Crossref: influence maximization poisoning attack fake nodes']
+Predicting Nodes for Effectively Spreading Vaccine Awareness: An Influence Maximization Approach,2021,10.1109/isaect53699.2021.9668587,['Crossref: influence maximization poisoning attack fake nodes']
+Fast Algorithm for Cyber-Attack Estimation and Attack Path Extraction Using Attack Graphs with AND/OR Nodes,2024,10.3390/a17110504,['Crossref: influence maximization poisoning attack fake nodes']
+Study on the Countermeasures of BitTorrent Fake Block Attack,2011,10.3724/sp.j.1016.2011.00015,['Crossref: influence maximization poisoning attack fake nodes']
+Two-Phase Influence Maximization in Social Networks with Seed Nodes and Referral Incentives,2017,10.1609/icwsm.v11i1.14948,['Crossref: influence maximization poisoning attack fake nodes']
+Model Poisoning Attacks to Federated Learning based on Fake Clients,2025,10.21203/rs.3.rs-7109247/v1,['Crossref: influence maximization poisoning attack fake nodes']
+Identification of top-k influential nodes based on discrete crow search algorithm optimization for influence maximization,2021,10.1007/s10489-021-02283-9,['Crossref: influence maximization poisoning attack fake nodes']
+Selecting Seed Nodes for Influence Maximization in Dynamic Networks,2015,10.1007/978-3-319-16112-9_9,['Crossref: influence maximization poisoning attack fake nodes']
+Probing the fitness landscape of the influential nodes for the influence maximization problem in social networks,2025,10.1016/j.swevo.2025.102002,['Crossref: influence maximization poisoning attack fake nodes']
+Blockchain-Secured Federated Learning with SMPC for Poisoning Attack Mitigation in Healthcare,2026,10.21275/sr26302215304,['Crossref: influence maximization poisoning attack fake nodes']
+Identification of influential nodes based on temporal-aware modeling of multi-hop neighbor interactions for influence spread maximization,2017,10.1016/j.physa.2017.05.089,['Crossref: influence maximization poisoning attack fake nodes']
+The Nodes Influence Maximization in Open Source Software Community Based on Probability Propagation Model,2023,10.1109/tnse.2023.3247485,['Crossref: influence maximization poisoning attack fake nodes']
+Identification of vital nodes in the fake news propagation,2020,10.1209/0295-5075/131/16001,['Crossref: influence maximization poisoning attack fake nodes']
+Ontology Poisoning in Military AI Fusion Systems: Attack Vectors Against Palantir-Class Architectures,2026,10.2139/ssrn.6970500,['Crossref: influence maximization poisoning attack fake nodes']
+FMPA: Fragment Model Poisoning Attack in Federated Learning,2024,10.21203/rs.3.rs-4798683/v1,['Crossref: influence maximization poisoning attack fake nodes']
+- Switch’s CAM Table Poisoning Attack,2012,10.1201/b13098-3,['Crossref: influence maximization poisoning attack fake nodes']
+A clique-based discrete bat algorithm for influence maximization in identifying top-k influential nodes of social networks,2021,10.1007/s00500-021-05749-7,['Crossref: influence maximization poisoning attack fake nodes']
+Influence maximization problem by leveraging the local traveling and node labeling method for discovering most influential nodes in social networks,2022,10.1016/j.physa.2021.126841,['Crossref: influence maximization poisoning attack fake nodes']
+Mining Initial Nodes with BSIS Model and BS-G Algorithm on Social Networks for Influence Maximization,2017,10.1007/978-981-10-6388-6_12,['Crossref: influence maximization poisoning attack fake nodes']
+Triple Adversarial Learning for Influence based Poisoning Attack in Recommender Systems,2021,10.1145/3447548.3467335,['Crossref: influence maximization poisoning attack fake nodes']
+A Framework for Facilitating Benchmarking Influence Maximization Algorithms,2019,10.31274/cc-20240624-35,['Crossref: influence maximization poisoning attack fake nodes']
+A New Malicious Nodes Attack-Resistant Security Location Method in Wireless Sensor Network,2014,10.3724/sp.j.1016.2013.00532,['Crossref: influence maximization poisoning attack fake nodes']
+Attacking Distance-aware Attack: Semi-targeted Model Poisoning on Federated Learning,2023,10.36227/techrxiv.20339091,"['Crossref: influence maximization poisoning attack fake nodes', 'Crossref: influence maximization poisoning attack fake nodes']"
+Short-Term Throughput Maximization for Battery Limited Energy Harvesting Nodes,2011,10.1109/icc.2011.5963352,['Crossref: influence maximization poisoning attack fake nodes']
+Suppressing the Spread of Fake News Over the Social Web of Things: An Influence Maximization-Based Supervised Approach,2023,10.1109/msmc.2023.3276575,['Crossref: influence maximization poisoning attack fake nodes']
+Mitigation of LLDP Topological Poisoning Attack in SDN Environments Using Mininet Emulator,2023,10.5220/0012086200003546,['Crossref: influence maximization poisoning attack fake nodes']
+Measuring user influence on Twitter: A survey,2016,https://doi.org/10.1016/j.ipm.2016.04.003,['citedby: TrueTop']
+Privacy and security in online social networks: A survey,2017,https://doi.org/10.1016/j.osnem.2017.09.001,['citedby: TrueTop']
+Fake profile detection techniques in large-scale online social networks: A comprehensive review,2017,https://doi.org/10.1016/j.compeleceng.2017.05.020,['citedby: TrueTop']
+Detecting Social Bots on Twitter: A Literature Review,2018,https://doi.org/10.1109/innovations.2018.8605995,['citedby: TrueTop']
+Sybil Defense Techniques in Online Social Networks: A Survey,2017,https://doi.org/10.1109/access.2017.2656635,['citedby: TrueTop']
+The Rise of Social Botnets: Attacks and Countermeasures,2016,https://doi.org/10.1109/tdsc.2016.2641441,"['citedby: TrueTop', 'citedby: LinkFarming']"
+Leveraging Analysis of User Behavior to Identify Malicious Activities in Large-Scale Social Networks,2017,https://doi.org/10.1109/tii.2017.2753202,['citedby: TrueTop']
+Identifying underlying influential factors in information diffusion process on social media platform: A hybrid approach of data mining and time series regression,2023,https://doi.org/10.1016/j.ipm.2023.103438,['citedby: TrueTop']
+SEGCN: a subgraph encoding based graph convolutional network model for social bot detection,2024,https://doi.org/10.1038/s41598-024-54809-z,['citedby: TrueTop']
+A prediction system of Sybil attack in social network using deep-regression model,2017,https://doi.org/10.1016/j.future.2017.08.030,['citedby: TrueTop']
+Structure-Based Sybil Detection in Social Networks via Local Rule-Based Propagation,2018,https://doi.org/10.1109/tnse.2018.2813672,['citedby: TrueTop']
+Emotion Dynamics of Public Opinions on Twitter,2020,https://doi.org/10.1145/3379340,['citedby: TrueTop']
+Measuring Reputation and Influence in Online Social Networks: A Systematic Literature Review,2020,https://doi.org/10.1109/access.2020.2999033,['citedby: TrueTop']
+BotCF: Improving the Social Bot Detection Performance By Focusing on the Community Features,2025,https://doi.org/10.1109/tnsm.2025.3600474,['citedby: TrueTop']
+Bot prediction on social networks of Twitter in altmetrics using deep graph convolutional networks,2020,https://doi.org/10.1007/s00500-020-04689-y,['citedby: TrueTop']
+Security and Privacy of Cloud-Based Online Online Social Media: A Survey,2022,https://doi.org/10.1007/978-3-030-90462-3_14,['citedby: TrueTop']
+Enhancing Sybil Detection via Social-Activity Networks: A Random Walk Approach,2022,https://doi.org/10.1109/tdsc.2022.3151701,['citedby: TrueTop']
+Accou2vec: A Social Bot Detection Model Based on Community Walk,2023,https://doi.org/10.1109/tdsc.2023.3347040,['citedby: TrueTop']
+Your Age Is No Secret: Inferring Microbloggers' Ages via Content and Interaction Analysis,2021,https://doi.org/10.1609/icwsm.v10i1.14731,['citedby: TrueTop']
+Social Network Influence Ranking via Embedding Network Interactions for User Recommendation,2020,https://doi.org/10.1145/3366424.3383299,['citedby: TrueTop']
+Microblogs data management: a survey,2019,https://doi.org/10.1007/s00778-019-00569-6,['citedby: TrueTop']
+"Sybil Detection in Social-Activity Networks: Modeling, Algorithms and Evaluations",2018,https://doi.org/10.1109/icnp.2018.00015,['citedby: TrueTop']
+Interaction-Based Behavioral Analysis of Twitter Social Network Accounts,2019,https://doi.org/10.3390/app9204448,['citedby: TrueTop']
+Social Influence Prediction with Train and Test Time Augmentation for Graph Neural Networks,2021,https://doi.org/10.1109/ijcnn52387.2021.9533437,['citedby: TrueTop']
+Measuring Spatial Influence of Twitter Users by Interactions,2017,https://doi.org/10.1145/3148044.3148046,['citedby: TrueTop']
+"Comparative analysis on Facebook post interaction using DNN, ELM and LSTM",2019,https://doi.org/10.1371/journal.pone.0224452,['citedby: TrueTop']
+Sybil Detection in Connected Vehicle Systems via Angle-of-Arrival Estimation,2023,https://doi.org/10.1109/most57249.2023.00029,['citedby: TrueTop']
+Reliable User Profile Analytics and Discovery on Social Networks,2019,https://doi.org/10.1145/3316615.3316642,['citedby: TrueTop']
+Identifying Influential Nodes with a Community Structure Measure,2019,https://doi.org/10.1109/dsc.2019.00047,['citedby: TrueTop']
+A Balanced Trust-Based Method to Counter Sybil and Spartacus Attacks in Chord,2018,https://doi.org/10.1155/2018/4963932,['citedby: TrueTop']
+Behavioral Modeling of Persian Instagram Users to detect Bots,2020,https://doi.org/10.48550/arxiv.2008.03951,['citedby: TrueTop']
+Unveiling Qzone: A measurement study of a large-scale online social network,2022,https://doi.org/10.1016/j.ins.2022.12.023,['citedby: TrueTop']
+UR Rank: Micro-blog User Influence Ranking Algorithm Based on User Relationship,2018,https://doi.org/10.1007/978-3-030-00916-8_37,['citedby: TrueTop']
+SocialDistance: how far are you from verified users in online social media?,2019,https://doi.org/10.1145/3326285.3329075,['citedby: TrueTop']
+Comparison of the effect of the generative model on the performance of deep neural networks and transformer in contextual social bot detection,2023,https://doi.org/10.21203/rs.3.rs-2556040/v1,"['citedby: TrueTop', 'citedby: TrueTop']"
+Social influence aware sybil detection in social networks,2017,https://doi.org/10.1109/iccchina.2017.8330345,['citedby: TrueTop']
+Context Based Algorithm for Social Influence Measurement on Twitter,2018,https://doi.org/10.1007/978-3-030-06152-4_12,['citedby: TrueTop']
+A Perspective View on Sybil Attack Defense Mechanisms in Online Social Networks,2020,https://doi.org/10.1007/978-3-030-41862-5_66,['citedby: TrueTop']
+How to Find Social Robots exactly?,2023,https://doi.org/10.1145/3584871.3584873,['citedby: TrueTop']
+Microblogs: a renewable spatio-temporal fortune,2020,https://doi.org/10.1145/3404111.3404118,"['citedby: TrueTop', 'citedby: TrueTop']"
+Local News And Event Detection In Twitter,2020,https://doi.org/10.13016/czqp-m9ar,['citedby: TrueTop']
+User Expertise Modelling Using Social Network Data,2018,https://openalex.org/W2800709769,['citedby: TrueTop']
+User Behavior to Identify Malicious Activities in Large-Scale Social Networks,2019,https://doi.org/10.22214/ijraset.2019.5069,['citedby: TrueTop']
+Temporal Emotion Dynamics in Social Networks,2022,https://doi.org/10.4995/thesis/10251/180997,['citedby: TrueTop']
+Um Estudo de Modelos e Sistemas de Bancos de Dados para Redes Sociais,2022,https://doi.org/10.5753/sbbd_estendido.2022.21855,['citedby: TrueTop']
+MADS‐UC: Finding Key Users in Online Social Networks Through Users Activation Activeness and Combination Weighting MCDM,2026,https://doi.org/10.1002/cpe.70566,['citedby: TrueTop']
+A study on fraud detection for sybil accounts on social networking services and phishing websites (本文),2019,https://openalex.org/W7139767993,['citedby: TrueTop']
+LLMs Among Us: Generative AI Participating in Digital Discourse,2024,https://doi.org/10.1609/aaaiss.v3i1.31202,['citedby: BotStamina']
+Spotting Political Social Bots in Twitter: A Use Case of the 2019 Spanish General Election,2020,https://doi.org/10.1109/tnsm.2020.3031573,['citedby: BotStamina']
+Characterizing the role of bots’ in polarized stance on social media,2022,https://doi.org/10.1007/s13278-022-00858-z,['citedby: BotStamina']
+Conceptualizing the evolving nature of computational propaganda: a systematic literature review,2025,https://doi.org/10.1093/anncom/wlaf001,['citedby: BotStamina']
+The voices of the displaced: Mobility and Twitter conversations of migrants of Ukraine in 2022,2024,https://doi.org/10.1016/j.ipm.2024.103670,['citedby: BotStamina']
+SeBot-MLS: Multi-level structural feature learning for graph-based social bot detection,2026,https://doi.org/10.1016/j.jnlssr.2026.100310,['citedby: BotStamina']
+Bots in Social and Interaction Networks: Detection and Impact Estimation,2020,https://doi.org/10.1145/3419369,['citedby: BotStamina']
+Politics and Politeness: Analysis of Incivility on Twitter During the 2020 Democratic Presidential Primary,2021,https://doi.org/10.1177/20563051211036939,['citedby: BotStamina']
+Comparative Approaches to Mis/Disinformation| When Machine Behavior Targets Future Voters: The Use of Social Bots to Test Narratives for Political Campaigns in Brazil,2021,https://openalex.org/W3136686196,['citedby: BotStamina']
+T-Bot: AI-based social media bot detection model for trend-centric twitter network,2022,https://doi.org/10.1007/s13278-022-00897-6,['citedby: BotStamina']
+Social bots spoil activist sentiment without eroding engagement,2024,https://doi.org/10.1038/s41598-024-74032-0,['citedby: BotStamina']
+Profiling users and bots in Twitter through social media analysis,2022,https://doi.org/10.1016/j.ins.2022.09.046,"['citedby: BotStamina', 'citedby: BotsInNets']"
+Charting the Constellation of Science Reform,2022,https://doi.org/10.33612/diss.229114775,"['citedby: BotStamina', 'citedby: BotStamina']"
+Rewards and punishments help humans overcome biases against cooperation partners assumed to be machines,2025,https://doi.org/10.1016/j.isci.2025.112833,['citedby: BotStamina']
+"Harass, mislead, & polarize: An analysis of Twitter political bots’ tactics in targeting the immigration debate before the 2018 U.S. midterm election",2021,https://doi.org/10.1080/19331681.2021.2004287,['citedby: BotStamina']
+Quantifying Bot Impact: An Information-Theoretic Analysis of Complexity and Uncertainty in Online Political Communication Dynamics,2025,https://doi.org/10.3390/e27060573,['citedby: BotStamina']
+Can Social Media Data Help to Understand the Socio-spatial Heterogeneity of the Interests and Concerns of Urban Citizens? A Twitter Data Assessment for Mexico City,2024,https://doi.org/10.1007/978-3-031-61440-8_10,['citedby: BotStamina']
+"Hybrid Intelligence Strategies for Identifying, Classifying and Analyzing Political Bots",2021,https://doi.org/10.3390/socsci10100357,['citedby: BotStamina']
+Detecting malicious reviews and users affecting social reviewing systems: A survey,2023,https://doi.org/10.1016/j.cose.2023.103407,['citedby: BotStamina']
+Utilizing Social Media Advertisements and Participant Social Networks to Recruit African American Breast Cancer Survivors: Design and Rationale,2022,https://doi.org/10.3389/fpubh.2022.931102,['citedby: BotStamina']
+On viewing SpaceX Starlink through the Social Media Lens,2023,https://doi.org/10.48550/arxiv.2307.13441,['citedby: BotStamina']
+Ethical considerations of using generative Artificial Intelligence in advertising,2025,https://doi.org/10.24198/prh.v10i1.62726,['citedby: BotStamina']
+Modeling the Influence of Fake Accounts on User Behavior and Information Diffusion in Online Social Networks,2023,https://doi.org/10.3390/informatics10010027,['citedby: BotStamina']
+Are automated accounts driving scholarly communication on Twitter? a case study of dissemination of COVID-19 publications,2022,https://doi.org/10.1007/s11192-022-04343-4,['citedby: BotStamina']
+Reenvisioning Russian Propaganda: Media Decentralization and the Use of Social Networks as a Means to Government Continuity,2021,https://doi.org/10.1515/openps-2021-0022,['citedby: BotStamina']
+How COVID-19 Conspiracy Theories Spread on Twitter,2024,https://doi.org/10.24251/hicss.2024.300,['citedby: BotStamina']
+Fake news detection by Machine Learning in Latin America: A Systematic Review,2024,https://doi.org/10.24251/hicss.2024.306,['citedby: BotStamina']
+"GOTCHA BOT DETECTION: CONTEXT, TIME AND PLACE MATTERS",2023,https://doi.org/10.1590/scielopreprints.5974,['citedby: BotStamina']
+Homophily and Transitivity in Bot Disinformation Networks,2020,https://doi.org/10.1109/snams52053.2020.9336579,['citedby: BotStamina']
+A machine learning-based malicious bot detection framework for trend-centric twitter stream,2021,https://doi.org/10.1080/09720529.2021.1932923,['citedby: BotStamina']
+High-level Approaches to Detect Malicious Political Activity on Twitter,2020,https://doi.org/10.34626/kn3d-dq65,['citedby: BotStamina']
+BOTTER: A framework to analyze social bots in Twitter,2021,https://doi.org/10.48550/arxiv.2106.15543,"['citedby: BotStamina', 'citedby: BotsInNets']"
+"Beyond Words: Comparing Structure, Emoji Use, and Consistency Across Social Media Posts",2020,https://doi.org/10.1007/978-3-030-61255-9_1,['citedby: BotStamina']
+"COVID-19 INFODEMIC IN THE TWITTERVERSE: CHARACTERIZATION OF MISINFORMATION SPREAD AND TWITTER BOT ACTIVITY BY CRITICAL MASS, ENERGY DECAY, ENTANGLEMENTS, AND NODE SYNCHRONIZATION USING MULTILAYER AND SPECTRAL GRAPH VISUALIZATIONS, KURAMOTO MODELING, SONIFICATION, AND WAVEFUNCTION SIMULATION",2022,https://doi.org/10.5281/zenodo.7030283,['citedby: BotStamina']
+Fato ou fake? O organizar das redes de fake news sobre a pandemia de Covid-19,2022,https://doi.org/10.21529/recadm.2022016,['citedby: BotStamina']
+Classification of social media users via generalized multilevel functional data analysis,2025,https://doi.org/10.1007/s40065-025-00576-2,['citedby: BotStamina']
+Expanding discourse and advocating stances: Social bots action strategies in carbon neutrality discussions,2026,https://doi.org/10.1016/j.jclepro.2026.147591,['citedby: BotStamina']
+The Structural Influence of Low-Credibility Narratives During the COVID-19 Vaccine Rollout,2026,https://doi.org/10.48550/arxiv.2606.01630,['citedby: BotStamina']
+Jointly modeling persona-conditioned textual and topological cues for user engagement prediction in bot-centric social networks,2026,https://doi.org/10.1007/s10489-026-07568-5,['citedby: BotStamina']
+Bayesian Graph Local Extrema Convolution with Long-tail Strategy for Misinformation Detection,2024,https://doi.org/10.1145/3639408,['citedby: BotsInNets']
+Network distribution and sentiment interaction: Information diffusion mechanisms between social bots and human users on social media,2022,https://doi.org/10.1016/j.ipm.2022.103197,['citedby: BotsInNets']
+Online Coordination: Methods and Comparative Case Studies of Coordinated Groups across Four Events in the United States,2022,https://doi.org/10.1145/3501247.3531542,['citedby: BotsInNets']
+Rise of social bots: The impact of social bots on public opinion dynamics in public health emergencies from an information ecology perspective,2023,https://doi.org/10.1016/j.tele.2023.102051,['citedby: BotsInNets']
+"Social media warfare: investigating human-bot engagement in English, Japanese and German during the Russo-Ukrainian war on Twitter and Reddit",2025,https://doi.org/10.1140/epjds/s13688-025-00528-y,['citedby: BotsInNets']
+"Demystifying hashtag hijacking in the public opinion game: attention, narratives, and social bots",2025,https://doi.org/10.1080/1369118x.2025.2531130,['citedby: BotsInNets']
+Social Bots’ Role in the COVID-19 Pandemic Discussion on Twitter,2023,https://doi.org/10.3390/ijerph20043284,['citedby: BotsInNets']
+Social Bots and Information Propagation in Social Networks: Simulating Cooperative and Competitive Interaction Dynamics,2023,https://doi.org/10.3390/systems11040210,['citedby: BotsInNets']
+Detecting Engagement Bots on Social Influencer Marketing,2020,https://doi.org/10.1007/978-3-030-60975-7_10,['citedby: BotsInNets']
+Insights into elections: An ensemble bot detection coverage framework applied to the 2018 U.S. midterm elections,2021,https://doi.org/10.1371/journal.pone.0244309,['citedby: BotsInNets']
+Maximum entropy networks for large scale social network node analysis,2022,https://doi.org/10.1007/s41109-022-00506-7,['citedby: BotsInNets']
+Cultural Differences in Friendship Network Behaviors: A Snapchat Case Study,2023,https://doi.org/10.1145/3544548.3581074,['citedby: BotsInNets']
+Computational Analysis of Bot Activity in the Asia-Pacific: A Comparative Study of Four National Elections,2021,https://doi.org/10.1609/icwsm.v15i1.18098,['citedby: BotsInNets']
+Maximum Entropy Networks Applied on Twitter Disinformation Datasets,2022,https://doi.org/10.1007/978-3-030-93413-2_12,['citedby: BotsInNets']
+On the Involvement of Bots in Promote-Hit-and-Run Scams – The Case of Rug Pulls,2023,https://doi.org/10.4995/carma2023.2023.16428,['citedby: BotsInNets']
+Bot Detection and Credibility Score Analysis Using Random Forest and Network Analysis,2025,https://doi.org/10.1007/978-3-031-89175-5_13,['citedby: BotsInNets']
+Towards a Throughput and Energy Efficient Association Strategy for Wi-Fi/LiFi Heterogeneous Networks,2021,https://doi.org/10.1145/3479240.3488514,['citedby: BotsInNets']
+What Bots Can (and Can’t) Do? (Model of Protest and Counter-Protest Political Mobilization),2021,https://doi.org/10.30570/2078-5089-2021-102-3-172-194,['citedby: BotsInNets']
+Bots Election: Unveiling the complex network of social botnets,2024,https://doi.org/10.21203/rs.3.rs-4773878/v2,['citedby: BotsInNets']
+Social Bots im demokratischen Online-Diskurs: Ein Update zur Infodemie und Handlungsperspektiven,2023,https://doi.org/10.1007/978-3-658-31480-4_21-1,['citedby: BotsInNets']
+Identification of Bots in Social Networks based on Data Mining Technologies,2020,https://doi.org/10.37624/ijert/13.11.2020.3537-3541,['citedby: BotsInNets']
+Modeling and Discovering Authentic and Effective Influencers on Social Media via Graph Neural Network Learning,2021,https://openalex.org/W3180517164,['citedby: BotsInNets']
+5th International Conference on Advanced Research Methods and Analytics (CARMA 2023),2023,https://doi.org/10.4995/carma2023.2023.17009,['citedby: BotsInNets']
+Machine Behavior: Paradigm Shift of Communication Research in AI Era,2026,https://doi.org/10.1177/20570473261490141,['citedby: BotsInNets']
+Faking Sandy: characterizing and identifying fake images on Twitter during Hurricane Sandy,2013,https://doi.org/10.1145/2487788.2488033,['citedby: LinkFarming']
+"The Paradigm-Shift of Social Spambots: Evidence, Theories, and Tools for the Arms Race",2017,https://doi.org/10.1145/3041021.3055135,['citedby: LinkFarming']
+REV2: Fraudulent User Prediction in Rating Platforms,2018,https://doi.org/10.1145/3159652.3159729,['citedby: LinkFarming']
+FRAUDAR: Bounding Graph Fraud in the Face of Camouflage,2016,https://doi.org/10.1145/2939672.2939747,['citedby: LinkFarming']
+Spotting opinion spammers using behavioral footprints,2013,https://doi.org/10.1145/2487575.2487580,['citedby: LinkFarming']
+"A survey of Twitter research: Data model, graph structure, sentiment analysis and attacks",2020,https://doi.org/10.1016/j.eswa.2020.114006,['citedby: LinkFarming']
+"A review on social spam detection: Challenges, open issues, and future directions",2021,https://doi.org/10.1016/j.eswa.2021.115742,['citedby: LinkFarming']
+Design Choices for Central Bank Digital Currency: Policy and Technical Considerations,2020,https://doi.org/10.3386/w27634,['citedby: LinkFarming']
+Social Bots and the Spread of Disinformation in Social Media: The Challenges of Artificial Intelligence,2021,https://doi.org/10.1111/1467-8551.12554,['citedby: LinkFarming']
+Twitter Bot Detection Using Bidirectional Long Short-Term Memory Neural Networks and Word Embeddings,2019,https://doi.org/10.1109/tps-isa48467.2019.00021,['citedby: LinkFarming']
+Social fingerprinting: detection of spambot groups through DNA-inspired behavioral modeling,2017,https://doi.org/10.1109/tdsc.2017.2681672,['citedby: LinkFarming']
+WarningBird: A Near Real-Time Detection System for Suspicious URLs in Twitter Stream,2013,https://doi.org/10.1109/tdsc.2013.3,['citedby: LinkFarming']
+News Credibility Evaluation on Microblog with a Hierarchical Propagation Model,2014,https://doi.org/10.1109/icdm.2014.91,['citedby: LinkFarming']
+Detecting malicious tweets in trending topics using a statistical analysis of language,2012,https://doi.org/10.1016/j.eswa.2012.12.015,['citedby: LinkFarming']
+Twitter spam detection: Survey of new approaches and comparative study,2017,https://doi.org/10.1016/j.cose.2017.11.013,['citedby: LinkFarming']
+Malicious accounts: Dark of the social networks,2016,https://doi.org/10.1016/j.jnca.2016.11.030,['citedby: LinkFarming']
+Follow the green: growth and dynamics in twitter follower markets,2013,https://doi.org/10.1145/2504730.2504731,['citedby: LinkFarming']
+$1.00 per RT #BostonMarathon #PrayForBoston: Analyzing fake content on Twitter,2013,https://doi.org/10.1109/ecrs.2013.6805772,['citedby: LinkFarming']
+Evolving Support Vector Machines using Whale Optimization Algorithm for spam profiles detection on online social networks in different lingual contexts,2018,https://doi.org/10.1016/j.knosys.2018.04.025,['citedby: LinkFarming']
+Semi-Supervised Spam Detection in Twitter Stream,2017,https://doi.org/10.1109/tcss.2017.2773581,['citedby: LinkFarming']
+Reverse Engineering Socialbot Infiltration Strategies in Twitter,2015,https://doi.org/10.1145/2808797.2809292,"['citedby: LinkFarming', 'citedby: LinkFarming']"
+Suspicious Behavior Detection: Current Trends and Future Directions,2016,https://doi.org/10.1109/mis.2016.5,['citedby: LinkFarming']
+A Performance Evaluation of Machine Learning-Based Streaming Spam Tweets Detection,2015,https://doi.org/10.1109/tcss.2016.2516039,['citedby: LinkFarming']
+Cashtag Piggybacking: Uncovering Spam and Bot Activity in Stock Microblogs on Twitter,2019,https://doi.org/10.1145/3313184,['citedby: LinkFarming']
+Looking for the perfect tweet. The use of data mining techniques to find influencers on twitter,2016,https://doi.org/10.1016/j.chb.2016.07.035,['citedby: LinkFarming']
+Integro: Leveraging Victim Prediction for Robust Fake Account Detection in OSNs,2015,https://doi.org/10.14722/ndss.2015.23260,['citedby: LinkFarming']
+Fake news outbreak 2021: Can we stop the viral spread?,2021,https://doi.org/10.1016/j.jnca.2021.103112,['citedby: LinkFarming']
+Detection of malicious social bots: A survey and a refined taxonomy,2020,https://doi.org/10.1016/j.eswa.2020.113383,['citedby: LinkFarming']
+The history of digital spam,2019,https://doi.org/10.1145/3299768,['citedby: LinkFarming']
+Why Botter: How Pro-Government Bots Fight Opposition in Russia,2022,https://doi.org/10.1017/s0003055421001507,['citedby: LinkFarming']
+Search engine optimization poisoning: A cybersecurity threat analysis and mitigation strategies for small and medium-sized enterprises,2024,https://doi.org/10.1016/j.techsoc.2024.102470,['citedby: LinkFarming']
+Social Spammer Detection with Sentiment Information,2014,https://doi.org/10.1109/icdm.2014.141,['citedby: LinkFarming']
+Identifying Correlated Bots in Twitter,2016,https://doi.org/10.1007/978-3-319-47874-6_2,['citedby: LinkFarming']
+Recent developments in social spam detection and combating techniques: A survey,2016,https://doi.org/10.1016/j.ipm.2016.04.009,['citedby: LinkFarming']
+Twitter spam account detection based on clustering and classification methods,2018,https://doi.org/10.1007/s11227-018-2641-x,['citedby: LinkFarming']
+HSpam14: A Collection of 14 Million Tweets for Hashtag-Oriented Spam Research,2015,https://doi.org/10.1145/2766462.2767701,['citedby: LinkFarming']
+Graph-Based Fraud Detection in the Face of Camouflage,2017,https://doi.org/10.1145/3056563,['citedby: LinkFarming']
+Íntegro: Leveraging victim prediction for robust fake account detection in large scale OSNs,2016,https://doi.org/10.1016/j.cose.2016.05.005,['citedby: LinkFarming']
+Friendship Paradox Redux: Your Friends Are More Interesting Than You,2021,https://doi.org/10.1609/icwsm.v7i1.14440,['citedby: LinkFarming']
+EdgeCentric: Anomaly Detection in Edge-Attributed Networks,2016,https://doi.org/10.1109/icdmw.2016.0053,['citedby: LinkFarming']
+Detecting Bots and Assessing Their Impact in Social Networks,2021,https://doi.org/10.1287/opre.2021.2118,['citedby: LinkFarming']
+A Heterogeneous Ensemble Learning Framework for Spam Detection in Social Networks with Imbalanced Data,2020,https://doi.org/10.3390/app10030936,['citedby: LinkFarming']
+TrollMagnifier: Detecting State-Sponsored Troll Accounts on Reddit,2022,https://doi.org/10.1109/sp46214.2022.9833706,['citedby: LinkFarming']
+Predicting susceptibility to social bots on Twitter,2013,https://doi.org/10.1109/iri.2013.6642447,['citedby: LinkFarming']
+Spotting Suspicious Link Behavior with fBox: An Adversarial Perspective,2014,https://doi.org/10.1109/icdm.2014.36,['citedby: LinkFarming']
+Spam profile detection in social networks based on public features,2017,https://doi.org/10.1109/iacs.2017.7921959,['citedby: LinkFarming']
+Click Traffic Analysis of Short URL Spam on Twitter,2013,https://doi.org/10.4108/icst.collaboratecom.2013.254084,['citedby: LinkFarming']
+Understanding factors that affect response rates in twitter,2012,https://doi.org/10.1145/2309996.2310017,['citedby: LinkFarming']
+"If it looks like a spammer and behaves like a spammer, it must be a spammer: analysis and detection of microblogging spam accounts",2016,https://doi.org/10.1007/s10207-016-0321-5,['citedby: LinkFarming']
+Nepotistic relationships in Twitter and their impact on rank prestige algorithms,2013,https://doi.org/10.1016/j.ipm.2013.06.003,['citedby: LinkFarming']
+On Profiling Bots in Social Media,2016,https://doi.org/10.1007/978-3-319-47880-7_6,['citedby: LinkFarming']
+Adversarial Detection with Model Interpretation,2018,https://doi.org/10.1145/3219819.3220027,['citedby: LinkFarming']
+Analfanautas y la cuarta pantalla: ausencia de infodietas y de competencias mediáticas e informaciones en jóvenes universitarios latinoamericanos,2016,https://doi.org/10.14201/fjc2016121125,['citedby: LinkFarming']
+A Macroscopic Analysis of News Content in Twitter,2016,https://doi.org/10.1080/21670811.2015.1133249,['citedby: LinkFarming']
+Mining Fraudsters and Fraudulent Strategies in Large-Scale Mobile Social Networks,2019,https://doi.org/10.1109/tkde.2019.2924431,['citedby: LinkFarming']
+Constrained NMF-based semi-supervised learning for social media spammer detection,2017,https://doi.org/10.1016/j.knosys.2017.03.025,['citedby: LinkFarming']
+SYBILFUSE: Combining Local Attributes with Global Structure to Perform Robust Sybil Detection,2018,https://doi.org/10.1109/cns.2018.8433147,['citedby: LinkFarming']
+EnsemFDet: An Ensemble Approach to Fraud Detection based on Bipartite Graph,2021,https://doi.org/10.1109/icde51399.2021.00197,['citedby: LinkFarming']
+CGNN: A Compatibility-Aware Graph Neural Network for Social Media Bot Detection,2024,https://doi.org/10.1109/tcss.2024.3396413,['citedby: LinkFarming']
+A Hybrid Deep Learning Approach for Enhanced Sentiment Classification and Consistency Analysis in Customer Reviews,2024,https://doi.org/10.3390/math12233856,['citedby: LinkFarming']
+VoteTrust: Leveraging Friend Invitation Graph to Defend against Social Network Sybils,2015,https://doi.org/10.1109/tdsc.2015.2410792,"['citedby: LinkFarming', 'citedby: LinkFarming']"
+"""Sorry, I was hacked"": a classification of compromised twitter accounts",2014,https://doi.org/10.1145/2554850.2554894,['citedby: LinkFarming']
+SybilFrame: A Defense-in-Depth Framework for Structure-Based Sybil Detection,2015,https://doi.org/10.48550/arxiv.1503.02985,['citedby: LinkFarming']
+Detecting Campaign Promoters on Twitter Using Markov Random Fields,2014,https://doi.org/10.1109/icdm.2014.59,['citedby: LinkFarming']
+Investigating the deceptive information in Twitter spam,2016,https://doi.org/10.1016/j.future.2016.05.036,['citedby: LinkFarming']
+Online Social Deception and Its Countermeasures: A Survey,2020,https://doi.org/10.1109/access.2020.3047337,['citedby: LinkFarming']
+POISED: Spotting Twitter Spam Off the Beaten Paths,2017,https://doi.org/10.1145/3133956.3134055,['citedby: LinkFarming']
+Discovering spammer communities in twitter,2018,https://doi.org/10.1007/s10844-017-0494-z,['citedby: LinkFarming']
+Discovering social spammers from multiple views,2016,https://doi.org/10.1016/j.neucom.2016.11.013,['citedby: LinkFarming']
+SimilCatch: Enhanced social spammers detection on Twitter using Markov Random Fields,2020,https://doi.org/10.1016/j.ipm.2020.102317,['citedby: LinkFarming']
+Variation of Zipf's exponent in one hundred live languages: A study of the Holy Bible translations,2017,https://doi.org/10.1016/j.physleta.2017.05.061,['citedby: LinkFarming']
+"Crowdturfers, Campaigns, and Social Media: Tracking and Revealing Crowdsourced Manipulation of Social Media",2021,https://doi.org/10.1609/icwsm.v7i1.14384,['citedby: LinkFarming']
+Combating the evolving spammers in online social networks,2017,https://doi.org/10.1016/j.cose.2017.08.014,['citedby: LinkFarming']
+Detecting Real-World Influence through Twitter,2015,https://doi.org/10.1109/enic.2015.20,['citedby: LinkFarming']
+SMSAD: a framework for spam message and spam account detection,2017,https://doi.org/10.1007/s11042-017-5018-x,['citedby: LinkFarming']
+Collective Classification of Spam Campaigners on Twitter: A Hierarchical Meta-Path Based Approach,2018,https://doi.org/10.1145/3178876.3186119,['citedby: LinkFarming']
+Online Social Network Analysis: A Survey of Research Applications in Computer Science,2015,https://doi.org/10.48550/arxiv.1504.05655,['citedby: LinkFarming']
+Strength in Numbers: Robust Tamper Detection in Crowd Computations,2015,https://doi.org/10.1145/2817946.2817964,['citedby: LinkFarming']
+Sampling Content from Online Social Networks: Comparing Random vs. Expert Sampling of the Twitter Stream,2015,https://doi.org/10.1145/2743023,['citedby: LinkFarming']
+Follow spam detection based on cascaded social information,2016,https://doi.org/10.1016/j.ins.2016.07.033,['citedby: LinkFarming']
+A Tempest in a Teacup? Analyzing Firestorms on Twitter,2015,https://doi.org/10.1145/2808797.2808828,['citedby: LinkFarming']
+Classification of spammer and nonspammer content in online social network using genetic algorithm-based feature selection,2020,https://doi.org/10.1080/17517575.2020.1712742,['citedby: LinkFarming']
+Spotting Suspicious Behaviors in Multimodal Data: A General Metric and Algorithms,2016,https://doi.org/10.1109/tkde.2016.2555310,['citedby: LinkFarming']
+Co-detecting social spammers and spam messages in microblogging via exploiting social contexts,2016,https://doi.org/10.1016/j.neucom.2016.03.036,['citedby: LinkFarming']
+On the impact of social botnets for spam distribution and digital-influence manipulation,2013,https://doi.org/10.1109/cns.2013.6682691,['citedby: LinkFarming']
+"Pollution, bad-mouthing, and local marketing: The underground of location-based social networks",2014,https://doi.org/10.1016/j.ins.2014.03.108,['citedby: LinkFarming']
+A Model for Identifying Misinformation in Online Social Networks,2015,https://doi.org/10.1007/978-3-319-26148-5_32,['citedby: LinkFarming']
+A review of features for the discrimination of twitter users: application to the prediction of offline influence,2016,https://doi.org/10.1007/s13278-016-0329-x,['citedby: LinkFarming']
+Rating Effects on Social News Posts and Comments,2017,https://doi.org/10.1145/2963104,['citedby: LinkFarming']
+TRank: Ranking Twitter users according to specific topics,2015,https://doi.org/10.1109/ccnc.2015.7158074,['citedby: LinkFarming']
+Leveraging knowledge across media for spammer detection in microblogging,2014,https://doi.org/10.1145/2600428.2609632,['citedby: LinkFarming']
+Detecting Spam and Promoting Campaigns in Twitter,2016,https://doi.org/10.1145/2846102,['citedby: LinkFarming']
+HitFraud: A Broad Learning Approach for Collective Fraud Detection in Heterogeneous Information Networks,2017,https://doi.org/10.1109/icdm.2017.90,['citedby: LinkFarming']
+Detecting tip spam in location-based social networks,2013,https://doi.org/10.1145/2480362.2480501,['citedby: LinkFarming']
+Twitter: who gets caught? observed trends in social micro-blogging spam,2014,https://doi.org/10.1145/2615569.2615688,['citedby: LinkFarming']
+Real-time Detection of Content Polluters in Partially Observable Twitter Networks,2018,https://doi.org/10.1145/3184558.3191574,['citedby: LinkFarming']
+Social Spammer and Spam Message Co-Detection in Microblogging with Social Context Regularization,2015,https://doi.org/10.1145/2806416.2806560,['citedby: LinkFarming']
+Discover millions of fake followers in Weibo,2016,https://doi.org/10.1007/s13278-016-0324-2,['citedby: LinkFarming']
+Organic or Organized? Exploring URL Sharing Behavior,2015,https://doi.org/10.1145/2806416.2806572,['citedby: LinkFarming']
+10 Bits of Surprise: Detecting Malicious Users with Minimum Information,2015,https://doi.org/10.1145/2806416.2806535,['citedby: LinkFarming']
+A study on real-time low-quality content detection on Twitter from the users’ perspective,2017,https://doi.org/10.1371/journal.pone.0182487,['citedby: LinkFarming']
+SybilRadar: A Graph-Structure Based Framework for Sybil Detection in On-line Social Networks,2016,https://doi.org/10.1007/978-3-319-33630-5_13,['citedby: LinkFarming']
+Detection of Sockpuppets in Social Media,2017,https://doi.org/10.1145/3022198.3026360,['citedby: LinkFarming']
+Robust Spammer Detection in Microblogs: Leveraging User Carefulness,2017,https://doi.org/10.1145/3086637,['citedby: LinkFarming']
+SecureCPS: Cognitive inspired framework for detection of cyber attacks in cyber–physical systems,2022,https://doi.org/10.1016/j.ipm.2022.102914,['citedby: LinkFarming']
+Twitter games: how successful spammers pick targets,2012,https://doi.org/10.1145/2420950.2421007,['citedby: LinkFarming']
+Studying social networks at scale,2014,https://doi.org/10.1145/2591971.2591985,"['citedby: LinkFarming', 'citedby: LinkFarming']"
+Detecting Automatically-Generated Arabic Tweets,2015,https://doi.org/10.1007/978-3-319-28940-3_10,['citedby: LinkFarming']
+Twitter Users #CodeSwitch Hashtags! #MoltoImportante #wow,2014,https://doi.org/10.3115/v1/w14-3906,['citedby: LinkFarming']
+Gender matters! Analyzing global cultural gender preferences for venues using social sensing,2017,https://doi.org/10.1140/epjds/s13688-017-0101-0,['citedby: LinkFarming']
+Hybrid attacks on model-based social recommender systems,2017,https://doi.org/10.1016/j.physa.2017.04.048,['citedby: LinkFarming']
+Bot-ivistm: Assessing Information Manipulation in Social Media Using Network Analytics,2018,https://doi.org/10.1007/978-3-319-94105-9_2,['citedby: LinkFarming']
+SybilBlind: Detecting Fake Users in Online Social Networks Without Manual Labels,2018,https://doi.org/10.1007/978-3-030-00470-5_11,['citedby: LinkFarming']
+Detecting and Analyzing Collusive Entities on YouTube,2021,https://doi.org/10.1145/3477300,['citedby: LinkFarming']
+PROTECTOR: An optimized deep learning-based framework for image spam detection and prevention,2021,https://doi.org/10.1016/j.future.2021.06.026,['citedby: LinkFarming']
+Fighting Sybils in Airdrops,2022,https://doi.org/10.48550/arxiv.2209.04603,['citedby: LinkFarming']
+Peri-Watchdog: Hunting for hidden botnets in the periphery of online social networks,2012,https://doi.org/10.1016/j.comnet.2012.07.016,['citedby: LinkFarming']
+Greystar: fast and accurate detection of SMS spam numbers in large cellular networks using grey phone space,2013,https://openalex.org/W2138872119,['citedby: LinkFarming']
+On helping broadcasters to promote TV-shows through hashtags,2018,https://doi.org/10.1007/s11042-018-6510-7,['citedby: LinkFarming']
+Graph-Based User Behavior Modeling: From Prediction to Fraud Detection,2015,https://doi.org/10.1145/2783258.2789985,['citedby: LinkFarming']
+Discovering hidden suspicious accounts in online social networks,2017,https://doi.org/10.1016/j.ins.2017.02.030,['citedby: LinkFarming']
+An analysis of 14 Million tweets on hashtag‐oriented spamming*,2017,https://doi.org/10.1002/asi.23836,['citedby: LinkFarming']
+An empirical study of socialbot infiltration strategies in the Twitter social network,2016,https://doi.org/10.1007/s13278-016-0331-3,['citedby: LinkFarming']
+No Place to Hide: Catching Fraudulent Entities in Tensors,2019,https://doi.org/10.1145/3308558.3313403,['citedby: LinkFarming']
+Co-Detection of crowdturfing microblogs and spammers in online social networks,2019,https://doi.org/10.1007/s11280-019-00727-4,['citedby: LinkFarming']
+A hybrid framework for bot detection on twitter: Fusing digital DNA with BERT,2023,https://doi.org/10.1007/s11042-023-14730-5,['citedby: LinkFarming']
+Fake News Classification using Transfer Learning,2023,https://doi.org/10.1109/iceconf57129.2023.10083678,['citedby: LinkFarming']
+Towards fake profiles identification in social networks: A proposal with energy-based PageRank algorithm involving entropy and domain authority,2025,https://doi.org/10.1016/j.risk.2025.100013,['citedby: LinkFarming']
+Analysis and detection of low quality information in social networks,2014,https://doi.org/10.1109/icdew.2014.6818354,['citedby: LinkFarming']
+LAMP: data provenance for graph based machine learning algorithms through derivative computation,2017,https://doi.org/10.1145/3106237.3106291,['citedby: LinkFarming']
+Detecting Spammers on Twitter Based on Content and Social Interaction,2015,https://doi.org/10.1109/icnisc.2015.82,['citedby: LinkFarming']
+Towards fast and lightweight spam account detection in mobile social networks through fog computing,2017,https://doi.org/10.1007/s12083-017-0559-3,['citedby: LinkFarming']
+From Symbols to Embeddings: A Tale of Two Representations in Computational Social Science,2021,https://doi.org/10.23919/jsc.2021.0011,['citedby: LinkFarming']
+Unraveling the Web of Disinformation: Exploring the Larger Context of State-Sponsored Influence Campaigns on Twitter,2024,https://doi.org/10.1145/3678890.3678911,['citedby: LinkFarming']
+Detection of spam tipping behaviour on foursquare,2013,https://doi.org/10.1145/2487788.2488015,['citedby: LinkFarming']
+Guided socialbots: Infiltrating the social networks of specific organizations’ employees,2014,https://doi.org/10.3233/aic-140650,['citedby: LinkFarming']
+On-Demand Bot Detection and Archival System,2017,https://doi.org/10.1145/3041021.3054733,['citedby: LinkFarming']
+Enhancing and identifying cloning attacks in online social networks,2013,https://doi.org/10.1145/2448556.2448615,['citedby: LinkFarming']
+Follow Whom? Chinese Users Have Different Choice,2012,https://doi.org/10.48550/arxiv.1212.0167,['citedby: LinkFarming']
+Leveraging Careful Microblog Users for Spammer Detection,2015,https://doi.org/10.1145/2740908.2745400,['citedby: LinkFarming']
+Influence Analysis in Evolving Networks: A Survey,2019,https://doi.org/10.1109/tkde.2019.2934447,['citedby: LinkFarming']
+A community role approach to assess social capitalists visibility in the Twitter network,2015,https://doi.org/10.1007/s13278-015-0266-0,['citedby: LinkFarming']
+"Social capitalists on Twitter: detection, evolution and behavioral analysis",2014,https://doi.org/10.1007/s13278-014-0178-4,['citedby: LinkFarming']
+Exploiting abused trending topics to identify spam campaigns in Twitter,2016,https://doi.org/10.1007/s13278-016-0354-9,['citedby: LinkFarming']
+On the importance of considering social capitalism when measuring influence on Twitter,2014,https://doi.org/10.1109/besc.2014.7059501,['citedby: LinkFarming']
+A Semi-Supervised Framework for Social Spammer Detection,2015,https://doi.org/10.1007/978-3-319-18032-8_14,['citedby: LinkFarming']
+An Evolutionary Computation Approach for Twitter Bot Detection,2022,https://doi.org/10.3390/app12125915,['citedby: LinkFarming']
+How Many Zombies Around You?,2013,https://doi.org/10.1109/icdm.2013.166,['citedby: LinkFarming']
+Identifying the community roles of social capitalists in the Twitter network,2014,https://doi.org/10.1109/asonam.2014.6921612,['citedby: LinkFarming']
+Detecting Marionette Microblog Users for Improved Information Credibility,2013,https://doi.org/10.1007/978-3-642-40994-3_31,['citedby: LinkFarming']
+Multilabel user classification using the community structure of online networks,2017,https://doi.org/10.1371/journal.pone.0173347,['citedby: LinkFarming']
+Characterizing and Detecting Malicious Accounts in Privacy-Centric Mobile Social Networks: A Case Study,2019,https://doi.org/10.1145/3292500.3330702,['citedby: LinkFarming']
+Automatic Fake Followers Detection in Chinese Micro-blogging System,2014,https://doi.org/10.1007/978-3-319-06605-9_49,['citedby: LinkFarming']
+A taste of tweets,2014,https://doi.org/10.1145/2664243.2664258,['citedby: LinkFarming']
+Detecting cooperative and organized spammer groups in micro-blogging community,2016,https://doi.org/10.1007/s10618-016-0479-5,['citedby: LinkFarming']
+Collusive Opinion Fraud Detection in Online Reviews: A Probabilistic Modeling Approach,2017,https://doi.org/10.1145/3098859,['citedby: LinkFarming']
+A Survey On Spam URLs Detection In Twitter,2018,https://doi.org/10.1109/cais.2018.8441975,['citedby: LinkFarming']
+"Intent Mining for the Good, Bad, and Ugly Use of Social Web: Concepts, Methods, and Challenges",2018,https://doi.org/10.1007/978-3-319-94105-9_1,['citedby: LinkFarming']
+"A proposed system for opinion mining using machine learning, NLP and classifiers",2020,https://doi.org/10.11591/ijai.v9.i4.pp726-733,['citedby: LinkFarming']
+Indirect Information Linkage for OSINT through Authorship Analysis of Aliases,2013,https://doi.org/10.1007/978-3-642-40319-4_4,['citedby: LinkFarming']
+ISC: An Iterative Social Based Classifier for Adult Account Detection on Twitter,2014,https://doi.org/10.1109/tkde.2014.2357012,['citedby: LinkFarming']
+A security approach for social networks based on honeypots,2016,https://doi.org/10.1109/cist.2016.7804964,['citedby: LinkFarming']
+Distance-based customer detection in fake follower markets,2018,https://doi.org/10.1016/j.is.2018.12.001,['citedby: LinkFarming']
+Followers or Phantoms? An Anatomy of Purchased Twitter Followers,2014,https://doi.org/10.48550/arxiv.1408.1534,['citedby: LinkFarming']
+A dynamic approach to detecting suspicious profiles on social platforms,2013,https://doi.org/10.1109/iccw.2013.6649223,['citedby: LinkFarming']
+FairJudge: Trustworthy User Prediction in Rating Platforms,2017,https://doi.org/10.48550/arxiv.1703.10545,['citedby: LinkFarming']
+A network topology approach to bot classification,2018,https://doi.org/10.1145/3278681.3278692,['citedby: LinkFarming']
+Towards Automatic Bot Detection in Twitter for Health-related Tasks,2019,https://doi.org/10.48550/arxiv.1909.13184,['citedby: LinkFarming']
+Community Based Spammer Detection in Social Networks,2015,https://doi.org/10.1007/978-3-319-21042-1_61,['citedby: LinkFarming']
+Understanding Strategic Information Manoeuvres in Network Media to Advance Cyber Operations: A Case Study Analysing Pro-Russian Separatists’ Cyber Information Operations in Crimean Water Crisis,2016,https://doi.org/10.1515/jobs-2016-0028,['citedby: LinkFarming']
+Dynamic Structural Role Node Embedding for User Modeling in Evolving Networks,2021,https://doi.org/10.1145/3472955,['citedby: LinkFarming']
+Your actions tell where you are: Uncovering Twitter users in a metropolitan area,2015,https://doi.org/10.1109/cns.2015.7346854,['citedby: LinkFarming']
+Stochastic Gradient Boosting Model for Twitter Spam Detection,2021,https://doi.org/10.32604/csse.2022.020836,['citedby: LinkFarming']
+Automating News Comment Moderation with Limited Resources: Benchmarking in Croatian and Estonian,2020,https://doi.org/10.21248/jlcl.34.2020.224,['citedby: LinkFarming']
+GAMEFEST: Genetic Algorithmic Multi Evaluation measure based FEature Selection Technique for social network spam detection,2019,https://doi.org/10.1007/s11042-019-08334-1,['citedby: LinkFarming']
+Optimized generative adversarial network with fractional calculus based feature fusion using Twitter stream for spam detection,2021,https://doi.org/10.1080/19393555.2021.1956024,['citedby: LinkFarming']
+Detecting Influence Campaigns in Social Networks Using the Ising Model,2018,https://doi.org/10.48550/arxiv.1805.10244,['citedby: LinkFarming']
+Supervised Classification of Social Spammers using a Similarity-based Markov Random Field Approach,2018,https://doi.org/10.1145/3227696.3227712,['citedby: LinkFarming']
+BEAN: A BEhavior ANalysis Approach of URL Spam Filtering in Twitter,2015,https://doi.org/10.1109/iri.2015.69,['citedby: LinkFarming']
+A smartphone-based online social network trust evaluation system,2013,https://doi.org/10.1007/s13278-013-0138-4,['citedby: LinkFarming']
+Two types of Twitter users with equally many followers,2013,https://doi.org/10.1145/2492517.2492575,['citedby: LinkFarming']
+To Trust or Not to Trust Lurkers?: Evaluation of Lurking and Trustworthiness in Ranking Problems,2016,https://doi.org/10.1007/978-3-319-28361-6_4,['citedby: LinkFarming']
+Hyperbolic node embedding for temporal networks,2021,https://doi.org/10.1007/s10618-021-00774-4,['citedby: LinkFarming']
+Toward trustworthy social network services: A robust design of recommender systems,2015,https://doi.org/10.1109/jcn.2015.000028,['citedby: LinkFarming']
+Uso de técnicas de Computação Social para tomada de decisão de compra e venda de ações no mercado brasileiro de bolsa de valores,2015,https://doi.org/10.26512/2015.10.t.19345,['citedby: LinkFarming']
+Investigating the Influence of Offline Friendship on Twitter Networking Behaviors,2016,https://doi.org/10.1109/hicss.2016.97,['citedby: LinkFarming']
+Opinion Spam Detection in Social Networks,2016,https://doi.org/10.1016/b978-0-12-804412-4.00009-7,['citedby: LinkFarming']
+An Approach to Detect Fake Profiles in Social Networks Using Cellular Automata-Based PageRank Validation Model Involving Energy Transfer,2022,https://doi.org/10.1007/s42979-022-01315-6,['citedby: LinkFarming']
+Under the Shadow of Sunshine: Characterizing Spam Campaigns Abusing Phone Numbers Across Online Social Networks,2018,https://doi.org/10.1145/3201064.3201065,['citedby: LinkFarming']
+Analysis of and defense against crowd-retweeting based spam in social networks,2018,https://doi.org/10.1007/s11280-018-0613-y,['citedby: LinkFarming']
+Social Big Data: An Overview and Applications,2021,https://doi.org/10.1007/978-981-33-6652-7_1,['citedby: LinkFarming']
+Survey on Astroturfing Detection and Analysis from an Information Technology Perspective,2021,https://doi.org/10.1155/2021/3294610,['citedby: LinkFarming']
+"Understanding SMS Spam in a Large Cellular Network: Characteristics, Strategies and Defenses",2013,https://doi.org/10.1007/978-3-642-41284-4_17,['citedby: LinkFarming']

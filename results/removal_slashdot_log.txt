@@ -1,0 +1,18 @@
+[53s] 82168 nodes, clean seeds ready
+[175s] seeds done farm 5
+[290s] seeds done farm 20
+[409s] seeds done ring 5
+[496s] seeds done ring 20
+[592s] seeds done vouch6 5
+[696s] seeds done vouch6 20
+[810s] seeds done few-active 5
+[924s] seeds done few-active 20
+[1049s] seeds done core 5
+[1177s] seeds done core 20
+[1294s] seeds done ring 100
+758 distinct seed sets
+[1388s] 0.01: 600 sets simulated
+[1419s] 0.01: 758 sets simulated
+[2565s] WC: 600 sets simulated
+[2851s] WC: 758 sets simulated
+finished 2851

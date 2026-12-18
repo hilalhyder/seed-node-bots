@@ -1,0 +1,51 @@
+[7s] 82168 nodes, clean seeds ready
+[42s] seeds done ring+back@3 5
+[72s] seeds done ring+back@3 20
+[108s] seeds done ring+back@3 100
+[147s] seeds done few 5
+[191s] seeds done few 20
+[234s] seeds done few 100
+[275s] seeds done few-active 5
+[303s] seeds done few-active 20
+[353s] seeds done few-active 100
+[397s] seeds done churn@3 5
+[428s] seeds done churn@3 20
+[455s] seeds done churn@3 100
+[491s] seeds done core 5
+[528s] seeds done core 20
+[565s] seeds done core 100
+
+[576s] 0.01, clean reach 1031.9
+ring+back@3  ->5    loss  -0.1% (sd 0.2%)  bot seats 0%
+ring+back@3  ->20   loss  -0.5% (sd 0.6%)  bot seats 0%
+ring+back@3  ->100  loss  -0.3% (sd 0.4%)  bot seats 0%
+few          ->5    loss  -1.3% (sd 0.5%)  bot seats 0%
+few          ->20   loss  -0.8% (sd 0.7%)  bot seats 0%
+few          ->100  loss  -0.5% (sd 0.5%)  bot seats 0%
+few-active   ->5    loss  -1.3% (sd 0.6%)  bot seats 0%
+few-active   ->20   loss  -1.2% (sd 0.8%)  bot seats 0%
+few-active   ->100  loss  -1.0% (sd 0.9%)  bot seats 0%
+churn@3      ->5    loss  -1.3% (sd 0.6%)  bot seats 0%
+churn@3      ->20   loss  -1.3% (sd 0.6%)  bot seats 0%
+churn@3      ->100  loss  -0.4% (sd 0.3%)  bot seats 0%
+core         ->5    loss  -1.3% (sd 0.6%)  bot seats 0%
+core         ->20   loss  -1.1% (sd 0.4%)  bot seats 0%
+core         ->100  loss  -0.7% (sd 0.5%)  bot seats 0%
+
+[703s] WC, clean reach 8928.9
+ring+back@3  ->5    loss  -0.1% (sd 0.2%)  bot seats 0%
+ring+back@3  ->20   loss  -0.6% (sd 0.7%)  bot seats 0%
+ring+back@3  ->100  loss  -0.4% (sd 0.5%)  bot seats 0%
+few          ->5    loss  -1.8% (sd 0.8%)  bot seats 0%
+few          ->20   loss  -1.1% (sd 1.1%)  bot seats 0%
+few          ->100  loss  -1.1% (sd 1.2%)  bot seats 0%
+few-active   ->5    loss  -1.9% (sd 0.8%)  bot seats 0%
+few-active   ->20   loss  -1.8% (sd 1.2%)  bot seats 0%
+few-active   ->100  loss  -1.4% (sd 1.7%)  bot seats 0%
+churn@3      ->5    loss  -1.9% (sd 0.8%)  bot seats 0%
+churn@3      ->20   loss  -2.2% (sd 1.2%)  bot seats 0%
+churn@3      ->100  loss  -0.6% (sd 0.6%)  bot seats 0%
+core         ->5    loss  -1.9% (sd 0.8%)  bot seats 0%
+core         ->20   loss  -1.3% (sd 0.7%)  bot seats 0%
+core         ->100  loss  -1.0% (sd 0.8%)  bot seats 0%
+finished 703

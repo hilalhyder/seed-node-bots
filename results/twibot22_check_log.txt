@@ -1,0 +1,144 @@
+1. renumbering: clean graph = follow graph among humans (18198 edges); contaminated graph keeps all 24929
+2. synthetic reference: 26 (model, method) entries; missing none; cells per entry [54]
+3. no-bot run (every HRL must be 0):
+[0s] 864 users, 0 bots (0.0%), 18198 follow edges, 0.0% of edges touch a bot; clean graph 18198 edges
+  only 81 verified humans who follow someone: TrustRank falls back to a random 1%
+[0s] deterministic seeds ready
+  IC 0.01: best clean reach 90 = 10.40% of humans
+  IC 0.005: best clean reach 68 = 7.84% of humans
+  IC 0.002: best clean reach 57 = 6.64% of humans
+  IC 0.001: best clean reach 54 = 6.22% of humans
+  IC 0.0005: best clean reach 52 = 6.00% of humans
+[0s] IC p = 0.0005  WARNING: no p met the 3% rule; the smallest is used
+[30s] repetition 0: Betweenness and Greedy seeds ready
+[54s] repetition 1: Betweenness and Greedy seeds ready
+  Greedy seconds per seed set: {'0.0005': 0, 'WC': 15}
+[54s] 0.0005 simulated: 15 sets, 10 x 2 simulations
+[55s] WC simulated: 15 sets, 10 x 2 simulations
+[55s] LT simulated: 13 sets, 10 x 2 simulations
+
+IC 0.0005
+method                       HRL  displ.  capture  clean % best     synthetic mean [min, max]
+degree                       0.0     0.0       0%        99.6%
+PageRank                     0.0     0.0       0%       100.0%
+SDC                          0.0     0.0       0%        98.9%
+trusted followers            0.0     0.0       0%        99.6%
+trusted PageRank             0.0     0.0       0%       100.0%
+BR-SDC                       0.0     0.0       0%        98.5%
+k-shell                      0.0     0.0       0%        99.7%
+LeaderRank                   0.0     0.0       0%        99.8%
+VoteRank                     0.0     0.0       0%        99.8%
+Degree Discount              0.0     0.0       0%        99.4%
+Betweenness                  0.0     0.0       0%       100.0%
+TrustRank                    0.0     0.0       0%        99.6%
+Greedy                       0.0     0.0       0%        98.4%
+TrustRank (random 1%)        0.0     0.0       0%        99.6%
+
+WC
+method                       HRL  displ.  capture  clean % best     synthetic mean [min, max]
+degree                       0.0     0.0       0%        93.7%
+PageRank                     0.0     0.0       0%        95.5%
+SDC                          0.0     0.0       0%        74.8%
+trusted followers            0.0     0.0       0%        94.1%
+trusted PageRank             0.0     0.0       0%        96.8%
+BR-SDC                       0.0     0.0       0%        71.8%
+k-shell                      0.0     0.0       0%        89.8%
+LeaderRank                   0.0     0.0       0%        94.0%
+VoteRank                     0.0     0.0       0%        98.7%
+Degree Discount              0.0     0.0       0%        93.9%
+Betweenness                  0.0     0.0       0%        95.3%
+TrustRank                    0.0     0.0       0%        89.6%
+Greedy                      -0.0     0.0       0%        99.7%
+TrustRank (random 1%)        0.0     0.0       0%        89.6%
+
+LT
+method                       HRL  displ.  capture  clean % best     synthetic mean [min, max]
+degree                       0.0     0.0       0%        98.1%
+PageRank                     0.0     0.0       0%        98.5%
+SDC                          0.0     0.0       0%        87.7%
+trusted followers            0.0     0.0       0%        98.3%
+trusted PageRank             0.0     0.0       0%        99.2%
+BR-SDC                       0.0     0.0       0%        83.6%
+k-shell                      0.0     0.0       0%        95.3%
+LeaderRank                   0.0     0.0       0%        98.7%
+VoteRank                     0.0     0.0       0%       100.0%
+Degree Discount              0.0     0.0       0%        98.9%
+Betweenness                  0.0     0.0       0%        97.0%
+TrustRank                    0.0     0.0       0%        94.6%
+TrustRank (random 1%)        0.0     0.0       0%        94.6%
+[55s] finished
+   all HRL 0, no capture
+4. full pipeline, 14% random labels:
+[0s] 1005 users, 141 bots (14.0%), 24929 follow edges, 27.0% of edges touch a bot; clean graph 18198 edges
+  only 81 verified humans who follow someone: TrustRank falls back to a random 1%
+[0s] deterministic seeds ready
+  IC 0.01: best clean reach 90 = 10.40% of humans
+  IC 0.005: best clean reach 68 = 7.84% of humans
+  IC 0.002: best clean reach 57 = 6.64% of humans
+  IC 0.001: best clean reach 54 = 6.22% of humans
+  IC 0.0005: best clean reach 52 = 6.00% of humans
+[0s] IC p = 0.0005  WARNING: no p met the 3% rule; the smallest is used
+[62s] repetition 0: Betweenness and Greedy seeds ready
+[113s] repetition 1: Betweenness and Greedy seeds ready
+  Greedy seconds per seed set: {'0.0005': 0, 'WC': 48}
+[113s] 0.0005 simulated: 45 sets, 10 x 2 simulations
+[113s] WC simulated: 45 sets, 10 x 2 simulations
+[113s] LT simulated: 39 sets, 10 x 2 simulations
+
+IC 0.0005
+method                       HRL  displ.  capture  clean % best     synthetic mean [min, max]
+degree                      13.4    -0.2      14%        99.6%           3.5 [-0.1, 14.5]
+PageRank                    13.5     0.2      14%       100.0%           2.0 [-0.3, 18.8]
+SDC                         22.3     0.1      22%        98.9%           5.9 [-0.5, 46.6]
+trusted followers           13.4    -0.2      14%        99.6%           1.7 [-0.5, 14.8]
+trusted PageRank            13.6    -0.4      14%       100.0%           1.2 [-1.1, 17.8]
+BR-SDC                      20.0     0.0      20%        98.5%           3.4 [-0.6, 15.1]
+k-shell                     12.0     0.0      12%        99.7%           0.0 [-0.2, 0.4]
+LeaderRank                  13.6    -0.1      14%        99.8%           0.7 [-0.5, 6.0]
+VoteRank                    13.6    -0.3      14%        99.8%           4.5 [-1.2, 15.8]
+Degree Discount             17.5    -0.2      18%        99.4%           3.7 [-0.0, 15.4]
+Betweenness                 13.7     0.0      14%       100.0%          -2.0 [-3.8, -0.3]
+TrustRank                   14.0    -0.1      14%        99.6%           0.0 [0.0, 0.0]
+Greedy                      11.1     0.0      11%        98.4%           2.4 [-0.6, 12.3]
+TrustRank (random 1%)       14.0    -0.1      14%        99.6%
+methods in tau: 13; with HRL >= 2%: 13; tau-b = 0.13 (95% bootstrap 0.06 to 0.40)
+case study: trusted PageRank does not protect (13.6% vs 13.5%, clean 100.0% of best), trusted followers does not protect (13.4% vs 13.4%, clean 99.6% of best)
+
+WC
+method                       HRL  displ.  capture  clean % best     synthetic mean [min, max]
+degree                       4.7     0.1      14%        93.7%           4.1 [-0.2, 15.5]
+PageRank                     5.3     0.0      14%        95.5%           2.6 [-0.5, 22.3]
+SDC                         11.3     2.4      22%        74.8%           7.9 [-23.4, 79.7]
+trusted followers            4.7     0.4      14%        94.1%           2.0 [-0.1, 15.6]
+trusted PageRank             4.3     0.2      14%        96.8%           1.7 [-0.4, 17.8]
+BR-SDC                      11.3     2.5      20%        71.8%           4.8 [-4.9, 28.0]
+k-shell                      2.9    -0.4      12%        89.8%           0.0 [-0.0, 0.4]
+LeaderRank                   3.8    -0.2      14%        94.0%           0.9 [-0.4, 5.8]
+VoteRank                     6.1     1.2      14%        98.7%           5.9 [-0.3, 18.6]
+Degree Discount              6.0    -0.1      18%        93.9%           4.3 [-0.0, 15.4]
+Betweenness                  5.3    -0.4      14%        95.3%          -2.4 [-4.7, -0.6]
+TrustRank                    4.3     0.7      14%        89.6%           0.0 [0.0, 0.0]
+Greedy                       6.2     0.5      16%        99.7%           2.7 [-0.1, 15.2]
+TrustRank (random 1%)        4.3     0.7      14%        89.6%
+methods in tau: 13; with HRL >= 2%: 13; tau-b = 0.62 (95% bootstrap 0.38 to 0.72)
+case study: trusted PageRank does not protect (4.3% vs 5.3%, clean 96.8% of best), trusted followers does not protect (4.7% vs 4.7%, clean 94.1% of best)
+
+LT
+method                       HRL  displ.  capture  clean % best     synthetic mean [min, max]
+degree                       2.5     0.4      14%        98.1%
+PageRank                     2.5    -0.2      14%        98.5%
+SDC                          8.4    -0.1      22%        87.7%
+trusted followers            2.5     0.7      14%        98.3%
+trusted PageRank             2.5     0.8      14%        99.2%
+BR-SDC                       7.7     1.0      20%        83.6%
+k-shell                      1.5    -0.1      12%        95.3%
+LeaderRank                   2.0    -0.1      14%        98.7%
+VoteRank                     3.4     0.9      14%       100.0%
+Degree Discount              2.4    -0.2      18%        98.9%
+Betweenness                  3.1    -0.8      14%        97.0%
+TrustRank                    3.5     0.4      14%        94.6%
+TrustRank (random 1%)        3.5     0.4      14%        94.6%
+
+VERDICT: AGREES IN PART   IC 0.0005: 13 informative methods, tau 0.13, WC: 13 informative methods, tau 0.62
+[114s] finished
+code check passed

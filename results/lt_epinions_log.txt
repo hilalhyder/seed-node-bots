@@ -1,0 +1,6 @@
+[1s] 75879 nodes, 11685 attacked cells, 1976 distinct seed sets
+[1109s] LT: 600 sets simulated
+[2236s] LT: 1200 sets simulated
+[3433s] LT: 1800 sets simulated
+[3805s] LT: 1976 sets simulated
+finished 3805
